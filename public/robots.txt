@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# Block Next.js internals
+Disallow: /_next/
+
+# Block API routes from crawling
+Disallow: /api/
+
+# The error page should not be indexed
+Disallow: /404-page
+
+# Slow down aggressive bots slightly
+Crawl-delay: 1
+
+Sitemap: https://premindustries.in/sitemap.xml

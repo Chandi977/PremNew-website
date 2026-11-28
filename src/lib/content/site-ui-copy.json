@@ -1,0 +1,267 @@
+{
+  "common": {
+    "logoAlt": "Prem Industries India Limited",
+    "support": "Support",
+    "faqs": "FAQs",
+    "helpCenter": "Help Center",
+    "helpHeading": "How can we help you?",
+    "searchFaqs": "Search FAQs",
+    "searchPrefix": "Search ",
+    "clear": "Clear",
+    "faqIntro": "Have questions? We've got answers. Explore the most common questions, process details, and support guidance in one place.",
+    "noFaqs": "No matching FAQs found.",
+    "tryKeywords": "Try a different keyword like quality, tooling, production, or materials.",
+    "skipIntro": "Skip intro",
+    "introHint": "Scroll, swipe, or skip",
+    "scrollToTop": "Scroll to top"
+  },
+  "home": {
+    "aboutHeading": "About Prem Industries India Limited",
+    "aboutParagraphs": [
+      "We connect production planning, process control, quality systems, and dispatch support across sectors for dependable execution.",
+      "Documented workflows, in-process monitoring, modern machinery, and structured quality checkpoints keep projects traceable and repeatable.",
+      "Post-dispatch reviews sharpen quality, speed, and efficiency for repeat orders. Sustainability focuses on material efficiency, waste reduction, and practical eco-conscious development across packaging, plastics, and metal programs."
+    ],
+    "companySnapshot": "Company at a glance",
+    "establishedLabel": "Established",
+    "footprintValue": "4 Documented Units",
+    "footprintLabel": "Manufacturing Region: Uttar Pradesh",
+    "ourCompany": "Our Company",
+    "ourCapabilities": "Our Capabilities",
+    "aboutImageAlt": "Prem Industries India Limited team in a corporate meeting",
+    "divisionCards": [
+      {
+        "number": "01",
+        "title": "Packaging",
+        "description": "Corrugated boxes, rigid boxes, flexible laminates, and cartons engineered for dependable repeat-order supply.",
+        "href": "/products"
+      },
+      {
+        "number": "02",
+        "title": "Injection Moulding",
+        "description": "High-volume plastic injection moulding for appliance, consumer, and industrial applications.",
+        "href": "/injection-molding"
+      },
+      {
+        "number": "03",
+        "title": "Sheet metal",
+        "description": "Precision sheet metal fabrication and components backed by an in-house tool room for OEM supply chains.",
+        "href": "/sheet-metal-components"
+      }
+    ],
+    "deliveryModel": "Delivery Model",
+    "qualityEcosystem": "Quality Ecosystem",
+    "manufacturingScale": "Manufacturing Scale",
+    "inHouseToolRoom": "In-house Tool Room",
+    "greenInitiative": "Green Initiative",
+    "operationalCapabilities": "Operational capabilities",
+    "deliveryImageAlt": "Prem Industries manufacturing facility",
+    "packagingLineAlt": "Packaging production line at Prem Industries India Limited",
+    "machineryAlt": "Manufacturing machinery used in controlled production",
+    "whatsNew": {
+      "title": "What's New at Prem?",
+      "categories": [
+        { "id": "all", "label": "All Updates" },
+        { "id": "new-launches", "label": "New Launches" },
+        { "id": "packaging", "label": "Packaging" },
+        { "id": "sheet-metal", "label": "Sheet Metal" },
+        { "id": "injection-moulding", "label": "Injection Moulding" },
+        { "id": "events", "label": "Events & Exhibitions" }
+      ],
+      "newLaunchLabel": "New Launch",
+      "recentEventLabel": "Recent Event",
+      "chimneyLaunchTitle": "Now Entering Chimney and ODM Segment",
+      "chimneyLaunchDescription": "Innovation-led chimney solutions built for modern kitchens.",
+      "coolersLaunchTitle": "Coolers and OEM Segments",
+      "coolersLaunchDescription": "High-performance cooler solutions built for reliable everyday use.",
+      "eventTitle": "Prem Industries India Limited At AAHAR 2026, New Delhi",
+      "eventDescription": "Prem Industries India Limited marked its recent event presence at AAHAR 2026 in Bharat Mandapam, New Delhi, presenting its packaging and manufacturing capabilities to food and hospitality buyers.",
+      "chimneyAlt": "Now Entering Chimney and ODM Segment",
+      "coolersAlt": "Coolers and OEM Segments",
+      "eventAlt": "Prem Industries India Limited at AAHAR 2026, New Delhi",
+      "packagingAlt": "Corrugated packaging at Prem Industries India Limited",
+      "sheetMetalAlt": "Sheet metal fabrication at Prem Industries India Limited",
+      "injectionAlt": "Injection moulding machinery at Prem Industries India Limited",
+      "exploreProducts": "Explore Products",
+      "viewUpdates": "View Update",
+      "filterLabel": "Filter updates by category",
+      "showing": "Showing ",
+      "update": "update.",
+      "updates": "updates.",
+      "empty": "No updates are available in this category. Choose another category."
+    }
+  },
+  "footer": {
+    "emailPlaceholder": "Your e-mail address *",
+    "subscribe": "Subscribe",
+    "getInTouch": "Get In Touch",
+    "phoneLabel": "Phone:",
+    "websiteLabel": "Website:",
+    "locationLabel": "Location:",
+    "location": "Ghaziabad, Uttar Pradesh",
+    "companyInformation": "Company Information",
+    "legalLinks": "Legal",
+    "helpfulLinks": "Helpful Links",
+    "helpful": [
+      { "label": "Company Overview", "href": "/about" },
+      { "label": "Our Journey", "href": "/about/our-journey" },
+      { "label": "Leadership", "href": "/about/leadership" },
+      { "label": "Our Principles", "href": "/about/growth-and-investment" },
+      { "label": "Our Units", "href": "/locations" },
+      { "label": "Our Clients", "href": "/clients" }
+    ],
+    "businesses": [
+      { "label": "Packaging", "href": "/products" },
+      { "label": "Injection Moulding", "href": "/injection-molding" },
+      { "label": "Sheet Metal", "href": "/sheet-metal-components" },
+      { "label": "Steel Trading", "href": "/steel-trading" }
+    ],
+    "capabilities": [
+      { "label": "Infrastructure", "href": "/infrastructure" },
+      { "label": "Research & Development", "href": "/research-and-development" },
+      { "label": "Quality & Compliance", "href": "/quality" },
+      { "label": "Packaging & Printing", "href": "/services/corrugated-structural-design-and-sampling" },
+      { "label": "Injection Moulding Services", "href": "/injection-molding/custom-injection-moulding" },
+      { "label": "Sheet Metal Fabrication", "href": "/sheet-metal-components/sheet-metal-fabrication" },
+      { "label": "Press Shop Services", "href": "/services/press-shop-services" },
+      { "label": "Coil Slitting, CTL & Shearing", "href": "/services/coil-slitting" },
+      { "label": "OEM & ODM Solutions", "href": "/services/oem-manufacturing" }
+    ],
+    "industries": [
+      { "label": "Consumer Durables & Appliances", "href": "/industries" },
+      { "label": "E-commerce & Logistics", "href": "/industries" },
+      { "label": "Automotive & Mobility", "href": "/industries" },
+      { "label": "FMCG & Food", "href": "/industries" },
+      { "label": "Electronics & Electrical", "href": "/industries" },
+      { "label": "Industrial & Infrastructure", "href": "/industries" }
+    ],
+    "mediaCentre": [
+      { "label": "Blogs & Insights", "href": "/blogs" },
+      { "label": "News & Events", "href": "/blogs" },
+      { "label": "Downloads & Catalogues", "href": "/blogs" },
+      { "label": "Case Studies", "href": "/clients" }
+    ],
+    "legal": [
+      { "label": "Privacy Policy", "href": "/privacy-policy" },
+      { "label": "Terms & Conditions", "href": "/terms-and-conditions" }
+    ],
+    "bottom": [
+      { "label": "Careers", "href": "/career" },
+      { "label": "Contact Us", "href": "/contact" },
+      { "label": "Request a Quote", "href": "/contact" }
+    ],
+    "copyright": "© Prem Industries India Limited. All rights reserved.",
+    "toTop": "To Top",
+    "decorativeAlt": "svg"
+  },
+  "clients": {
+    "title": "Our Clients",
+    "eyebrow": "Our clients",
+    "heading": "Clients across packaging and sheet metal",
+    "heroLedeContext": "works across packaging and sheet metal fabrication.",
+    "establishedPrefix": "Established in",
+    "contactCta": "Discuss your requirement",
+    "sourceLink": "Visit Prem Packaging",
+    "establishedLabel": "Established",
+    "firstClientLabel": "First client joined",
+    "unitsLabel": "Specialised manufacturing units",
+    "featuredKicker": "Documented relationships",
+    "featuredHeading": "Clients and brands named in the company profile",
+    "featuredDescription": "The company profile identifies our first client and the major brands associated with our sheet metal division.",
+    "brandContext": "Named in the sheet metal division profile."
+  },
+  "sheetMetal": {
+    "faqTitle": "Sheet Metal FAQs",
+    "faqIntro": "Answers to common questions about the sheet metal fabrication capability, facility, tooling, machinery, and location.",
+    "faqQuestions": [
+      "What sheet metal services does Prem Industries India Limited provide?",
+      "What does the sheet metal facility include?",
+      "What tooling support is available?",
+      "Which machinery is in the plant?",
+      "Where is the sheet metal unit located?"
+    ],
+    "heroEyebrow": "Sheet Metal Components Manufacturer In India",
+    "heroTitleLine1": "Sheet Metal",
+    "heroTitleLine2": "Fabrication Services.",
+    "quoteCta": "Request A Quote",
+    "featureCardTitles": [
+      "Sheet Fabrication Services",
+      "Fabrication Infrastructure",
+      "In-House Tool Room"
+    ],
+    "quickPills": [
+      { "title": "Tool Room", "subtitle": "Preventive and immediate maintenance", "icon": "factory" },
+      { "title": "Press Shop", "subtitle": "40 tons to 650 tons", "icon": "building" },
+      { "title": "Weld Shop", "subtitle": "MIG, TIG, ARC, SPOT", "icon": "wrench" },
+      { "title": "Plant Machinery", "subtitle": "Coil slitting, CTL, shearing", "icon": "leaf" }
+    ],
+    "applicationTitles": [
+      "Coil Slitting Machine",
+      "Cut To Length Machines",
+      "Shearing Machine",
+      "Press Shop"
+    ],
+    "applicationsHeading": "Sheet Metal Plant Machinery",
+    "aboutHeading": "Sheet Metal Components Manufacturing",
+    "coverageHeading": "Sheet Metal Fabrication Services",
+    "coverageCardTitles": ["Sheet Fabrication", "In-House Tool Room", "Weld Shop"],
+    "processHeading": "SHEET METAL FABRICATION PROCESS",
+    "processAlt": "Sheet metal fabrication process at Prem Industries India Limited",
+    "infrastructureHeading": "INFRASTRUCTURE FOR PRESS SHOP",
+    "infrastructureMainAlt": "Press shop infrastructure",
+    "galleryAriaLabel": "Press shop equipment and work",
+    "greenWord": "GREEN",
+    "sustainabilityHeading": "Sustainability",
+    "corporateHeading": "Our Corporate Video",
+    "videoFallback": "Your browser does not support HTML video.",
+    "clientsHeading": "OUR CLIENTS",
+    "heroAlt": "Sheet metal manufacturing at Prem Industries India Limited",
+    "aboutImageAlt": "Sheet metal components at Prem Industries India Limited",
+    "coverageAlt": "Sheet metal industry coverage at Prem Industries India Limited",
+    "sustainabilityAlt": "Sustainability at Prem Industries India Limited",
+    "infrastructureAlts": [
+      "Cut-to-length line in the press shop",
+      "Shearing machine in the press shop",
+      "Slitting line in the press shop",
+      "Sheet metal work at Prem Industries",
+      "Sheet metal production floor",
+      "Sheet metal forming and assembly work",
+      "Sheet metal fabrication work",
+      "Fabricated sheet metal component",
+      "Fabricated sheet metal component",
+      "Fabricated sheet metal component",
+      "Fabricated sheet metal component",
+      "Press shop facility"
+    ]
+  },
+  "injection": {
+    "faqTitle": "Injection Moulding Expansion FAQs",
+    "faqQuestions": [
+      "What does Prem's injection moulding plan cover?",
+      "When was Prem Industries India Limited established?",
+      "What manufacturing footprint does Prem have?",
+      "What is Prem's sustainability roadmap?",
+      "How can I contact Prem Industries India Limited?"
+    ],
+    "heroTitle": "Plastic Injection Moulding",
+    "talkToTeam": "Talk to Our Team",
+    "aboutPrem": "About Prem",
+    "aboutTag": "About Us",
+    "aboutHeading": "About Prem Industries India Limited",
+    "establishedPrefix": "Established in ",
+    "highlights": [
+      "Three specialised manufacturing units",
+      "4,75,000 square feet of manufacturing space",
+      "In-house research and development team",
+      "100% carbon-free electrical generation targeted by 2030"
+    ],
+    "learnMore": "Learn More About Us",
+    "requirementCta": "Discuss Your Requirement",
+    "phoneLabel": "Phone",
+    "websiteLabel": "Website",
+    "estd": "ESTD.",
+    "heroAlt": "Prem Industries manufacturing environment",
+    "futureExpansionLabel": "Future Expansion",
+    "roadmapLabel": "Roadmap"
+  }
+}

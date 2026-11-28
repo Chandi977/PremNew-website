@@ -1,0 +1,207 @@
+.pm-product-hero {
+  position: relative;
+  width: 100%;
+  clear: both;
+  overflow: hidden;
+  background-color: #f8fafc;
+}
+
+.pm-product-hero--banner {
+  aspect-ratio: 1920 / 450;
+  min-height: 250px;
+  max-height: 450px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.pm-product-hero--photo {
+  min-height: clamp(290px, 32vw, 410px);
+  background-color: #0d1527;
+}
+
+.pm-product-hero-media {
+  position: absolute;
+  inset: 0;
+}
+
+.pm-product-hero-img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.pm-product-hero--photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    180deg,
+    rgba(13, 21, 39, 0.72) 0%,
+    rgba(13, 21, 39, 0.44) 48%,
+    rgba(13, 21, 39, 0.84) 100%
+  );
+}
+
+.pm-product-hero-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+  min-height: inherit;
+  padding-top: 20px;
+  padding-bottom: 36px;
+}
+
+.pm-product-hero--banner .pm-product-hero-inner {
+  justify-content: flex-start;
+  padding-bottom: 28px;
+}
+
+.pm-product-breadcrumbs {
+  display: inline-flex;
+  max-width: 100%;
+}
+
+.pm-product-breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+
+.pm-product-breadcrumbs li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pm-product-breadcrumbs a {
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.pm-product-breadcrumbs-sep {
+  opacity: 0.55;
+  user-select: none;
+}
+
+.pm-product-hero--banner .pm-product-breadcrumbs a {
+  color: #14254c;
+}
+
+.pm-product-hero--banner .pm-product-breadcrumbs a:hover {
+  color: #b33f12;
+}
+
+.pm-product-hero--banner .pm-product-breadcrumbs-sep,
+.pm-product-hero--banner .pm-product-breadcrumbs-current {
+  color: #475569;
+}
+
+.pm-product-hero--photo .pm-product-breadcrumbs a {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.pm-product-hero--photo .pm-product-breadcrumbs a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.pm-product-hero--photo .pm-product-breadcrumbs-sep,
+.pm-product-hero--photo .pm-product-breadcrumbs-current {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.pm-product-hero-title-wrap {
+  margin-top: auto;
+  padding-top: 28px;
+}
+
+.pm-product-hero--banner .pm-product-hero-title-wrap {
+  margin-top: auto;
+  margin-bottom: auto;
+  padding-top: 18px;
+  padding-bottom: 12px;
+}
+
+.pm-product-hero-title {
+  margin: 0;
+  max-width: 16ch;
+  color: #ffffff;
+  font-family: "Rubik", Arial, sans-serif;
+  font-size: clamp(1.85rem, 3.3vw, 2.85rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+}
+
+.pm-product-hero--banner .pm-product-hero-title {
+  color: #14254c;
+  max-width: 15ch;
+}
+
+.industify-next-body .pm-product-sidebarpage .industify_fn_leftsidebar,
+.industify-next-body .pm-product-sidebarpage .industify_fn_rightsidebar {
+  padding-top: 56px;
+  padding-bottom: 88px;
+}
+
+@media (max-width: 900px) {
+  .pm-product-hero--banner {
+    aspect-ratio: auto;
+    min-height: 230px;
+  }
+
+  .pm-product-hero--banner .pm-product-hero-img--banner {
+    object-position: 82% center;
+  }
+
+  .pm-product-hero--banner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.96) 0%,
+      rgba(255, 255, 255, 0.88) 48%,
+      rgba(255, 255, 255, 0.12) 82%,
+      rgba(255, 255, 255, 0) 100%
+    );
+  }
+}
+
+@media (max-width: 640px) {
+  .pm-product-hero--photo {
+    min-height: 250px;
+  }
+
+  .pm-product-hero-inner {
+    padding-top: 14px;
+    padding-bottom: 24px;
+  }
+
+  .pm-product-breadcrumbs ol {
+    font-size: 12.5px;
+    gap: 6px;
+  }
+
+  .pm-product-breadcrumbs li {
+    gap: 6px;
+  }
+
+  .industify-next-body .pm-product-sidebarpage .industify_fn_leftsidebar,
+  .industify-next-body .pm-product-sidebarpage .industify_fn_rightsidebar {
+    padding-top: 36px;
+    padding-bottom: 56px;
+  }
+}

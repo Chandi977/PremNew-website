@@ -1,0 +1,1330 @@
+@layer industify-legacy-base, theme, base, components, industify-legacy, utilities;
+@import "tailwindcss";
+
+@theme {
+  --font-inter: var(--font-inter-ui, "Inter"), sans-serif;
+  --font-home: var(--font-home-ui, "Exo 2"), sans-serif;
+  --font-sans: var(--font-inter-ui, "Inter"), sans-serif;
+  --font-display: var(--font-jakarta-display, "Plus Jakarta Sans"), sans-serif;
+  --font-condensed: var(--font-condensed-ui, "Oswald"), sans-serif;
+  --font-hero: var(--font-hero-ui, "Montserrat"), sans-serif;
+  --font-roboto: var(--font-roboto-ui, "Roboto"), sans-serif;
+
+  --color-brand-navy: #14254c;
+  --color-brand-navy-deep: #001041;
+  --color-brand-red: #d4141a;
+  --color-brand-slate: #53545a;
+  --color-brand-surface: #f6f8fc;
+  --color-brand-border: #d9e1f0;
+  --color-brand-white: #ffffff;
+
+  --color-bg: #f4f1eb;
+  --color-bg-dark: #14141c;
+  --color-bg-dark-2: #1c1c26;
+  --color-surface: #ffffff;
+  --color-ink: #14141c;
+  --color-ink-muted: #5e5e6a;
+  --color-ink-invert: #f4f1eb;
+  --color-line: #dedad2;
+  --color-line-dark: #2b2b36;
+  --color-accent: #b33f12;
+  --color-accent-dark: #8f320e;
+
+  --shadow-panel: 0 16px 32px rgba(15, 23, 42, 0.12);
+  --shadow-float: 0 22px 55px rgba(20, 37, 76, 0.2);
+
+  --radius-panel: 1rem;
+  --radius-shell: 1.5rem;
+}
+
+@layer base {
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  :root {
+    --site-max-width: 78rem;
+    --site-max-wide: 95rem;
+    --site-gutter: clamp(1rem, 1.75vw, 2rem);
+    --site-section-space: clamp(3rem, 5vw, 5.5rem);
+    --site-card-gap: clamp(1rem, 2vw, 1.5rem);
+    --site-header-height: 56px;
+  }
+
+  html {
+    min-height: 100%;
+    scroll-behavior: auto;
+    overflow-x: clip;
+  }
+
+  body {
+    min-height: 100%;
+    margin: 0;
+    background-color: #ffffff;
+    color: #53545a;
+    font-family: var(--font-sans);
+    line-height: 1.65;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none !important;
+    outline: none;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  a *,
+  a *::before,
+  a *::after {
+    text-decoration: none !important;
+  }
+
+  a:visited,
+  a:hover,
+  a:focus,
+  a:active {
+    color: inherit;
+    text-decoration: none !important;
+    outline: none;
+  }
+
+  :where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+    outline: 3px solid #d4141a !important;
+    outline-offset: 3px !important;
+  }
+
+  img,
+  picture,
+  video,
+  canvas,
+  svg {
+    max-width: 100%;
+  }
+
+  img,
+  video {
+    display: block;
+    height: auto;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  ul,
+  ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p {
+    margin: 0;
+  }
+
+  #__next {
+    min-height: 100vh;
+    overflow-x: clip;
+  }
+
+  body.site-nav-open {
+    overflow: hidden;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {}
+
+/* The shared Home header remains in normal flow on the newer long-form pages. */
+@media (min-width: 1041px) {
+  body:has(.prem-site-content) .industify_fn_header {
+    position: relative;
+    background-color: var(--pm-nav-bg, rgba(255, 255, 255, 0.97));
+    border-bottom: 1px solid var(--pm-nav-border, #e2e8f0);
+  }
+}
+
+/* Products mega-menu links land below the sticky mobile header. */
+#components,
+#fabrication,
+#press-shop,
+#steel-processing,
+#consumer-durables,
+#logistics,
+#custom-components,
+#cooler-components,
+#oem-odm {
+  scroll-margin-top: 112px;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --site-header-height: 60px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --site-header-height: 68px;
+  }
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --site-header-height: 72px;
+  }
+}
+
+@layer components {
+  .home-typography {
+    --font-sans: var(--font-home);
+    --font-display: var(--font-home);
+    --font-hero: var(--font-home);
+    font-family: var(--font-home);
+    font-weight: 600;
+  }
+
+  .home-typography :is(h1, h2, h3, h4, h5, h6, strong, b, .font-bold, .font-extrabold) {
+    font-weight: 700 !important;
+  }
+
+  .home-typography :is(.font-medium, .font-semibold) {
+    font-weight: 600 !important;
+  }
+
+  .home-typography .font-black,
+  .home-typography .home-heavy {
+    font-weight: 800 !important;
+  }
+
+  .site-section {
+    padding-block: var(--site-section-space);
+  }
+
+  .site-surface-card {
+    border-radius: var(--radius-panel);
+    box-shadow: var(--shadow-panel);
+  }
+
+  .site-footer-card {
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: var(--radius-panel);
+    background: rgba(255, 255, 255, 0.06);
+    box-shadow: 0 22px 45px rgba(0, 0, 0, 0.12);
+  }
+
+  .plants-map {
+    width: 100%;
+    height: 100px;
+    overflow: hidden;
+    border-radius: var(--radius-panel);
+  }
+
+  .leaflet-container {
+    width: 100%;
+    height: 100%;
+  }
+
+  .custom-plant-marker {
+    background: transparent;
+    border: none;
+  }
+
+  .marker-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .marker-pin {
+    position: relative;
+    width: 32px;
+    height: 32px;
+    border: 4px solid #ffffff;
+    border-radius: 999px;
+    background-color: #ef4444;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+  }
+
+  .marker-pin::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -8px;
+    width: 0;
+    height: 0;
+    transform: translateX(-50%);
+    border-right: 8px solid transparent;
+    border-left: 8px solid transparent;
+    border-top: 12px solid #ef4444;
+  }
+
+  .marker-label {
+    margin-top: 6px;
+    white-space: nowrap;
+    border: 2px solid #ef4444;
+    border-radius: 12px;
+    background-color: #ffffff;
+    padding: 4px 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #ef4444;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  }
+
+  .marker-label-compact {
+    border-radius: 10px;
+    padding: 3px 8px;
+    font-size: 11px;
+  }
+
+  .plant-popup {
+    min-width: 200px;
+  }
+
+  .plant-popup-title {
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .plant-popup-copy {
+    margin-top: 8px;
+    font-size: 12px;
+    color: #666666;
+  }
+
+  .leaflet-popup-content-wrapper,
+  .leaflet-popup-tip {
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.2);
+  }
+
+  .leaflet-popup-content-wrapper {
+    border-radius: 8px;
+  }
+
+  .leaflet-popup-content,
+  .leaflet-popup-content strong,
+  .leaflet-popup-content p {
+    color: #000000 !important;
+  }
+
+  .leaflet-control-zoom a {
+    position: relative;
+    overflow: hidden;
+    color: transparent !important;
+    text-indent: -9999px;
+  }
+
+  .leaflet-control-zoom-in::before,
+  .leaflet-control-zoom-out::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000000;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1;
+    text-indent: 0;
+  }
+
+  .leaflet-control-zoom-in::before {
+    content: "+";
+  }
+
+  .leaflet-control-zoom-out::before {
+    content: "-";
+  }
+
+  .leaflet-control-attribution {
+    display: none !important;
+  }
+}
+
+/*
+ * The legacy Prem stylesheets are unlayered and reset all margins after the
+ * Tailwind component layer, so these containers must also be unlayered. Their
+ * dimensions mirror the production `.container` used by the shared header and
+ * footer: 1250px wide with 40/20/10px gutters.
+ */
+.container-site,
+.site-shell,
+.site-shell-tight,
+.client-band-shell {
+  width: 100%;
+  max-width: 1250px;
+  margin-inline: auto;
+  padding-inline: 40px;
+}
+
+@media (max-width: 1040px) {
+  .container-site,
+  .site-shell,
+  .site-shell-tight,
+  .client-band-shell {
+    padding-inline: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container-site,
+  .site-shell,
+  .site-shell-tight,
+  .client-band-shell {
+    padding-inline: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .plants-map {
+    height: 220px;
+  }
+}
+
+/* Copied from the Prem Industries landing pages' scoped intro styles. */
+.intro-shell {
+  width: 100%;
+  overflow-x: clip;
+}
+
+.intro-shell .hero-text {
+  animation: heroTextFadeUp 0.7s ease-out both;
+}
+
+@keyframes heroTextFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-shell .hero-text {
+    animation: none;
+  }
+}
+
+/* ========================================================================
+   Page layout & alignment normalization — prem.css
+   Ensures consistent container width, removes legacy float/clear drift,
+   and keeps the footer pinned to the bottom on all (prem) pages:
+   injection-molding, sheet-metal-components, whatsnew, quality,
+   infrastructure, locations, clients, about, etc.
+   ======================================================================== */
+
+/* Make the shell a flex column so the footer sticks to the bottom
+   even on short pages (whatsnew, injection molding, sheet metal, etc.) */
+.industify_fn_wrapper_all {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Override legacy float-based layout inside modern Tailwind content so it is not
+   pushed to the left or broken by clear:both, without breaking header/footer */
+.prem-site-content * {
+  float: none !important;
+  clear: none !important;
+}
+
+/* Restore base.css .container centering & gutters when Tailwind Preflight is loaded */
+.industify_fn_wrapper_all .container {
+  width: 100%;
+  max-width: 1250px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 40px;
+  padding-right: 40px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1040px) {
+  .industify_fn_wrapper_all .container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .industify_fn_wrapper_all .container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+/* Consistent section container width across all pages */
+.prem-site-content > * {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Remove legacy preloader/stuck body overflow that can shift content */
+body.premloader_loaded,
+body.preloader_loaded {
+  overflow-x: hidden;
+}
+
+/* Ensure all page content areas use consistent max-width */
+.prem-site-content section,
+.prem-site-content .intro-shell {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Fix any legacy margin drift on direct children of the shell */
+.industify-next-body {
+  display: block !important;
+  width: 100%;
+}
+
+/* ========================================================================
+   Mobile hamburger navbar redesign — prem.css
+   Clean, modern mobile drawer matching the reference design:
+   top bar with contact info + search + close X, logo left,
+   toggle hamburger → X animation, clean menu items with submenu chevrons.
+   ======================================================================== */
+
+/* Mobile top bar inside the drawer */
+.pm-mobile-topbar {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px 20px 16px;
+  border-bottom: 1px solid #eaeaea;
+  background: #fff;
+}
+
+.pm-mobile-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pm-mobile-contact a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0b3378;
+  text-decoration: none;
+}
+
+.pm-mobile-contact a svg {
+  color: #0b3378;
+}
+
+.pm-mobile-topbar-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.pm-mobile-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: #f4645a;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.pm-mobile-close-x span {
+  display: block;
+  position: absolute;
+  width: 20px;
+  height: 2px;
+  background: #fff;
+  border-radius: 2px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.pm-mobile-close-x span:nth-child(1) {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.pm-mobile-close-x span:nth-child(2) {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+/* Drawer */
+.pm-mobile-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #fff;
+  overflow-y: auto;
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+  box-shadow: -4px 0 20px rgba(0, 0, 0, 0.08);
+  max-width: 100vw;
+  width: 100%;
+}
+
+.pm-mobile-drawer.is-open {
+  transform: translateX(0);
+}
+
+.pm-mobile-drawer[hidden] {
+  display: none !important;
+}
+
+.pm-mobile-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 20px;
+  margin: 0;
+  list-style: none;
+}
+
+/* Hamburger toggle button */
+.pm-mobile-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  border: 1px solid #0b3378;
+  border-radius: 8px;
+  cursor: pointer;
+  padding: 0;
+  position: relative;
+}
+
+.pm-mobile-toggle-lines {
+  position: relative;
+  width: 24px;
+  height: 18px;
+}
+
+.pm-mobile-toggle-lines span {
+  display: block;
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #0b3378;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.pm-mobile-toggle-lines span:nth-child(1) {
+  top: 0;
+}
+
+.pm-mobile-toggle-lines span:nth-child(2) {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.pm-mobile-toggle-lines span:nth-child(3) {
+  bottom: 0;
+}
+
+/* Active (X) state */
+.pm-mobile-toggle.is-active .pm-mobile-toggle-lines span:nth-child(1) {
+  top: 50%;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.pm-mobile-toggle.is-active .pm-mobile-toggle-lines span:nth-child(2) {
+  opacity: 0;
+}
+
+.pm-mobile-toggle.is-active .pm-mobile-toggle-lines span:nth-child(3) {
+  bottom: 50%;
+  transform: translateY(50%) rotate(-45deg);
+}
+
+/* Menu items */
+.pm-mobile-item {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.pm-mobile-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pm-mobile-link {
+  display: block;
+  padding: 14px 4px;
+  font-size: 17px;
+  font-weight: 700;
+  color: #0b3378;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.pm-mobile-link.is-active,
+.pm-mobile-link[aria-current="page"] {
+  color: #e92227;
+}
+
+.pm-mobile-link--single {
+  padding-left: 0;
+}
+
+.pm-mobile-expand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  color: #0b3378;
+}
+
+.pm-mobile-expand svg {
+  stroke: #0b3378;
+}
+
+.pm-mobile-chevron.is-open {
+  transform: rotate(180deg);
+}
+
+/* Submenu */
+.pm-mobile-submenu {
+  margin: 0;
+  padding: 0 0 0 18px;
+  list-style: none;
+  border-left: 1px solid #f0f0f0;
+}
+
+.pm-mobile-group {
+  margin: 12px 0;
+}
+
+.pm-mobile-group-heading {
+  display: block;
+  padding: 10px 4px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #0b3378;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.pm-mobile-sublink {
+  display: block;
+  padding: 10px 4px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+  text-decoration: none;
+  border-left: 3px solid transparent;
+}
+
+.pm-mobile-sublink.is-active,
+.pm-mobile-sublink[aria-current="page"] {
+  color: #0b3378;
+  border-left-color: #e92227;
+}
+
+.pm-mobile-sublink.pm-mobile-portfolio-link {
+  margin-top: 8px;
+  padding-top: 12px;
+  border-top: 1px solid #f0f0f0;
+  color: #e92227;
+  font-weight: 700;
+}
+
+/* Hide legacy hamburger CSS rules that conflict */
+.industify_fn_mobilemenu_wrap .pm-mobile-toggle {
+  border-color: #0b3378 !important;
+}
+
+@media (min-width: 1041px) {
+  .pm-mobile-drawer,
+  .logo_hamb,
+  .pm-mobile-topbar {
+    display: none !important;
+  }
+}
+
+/* ==========================================================================
+   Contact Page — Light Theme Overrides
+   Replaces the legacy dark contact template with a light, accessible design.
+   ========================================================================== */
+
+/* Page title banner — light background */
+.industify_fn_pagetitle .title_holder {
+  background: #fff !important;
+}
+.industify_fn_pagetitle h3 {
+  color: #14254c !important;
+}
+.industify_fn_breadcrumbs a,
+.industify_fn_breadcrumbs span.bread-current {
+  color: #5e5e6a !important;
+}
+.industify_fn_breadcrumbs a:hover {
+  color: #d4141a !important;
+}
+
+/* Contact section container — light */
+.industify_fn_contact {
+  background: #fff !important;
+}
+
+/* Contact form panel — light instead of dark #0d0e13 */
+.contact_holder .contact_left {
+  background-color: #ffffff !important;
+  border: 1px solid var(--color-brand-border, #d9e1f0) !important;
+}
+.contact_holder .contact_left h3 {
+  background: #f6f8fc !important;
+  color: #14254c !important;
+  border-bottom: 1px solid var(--color-brand-border, #d9e1f0) !important;
+}
+.contact_holder .contact_left form {
+  background: transparent !important;
+}
+
+/* Form inputs — light */
+.contact_left textarea,
+.contact_left input[type="text"],
+.contact_left input[type="email"] {
+  background-color: #ffffff !important;
+  border: 1px solid #c9cfd6 !important;
+  color: #14141c !important;
+}
+.contact_left textarea:focus,
+.contact_left input[type="text"]:focus,
+.contact_left input[type="email"]:focus {
+  border-color: #b33f12 !important;
+}
+
+/* Send Message button — keep brand red but ensure contrast on light bg */
+.contact_left a {
+  background-color: #d4141a !important;
+  color: #fff !important;
+}
+.contact_left a:hover {
+  background-color: #b31a1a !important;
+}
+
+/* Contact info / unit cards — light instead of dark */
+.fn_cs_location_list .title_holder {
+  background-color: #f6f8fc !important;
+  color: #14254c !important;
+  border: 1px solid var(--color-brand-border, #d9e1f0) !important;
+}
+.fn_cs_location_list .title_holder h3 {
+  color: #14254c !important;
+}
+.fn_cs_location_list .content_holder {
+  background-color: #ffffff !important;
+  color: #5e5e6a !important;
+  border: 1px solid var(--color-brand-border, #d9e1f0) !important;
+  border-top: none !important;
+}
+.fn_cs_location_list .content_holder li {
+  color: #5e5e6a !important;
+}
+.fn_cs_location_list .content_holder a {
+  color: #d4141a !important;
+}
+.fn_cs_location_list .icon {
+  background-color: #d4141a !important;
+}
+
+/* Location card image area — keep imagery but ensure no dark overlay */
+.fn_cs_location_list .abs_img {
+  filter: brightness(1) contrast(1) !important;
+}
+
+/* Responsive — light theme preserved */
+@media (max-width: 1040px) {
+  .contact_holder .contact_left {
+    background-color: #ffffff !important;
+  }
+  .contact_holder .contact_left h3 {
+    background: #f6f8fc !important;
+    color: #14254c !important;
+  }
+  .fn_cs_location_list .title_holder {
+    background-color: #f6f8fc !important;
+  }
+  .fn_cs_location_list .content_holder {
+    background-color: #ffffff !important;
+  }
+}
+
+/* ==========================================================================
+   Prem Industries — Corporate Footer Redesign
+   Deep navy background, red brand accents, four-column desktop layout.
+   No gradients, rounded cards, glassmorphism, shadows or unnecessary motion.
+   ========================================================================== */
+
+@layer components {
+  .prem-footer {
+    background-color: var(--color-brand-navy-deep, #001041);
+    color: var(--color-brand-white, #ffffff);
+    position: relative;
+  }
+
+  /* Decorative angular geometric element (top area) — behind content. */
+  .prem-footer-decoration {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    opacity: 0.06;
+    background-image:
+      linear-gradient(
+        140deg,
+        transparent 48%,
+        rgba(255, 255, 255, 0.04) 48%,
+        rgba(255, 255, 255, 0.04) 52%,
+        transparent 52%
+      );
+    background-size: 200% 200%;
+    background-position: 0% 0%;
+    pointer-events: none;
+  }
+
+  /* Restrained red diagonal accent towards bottom-right corner. */
+  .prem-footer-accent {
+    position: absolute;
+    right: -60px;
+    bottom: -60px;
+    width: 420px;
+    height: 420px;
+    z-index: 0;
+    opacity: 0.10;
+    background: repeating-linear-gradient(
+      135deg,
+      transparent,
+      transparent 14px,
+      var(--color-brand-red, #d4141a) 14px,
+      var(--color-brand-red, #d4141a) 16px
+    );
+    pointer-events: none;
+  }
+
+  .prem-footer-inner {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    margin-inline: auto;
+    padding-block: 52px 36px;
+    padding-inline: clamp(20px, 3.5vw, 64px);
+    box-sizing: border-box;
+  }
+
+  @media (min-width: 1200px) {
+    .prem-footer-inner {
+      padding-block: 56px 40px;
+    }
+  }
+
+  .prem-footer-columns {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+  }
+
+  @media (min-width: 768px) and (max-width: 1199px) {
+    .prem-footer-columns {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: clamp(28px, 5vw, 56px);
+      row-gap: 30px;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .prem-footer-columns {
+      /* The separator is a real grid item, so desktop needs five tracks:
+         brand, separator and the three navigation columns. */
+      grid-template-columns:
+        minmax(280px, 1.35fr)
+        1px
+        minmax(220px, 1.15fr)
+        minmax(178px, 0.82fr)
+        minmax(210px, 0.98fr);
+      gap: clamp(18px, 2vw, 36px);
+    }
+  }
+
+  .prem-footer-col {
+    min-width: 0;
+  }
+
+  /* Column 1 — Brand & Contact */
+  .footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .footer-logo-link {
+    display: block;
+  }
+
+  .footer-logo {
+    width: 180px;
+    height: auto;
+    display: block;
+  }
+
+  .footer-description {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.72);
+    margin: 0;
+  }
+
+  .footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .footer-contact-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .footer-contact-row svg {
+    color: var(--color-brand-red, #d4141a);
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .footer-contact-text {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .footer-contact-value {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  .footer-contact-value:hover {
+    color: var(--color-brand-red, #d4141a);
+  }
+
+  /* Vertical separator between brand and navigation columns. */
+  .prem-footer-separator {
+    display: none;
+    border-inline-start: 1px solid rgba(255, 255, 255, 0.10);
+    height: auto;
+    align-self: start;
+    margin-top: 8px;
+  }
+
+  @media (min-width: 1200px) {
+    .prem-footer-separator {
+      display: block;
+      width: 1px;
+      min-height: 100%;
+    }
+  }
+
+  /* Navigation groups */
+  .nav-group {
+    margin-bottom: 18px;
+  }
+
+  .nav-heading {
+    font-family: var(--font-display, var(--font-sans));
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--color-brand-white, #ffffff);
+    margin: 0 0 8px 0;
+    padding-bottom: 5px;
+    position: relative;
+  }
+
+  .nav-heading::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 28px;
+    height: 2px;
+    background-color: var(--color-brand-red, #d4141a);
+  }
+
+  .nav-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .footer-link {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    transition: color 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    line-height: 1.45;
+  }
+
+  .footer-link:hover {
+    color: var(--color-brand-red, #d4141a);
+  }
+
+  .footer-link-chevron {
+    color: var(--color-brand-red, #d4141a);
+    opacity: 0.6;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+  }
+
+  .footer-link:hover .footer-link-chevron {
+    opacity: 1;
+    transform: translateX(2px);
+  }
+
+  /* Focus states for accessibility. */
+  .footer-link:focus-visible,
+  .footer-contact-value:focus-visible {
+    outline: 3px solid var(--color-brand-red, #d4141a);
+    outline-offset: 2px;
+  }
+
+  /* Bottom bar */
+  .prem-footer-divider {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    margin: 28px 0 20px 0;
+  }
+
+  .prem-footer-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  @media (min-width: 768px) {
+    .prem-footer-bottom {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+  }
+
+  .prem-footer-copyright {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.6);
+  }
+
+  .prem-footer-legal-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 24px;
+  }
+
+  .prem-footer-legal-list a {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  .prem-footer-legal-list a:hover,
+  .prem-footer-legal-list a:focus-visible {
+    color: var(--color-brand-red, #d4141a);
+  }
+
+  .prem-footer-legal-list a:focus-visible {
+    outline: 3px solid var(--color-brand-red, #d4141a);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  .prem-footer-social {
+    display: flex;
+    gap: 12px;
+  }
+
+  @media (min-width: 1200px) {
+    .footer-link {
+      white-space: nowrap;
+    }
+  }
+
+  .prem-footer-social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    color: rgba(255, 255, 255, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+  }
+
+  .prem-footer-social-link:hover,
+  .prem-footer-social-link:focus-visible {
+    color: var(--color-brand-red, #d4141a);
+    border-color: var(--color-brand-red, #d4141a);
+    transform: translateY(-2px);
+  }
+
+  .prem-footer-social-link svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+  }
+
+  .prem-footer-social-link:focus-visible {
+    outline: 3px solid var(--color-brand-red, #d4141a);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  /* Mobile accordions */
+  .accordion-group {
+    border-top: 1px solid rgba(255, 255, 255, 0.10);
+    margin: 0;
+  }
+
+  .accordion-button {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: none;
+    padding: 14px 4px 14px 0;
+    font-family: var(--font-display, var(--font-sans));
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--color-brand-white, #ffffff);
+    cursor: pointer;
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: color 0.2s ease;
+  }
+
+  .accordion-button:hover {
+    color: var(--color-brand-red, #d4141a);
+  }
+
+  .accordion-button:focus-visible {
+    outline: 3px solid var(--color-brand-red, #d4141a);
+    outline-offset: 2px;
+  }
+
+  .accordion-chevron {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+  }
+
+  .accordion-chevron.open {
+    transform: rotate(90deg);
+  }
+
+  .accordion-panel {
+    overflow: hidden;
+    max-height: 0;
+    opacity: 0;
+    transition: max-height 0.25s ease, opacity 0.2s ease;
+  }
+
+  .accordion-panel.open {
+    max-height: 600px;
+    opacity: 1;
+  }
+
+  .accordion-panel .nav-list {
+    padding-left: 4px;
+  }
+
+  /* Responsive nav group visibility: desktop shows regular groups, mobile shows accordions. */
+  .nav-group-mobile {
+    display: none;
+  }
+  .nav-group-desktop {
+    display: block;
+  }
+  @media (max-width: 767px) {
+    .nav-group-desktop {
+      display: none;
+    }
+    .nav-group-mobile {
+      display: block;
+    }
+  }
+
+  /* Reduced motion. */
+  @media (prefers-reduced-motion: reduce) {
+    .footer-link,
+    .footer-link-chevron,
+    .footer-contact-value,
+    .prem-footer-legal-list a,
+    .prem-footer-social-link,
+    .accordion-button,
+    .accordion-chevron,
+    .accordion-panel {
+      transition: none !important;
+      animation: none !important;
+    }
+    .accordion-panel.open {
+      max-height: none;
+      opacity: 1;
+    }
+  }
+}
+

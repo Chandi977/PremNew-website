@@ -1,0 +1,415 @@
+{
+  "categories": [
+    {
+      "slug": "premindustries",
+      "name": "Prem Industries",
+      "description": "Corrugation - Offset Print - Rigid Boxes - Flexible Solutions - Labels & Tapes - Steel - Metal Components"
+    },
+    {
+      "slug": "prempackaging",
+      "name": "Prempackaging",
+      "description": "Prem Industries provides world-class packaging solutions such as corrugated boxes, luxury boxes, flexible laminates, mono cartons, e-commerce packaging, and outer cartons."
+    },
+    {
+      "slug": "injectionmoulding",
+      "name": "Injection Moulding Products",
+      "description": "AC components, cooler parts, appliance housings, pallets, storage bins, totes and custom moulded components."
+    }
+  ],
+  "products": [
+    {
+      "category": "premindustries",
+      "slug": "packaging-solutions",
+      "name": "Packaging Solutions",
+      "image": "/img/products/home-hero-packaging.jpg",
+      "short": "Prem Industries provides world-class packaging solutions such as corrugated boxes, luxury boxes, flexible laminates, mono cartons, e-commerce packaging, and outer cartons. Our mission is to provide a company with tailor-made solutions as well as the flexibility to fill orders of all sizes and to consistently provide a superior product to our customers.",
+      "paragraphs": [
+        "Prem Industries provides world-class packaging solutions such as corrugated boxes, luxury boxes, flexible laminates, mono cartons, e-commerce packaging, and outer cartons. Our mission is to provide a company with tailor-made solutions as well as the flexibility to fill orders of all sizes and to consistently provide a superior product to our customers.",
+        "Our corrugated packaging is one of North India's leading, vertically integrated manufacturers, offering a broad range of converting capabilities and high-quality corrugated materials and machines designed to protect, promote, deliver and display your products.",
+        "Our business intelligence is derived from strategic insights and deep industry and market expertise to envision great ideas and packaging solutions that provide a unique business value."
+      ],
+      "features": [
+        "Corrugated boxes",
+        "Rigid boxes",
+        "Flexible laminates",
+        "Offset printed cartons"
+      ]
+    },
+    {
+      "category": "premindustries",
+      "slug": "sheet-metal-fabrication",
+      "name": "Sheet Metal Components",
+      "image": "/img/products/sheet-press.jpg",
+      "short": "Our sheet metal component capability includes alloyed steel single and double crank shaft with reverse operation and pneumatic presses, 45 MT to 315 MT machines, servo de-coiler units, powder coating and a complete tool room facility.",
+      "paragraphs": [
+        "Our sheet metal component capability includes alloyed steel single and double crank shaft with reverse operation and pneumatic presses, 45 MT to 315 MT machines, servo de-coiler units, powder coating and a complete tool room facility.",
+        "High precision presses meet level J151 standards with 8-side long guide rails and pneumatic clutch-brake units.",
+        "Crafting metal prototypes with quality and precision. Prem Industries India Limited will serve to be your trusted partner in providing top-tier sheet fabrication services. With a fully-equipped in-house tool room for preventive and immediate maintenance of moulds/tools, we will help you cater to all your fabrication needs with precision and quality.",
+        "We boast a cutting-edge infrastructure and innovative design for our sheet metal fabrication unit that sets new industry standards to deliver quality products to our customers. The factory is set up on a land of 22000 sq. mt area. The build-up area is about 4.5 lakh sq. ft having 3 floors."
+      ],
+      "features": [
+        "Alloyed steel single and double crank shaft presses",
+        "Pneumatic presses",
+        "45 MT to 315 MT machines",
+        "Servo de-coiler units",
+        "Powder coating",
+        "Complete tool room facility"
+      ]
+    },
+    {
+      "category": "premindustries",
+      "slug": "injection-moulding-systems",
+      "name": "Plastic Injection Moulding",
+      "image": "/img/products/injection-line.webp",
+      "short": "Prem Industries India Limited supports OEM plastic components, consumer durables, and industrial assemblies with injection moulding capacity from 160 to 3000 tons, backed by a production setup built for repeatability, scale, and delivery confidence.",
+      "paragraphs": [
+        "Prem Industries India Limited supports OEM plastic components, consumer durables, and industrial assemblies with injection moulding capacity from 160 to 3000 tons, backed by a production setup built for repeatability, scale, and delivery confidence."
+      ],
+      "features": [
+        "OEM plastic components",
+        "Consumer durables",
+        "Industrial assemblies",
+        "160 to 3000 tons capacity"
+      ]
+    },
+    {
+      "category": "premindustries",
+      "slug": "chimney-odm",
+      "name": "Now Entering Chimney and ODM Segment",
+      "image": "/img/products/home-chimney.jpeg",
+      "short": "Innovation-led chimney solutions built for modern kitchens.",
+      "paragraphs": [
+        "Now Entering Chimney and ODM Segment",
+        "Innovation-led chimney solutions built for modern kitchens."
+      ],
+      "features": [
+        "Now Entering Chimney and ODM Segment",
+        "Innovation-led chimney solutions built for modern kitchens."
+      ]
+    },
+    {
+      "slug": "corrugated-boxes",
+      "name": "Corrugated Boxes",
+      "category": "prempackaging",
+      "image": "/Website Img/corrugated-boxes-2.jpg",
+      "short": "We box the best so it unboxes the best. What makes a corrugated packaging the best? We believe its high grade material technology, quality, research and machinery. We are delivering packages of excellence in the form of 3/5/7 Ply Corrugated Box, Fruit Trays, Bins, Corrugated Pallets, Pizza Boxes/E Fluted Cartons, PDQ/Displays and more. The use of advanced machinery and well curated processes make our packaging stand out.",
+      "paragraphs": [
+        "We box the best so it unboxes the best. What makes a corrugated packaging the best? We believe its high grade material technology, quality, research and machinery. We are delivering packages of excellence in the form of 3/5/7 Ply Corrugated Box, Fruit Trays, Bins, Corrugated Pallets, Pizza Boxes/E Fluted Cartons, PDQ/Displays and more. The use of advanced machinery and well curated processes make our packaging stand out.",
+        "High grade material technology, quality, research and machinery make our corrugated packaging stand out.",
+        "Our corrugated boxes are available in 3-ply, 5-ply, and 7-ply configurations to suit various weight requirements and application needs. Each box is engineered for optimal strength-to-weight ratio, providing superior protection during storage and transit.",
+        "Sustainability is at the core of our packaging solutions. All our corrugated boxes are made from recyclable materials and are themselves fully recyclable, supporting your brand's environmental commitments while delivering premium performance.",
+        "We offer custom printing and design services for corrugated boxes, allowing your brand to stand out on the shelf. From simple logos to full-color artwork, we transform your packaging into a powerful marketing tool.",
+        "Manufacturing excellence defines our corrugated production capabilities. With state-of-the-art converting machinery and rigorous quality control processes, we ensure consistent box integrity and performance across every production run. Our vertically integrated facility allows us to maintain strict quality standards from raw material to finished product.",
+        "Prem Industries has been a trusted corrugated packaging partner since 1977, when we installed our first foot-operated corrugation machine. Decades of experience have refined our processes, enabling us to serve diverse industries including FMCG, retail, automotive, and industrial sectors with reliable, repeat-order execution and innovative packaging solutions."
+      ],
+      "features": [
+        "3/5/7 Ply Corrugated Box",
+        "Fruit Trays, Bins, Corrugated Pallets",
+        "Pizza Boxes/E Fluted Cartons",
+        "PDQ/Displays",
+        "Custom printing available",
+        "Eco-friendly and recyclable materials",
+        "Multiple ply configuration options",
+        "Superior strength-to-weight ratio",
+        "Vertical integration for quality control"
+      ]
+    },
+    {
+      "slug": "offset-printed-cartons-folding-cartons",
+      "name": "Offset Printed Cartons/Folding Cartons",
+      "category": "prempackaging",
+      "image": "/Website Img/offset-printed-cartons.jpg",
+      "short": "We have the greatest workforce and equipment to create specialised folding cartons for a variety of product categories and marketplaces. We provide customised folding cartons with top-notch printing options.",
+      "paragraphs": [
+        "We have the greatest workforce and equipment to create specialised folding cartons for a variety of product categories and marketplaces. We provide customised folding cartons with top-notch printing options.",
+        "As a major manufacturer of folding cartons, multipacks, paperboard, and labels, we collaborate with a range of firms and companies and provide a broad range of capabilities. We create solutions for businesses that make food, serve food, make beverages, sell pharmaceuticals, healthcare and beauty items, general household products or make express mail envelopes.",
+        "Our state-of-the-art printing facilities utilize advanced offset technology to deliver vibrant, long-lasting graphics that enhance brand visibility and product appeal. We handle everything from simple spot colors to full-process four-color printing.",
+        "Sustainability is integrated into our packaging solutions. We offer recyclable paperboard options and environmentally friendly inks, helping brands reduce their environmental footprint while maintaining premium presentation quality.",
+        "With decades of experience in the packaging industry, we understand the unique requirements of different marketplaces. Our team provides expert guidance on structural design, material selection, and printing techniques to ensure your cartons protect products and stand out on retail shelves.",
+        "Our design team works closely with clients to develop custom carton structures that optimize product protection, shelf impact, and supply chain efficiency. From die-cut windows to specialized closures, we engineer form and function in equal measure.",
+        "We offer just-in-time delivery and flexible order quantities to support businesses of all sizes, from startups requiring small batch runs to enterprise clients with high-volume recurring needs. Our logistics infrastructure ensures on-time delivery across India and export markets.",
+        "Prem Industries has been a packaging partner since 1977, continuously evolving our capabilities to meet changing market dynamics. Our longevity in the industry reflects our commitment to quality, innovation, and customer satisfaction across decades of service."
+      ],
+      "features": [
+        "Folding cartons",
+        "Multipacks and paperboard",
+        "Labels",
+        "Customised printing options",
+        "Offset printing capabilities",
+        "Eco-friendly inks and recyclable materials",
+        "Structural design expertise",
+        "Market-specific packaging solutions",
+        "Just-in-time delivery capabilities",
+        "Flexible order quantities for all business sizes"
+      ]
+    },
+    {
+      "slug": "flexible-laminates-pouches",
+      "name": "Flexible Laminates & Pouches",
+      "category": "prempackaging",
+      "image": "/Website Img/flexible-laminates.jpg",
+      "short": "Flexible packaging means a reliable choice for your brand or goods. With custom flexible laminates and pouches, your company can go from average to spectacular. Our assortment of cutting-edge flexible laminates and pouches is composed of high-quality material, is thin, and lets you choose the best option to seal and safeguard your items.",
+      "paragraphs": [
+        "Flexible packaging means a reliable choice for your brand or goods. With custom flexible laminates and pouches, your company can go from average to spectacular. Our assortment of cutting-edge flexible laminates and pouches is composed of high-quality material, is thin, and lets you choose the best option to seal and safeguard your items.",
+        "Our unique flexible laminates and pouches are produced just by us.",
+        "Prem Industries offers a wide range of flexible packaging solutions including stand-up pouches, flat pouches, and custom-shaped bags designed to maximize shelf appeal and product protection. Our materials provide excellent barrier properties against moisture, oxygen, and contaminants.",
+        "We understand that every product has unique packaging needs. Our team works closely with clients to develop custom flexible packaging solutions tailored to specific product dimensions, storage requirements, and branding objectives, ensuring optimal performance and visual impact.",
+        "Our flexible laminates feature advanced multi-layer construction that provides superior barrier protection against moisture, oxygen, and light, extending product shelf life and maintaining freshness for food, pharmaceutical, and consumer goods.",
+        "Sustainability drives our flexible packaging innovation. We prioritize eco-friendly materials and manufacturing processes that reduce environmental impact while maintaining premium performance. Our recyclable and compostable options help brands meet their sustainability goals without compromising on quality or functionality.",
+        "Prem Industries has been manufacturing flexible packaging solutions since 1977, building decades of expertise in lamination, printing, and converting technologies. Our experienced team collaborates with clients across FMCG, retail, healthcare, and industrial sectors to deliver packaging that enhances shelf appeal, protects products, and supports brand storytelling through innovative design and functional excellence."
+      ],
+      "features": [
+        "Pre-made bags",
+        "Stand-up pouches",
+        "High performance courier bags",
+        "Extrusion lamination, printing, slitting and converting",
+        "Custom barrier properties available",
+        "Wide range of sizes and styles",
+        "Eco-friendly and recyclable materials",
+        "Advanced multi-layer barrier protection",
+        "Sustainable manufacturing practices"
+      ]
+    },
+    {
+      "slug": "retort-packaging",
+      "name": "Retort Packaging",
+      "category": "prempackaging",
+      "image": "/Website Img/retort-packaging.jpg",
+      "short": "Retort packaging is making life easier! Our pouches are heat-resistant laminated plastic, semi-rigid, flexible packages that are well-designed, resource-efficient and space-efficient. They are best suitable for keeping products like soups, pasta, rice, sauces, and cook-in-a-bag meals sealed and sterilized in these pouches with a maximum temperature of 121°C.",
+      "paragraphs": [
+        "Retort packaging is making life easier! Our pouches are heat-resistant laminated plastic, semi-rigid, flexible packages that are well-designed, resource-efficient and space-efficient. They are best suitable for keeping products like soups, pasta, rice, sauces, and cook-in-a-bag meals sealed and sterilized in these pouches with a maximum temperature of 121°C.",
+        "These retort pouches are extremely cost-effective to ship because the strong packaging keeps them safe throughout travel.",
+        "Our retort packaging solutions are engineered for maximum temperature resistance up to 121°C, ensuring food safety and product integrity during sterilization processes. The multi-layer laminated construction provides an effective barrier against moisture, oxygen, and contaminants.",
+        "Designed specifically for ready-to-eat meals, soups, sauces, and cook-in-bag applications, our retort pouches extend shelf life without requiring refrigeration, reducing logistics costs and carbon footprint.",
+        "We offer custom pouch sizes and shapes tailored to specific product requirements, with options for easy-open features, spouts, and tear notches that enhance consumer convenience and product accessibility.",
+        "Prem Industries has been a pioneer in retort packaging since 1977, continuously innovating our laminated structures to meet evolving food safety standards and customer needs across global markets.",
+        "Our quality control processes include comprehensive testing at every production stage, from raw material inspection to final product verification, ensuring consistent performance and compliance with international food safety regulations such as FDA, EU, and FSSAI standards.",
+        "We provide comprehensive technical support to clients including packaging design consultation, shelf-life studies, and process optimization to maximize the efficiency of retort cooking parameters and achieve optimal product quality."
+      ],
+      "features": [
+        "Heat-resistant laminated plastic",
+        "Semi-rigid, flexible packages",
+        "Resource-efficient and space-efficient",
+        "Suitable for maximum temperature of 121°C",
+        "Superior barrier protection",
+        "Cost-effective shipping solutions",
+        "Custom sizes and shapes available",
+        "Easy-open features and consumer convenience",
+        "Proven since 1977 with continuous innovation",
+        "FDA/FSSAI compliant quality standards"
+      ]
+    },
+    {
+      "slug": "rigid-boxes",
+      "name": "Luxury Rigid Boxes",
+      "category": "prempackaging",
+      "image": "/Website Img/rigid-boxes.jpg",
+      "short": "We are engaged in manufacturing and supplying stiff firm Luxury Rigid Boxes for decades. Carrying huge volumes of industrial expertise is desired nowadays and reflects in our boxes' eternal sheen and class attached to them.",
+      "paragraphs": [
+        "We are engaged in manufacturing and supplying stiff firm Luxury Rigid Boxes for decades. Carrying huge volumes of industrial expertise is desired nowadays and reflects in our boxes' eternal sheen and class attached to them.",
+        "A vast selection of specialty papers makes sure that we can customize our premium boxes exactly to fit your tastes. Available in posh colour combinations to cater to the niche market, we also customize the boxes with your logos and emboss them.",
+        "Our rigid boxes are crafted from high-quality paperboard that provides superior durability and a premium unboxing experience. Each box is engineered to maintain structural integrity while showcasing your brand's luxury appeal.",
+        "Customization options include embossing, debossing, foil stamping, spot UV, and magnetic closures, allowing you to create a truly unique unboxing experience that reflects your brand's prestige and attention to detail.",
+        "Sustainable luxury is achieved through our use of recycled paperboard materials and environmentally conscious manufacturing processes, enabling premium presentation with reduced environmental impact.",
+        "Prem Industries combines decades of rigid box manufacturing expertise with modern design capabilities to deliver packaging that protects your products and elevates your brand's perceived value in the luxury market.",
+        "We offer complementary interior packaging solutions such as custom inserts, dividers, and cushioning materials that enhance product protection and presentation. Our interior design team works to create cohesive unboxing experiences that delight customers and reinforce brand value.",
+        "Our client collaboration process begins with understanding your brand identity, target market, and product specifications, followed by concept development, prototyping, and final production with rigorous quality assurance at every stage."
+      ],
+      "features": [
+        "Stiff firm Luxury Rigid Boxes",
+        "Specialty papers",
+        "Custom logos and embossing",
+        "Posh colour combinations",
+        "Premium finishing options (foil, spot UV, embossing)",
+        "Magnetic and ribbon closures available",
+        "Sustainable recycled materials",
+        "Luxury unboxing experience design",
+        "Custom interior inserts and dividers",
+        "Brand collaboration from concept to production"
+      ]
+    },
+    {
+      "slug": "paper-mailer-bags",
+      "name": "Paper Mailer Bags",
+      "category": "prempackaging",
+      "image": "/Website Img/paper-mailer-bags.jpg",
+      "short": "Get an innovative mix of paper and the strength and flexibility of plastic in mailer bags. We manufacture different sizes of paper mailer bags that are used by courier, parcel & freight firms for online order delivery, secure mailing, storage of sensitive data and the secure movement of their client's documents and consignments.",
+      "paragraphs": [
+        "Get an innovative mix of paper and the strength and flexibility of plastic in mailer bags. We manufacture different sizes of paper mailer bags that are used by courier, parcel & freight firms for online order delivery, secure mailing, storage of sensitive data and the secure movement of their client's documents and consignments.",
+        "Our mailer bag has peel-and-seal strips for easy closure and reuse. Open along the perforated line, remove the strip, and reseal it if you wish to reuse it.",
+        "Our paper mailer bags provide an eco-friendly alternative to traditional plastic shipping mailers, combining the sustainability of paper with the durability needed for transit protection. They are 100% curbside recyclable in most municipal recycling streams.",
+        "Available in a wide range of sizes from small sample mailers to large freight bags, our products accommodate everything from document security to heavy-duty e-commerce shipping needs. Custom sizing is available upon request.",
+        "The peel-and-seal adhesive strip offers reusable closure convenience, allowing recipients to open and reseal multiple times without compromising security. This feature is ideal for return shipments, product exchanges, and sample distribution.",
+        "Prem Industries has been manufacturing paper packaging solutions since 1977, with extensive expertise in laminating techniques that ensure consistent strength, flexibility, and performance across varying environmental conditions and weight loads.",
+        "Our quality assurance team conducts rigorous testing on adhesive strength, tear resistance, and durability under various temperature and humidity conditions to ensure consistent performance in diverse shipping environments across India and international markets.",
+        "We sustainability commit to responsible sourcing of paper materials and continuous improvement in our manufacturing processes to minimize waste and environmental impact while delivering premium packaging solutions."
+      ],
+      "features": [
+        "Peel-and-seal strips",
+        "Reusable closure",
+        "Multiple sizes",
+        "Courier, parcel and freight applications",
+        "Eco-friendly and 100% recyclable",
+        "Custom sizing available",
+        "Adhesive strip for multiple reuses",
+        "Decades of paper packaging expertise",
+        "Rigorous quality assurance testing",
+        "Responsible material sourcing"
+      ]
+    },
+    {
+      "slug": "2-ply-corrugated-mailer-bags",
+      "name": "2 Ply Corrugated Mailer Bags",
+      "category": "prempackaging",
+      "image": "/Website Img/2-ply-corrugated-mailer-bags.jpg",
+      "short": "We deliver high-quality corrugated mailer bags that are innovative, 100% recyclable, and a great alternative to polythene mailing bags. They are manufactured with advanced machinery and material technology.",
+      "paragraphs": [
+        "We deliver high-quality corrugated mailer bags that are innovative, 100% recyclable, and a great alternative to polythene mailing bags. They are manufactured with advanced machinery and material technology.",
+        "These bags are reusable mailers and are ideal for round-trip (two-way) fulfillment of samples, replacement parts, exchanges, returns and documents. The corrugated mailer bag features a hot ply strip, perforated line and level 4 ink.",
+        "Our 2-ply construction combines an outer corrugated layer with an inner smooth ply, providing enhanced strength while maintaining flexibility for easy handling and storage. This design offers superior puncture resistance compared to single-ply alternatives.",
+        "The hot ply strip and perforated line allow for clean, customizable opening sizes, making these mailers adaptable for various product dimensions. Level 4 ink printing ensures high-quality, smudge-resistant branding that lasts through multiple reuse cycles.",
+        "Designed for round-trip logistics, these mailers support return shipments, product exchanges, and sample distribution with durable construction that withstands repeated handling. The corrugated material provides excellent product protection during transit.",
+        "Prem Industries' 2-ply corrugated mailer bags represent a sustainable innovation in Indian packaging, offering a first-of-its-kind solution that reduces single-use polythene waste while maintaining premium protective qualities.",
+        "We offer custom printing options including brand logos, handling instructions, and safety warnings at level 4 print quality, transforming functional mailers into brand communication touchpoints that enhance unboxing experiences and reinforce brand identity.",
+        "Our sustainability initiative includes life cycle assessment of packaging materials, helping clients make informed decisions about reducing their environmental footprint while maintaining product protection standards."
+      ],
+      "features": [
+        "100% recyclable",
+        "Reusable round-trip mailers",
+        "Hot ply strip",
+        "Perforated line and level 4 ink",
+        "2-ply construction for enhanced strength",
+        "Customizable opening sizes",
+        "Sustainable alternative to polythene",
+        "Decades of corrugated expertise in Indian packaging",
+        "Custom level 4 printing options",
+        "Life cycle assessment support"
+      ]
+    },
+    {
+      "slug": "packpro-tapes",
+      "name": "BOPP and Paper Tapes",
+      "category": "prempackaging",
+      "image": "/Website Img/packpro-tapes.jpg",
+      "short": "We present BOPP & paper tapes with high holding power and reliable case-sealing capabilities. Our tapes adhere well to fiberboard, paper, film, and a variety of other substrates by reflecting excellent grip.",
+      "paragraphs": [
+        "We present BOPP & paper tapes with high holding power and reliable case-sealing capabilities. Our tapes adhere well to fiberboard, paper, film, and a variety of other substrates by reflecting excellent grip.",
+        "Apart from being easy-to-use and versatile, these tapes are ideal for manual hand rolls or automatic machine rolls for case sealing.",
+        "PackPro™ tapes feature advanced adhesive formulations that provide exceptional bonding strength while remaining cleanly removable without leaving residue, preserving packaging aesthetics and enabling reuse.",
+        "Our BOPP tapes offer superior UV resistance and temperature stability, making them suitable for outdoor storage and varying climate conditions commonly encountered in Indian supply chains and warehouse environments.",
+        "PackPro™ paper tapes are manufactured from sustainable sources and are fully recyclable alongside corrugated cartons, supporting circular economy initiatives for eco-conscious brands seeking to reduce their environmental footprint.",
+        "We provide custom tape width, core size, and printing options including brand logos, handling instructions, and safety warnings, transforming functional packaging into a brand communication touchpoint at every seal.",
+        "Prem Industries manufactures PackPro™ tapes since 1977, leveraging decades of adhesive technology expertise to deliver consistent performance across manual and automated packaging lines in FMCG, e-commerce, and industrial sectors.",
+        "Our research and development team continuously explores new adhesive materials and backing substrates to improve tape performance, reduce material usage, and enhance sustainability metrics across product lifecycles.",
+        "We offer value-added services such as tape cutting to length, custom packaging integration consulting, and supply chain optimization advice to help clients reduce overall packaging costs and improve efficiency."
+      ],
+      "features": [
+        "High holding power",
+        "Reliable case-sealing",
+        "Manual hand rolls or automatic machine rolls",
+        "Adheres to fibreboard, paper, film and other substrates",
+        "Residue-free removal",
+        "UV resistance and temperature stability",
+        "Recyclable paper tape options",
+        "Custom width, core size, and printing",
+        "R&D continuous improvement",
+        "Value-added service offerings"
+      ]
+    },
+    {
+      "slug": "rollabel-labels",
+      "name": "Label Stock",
+      "category": "prempackaging",
+      "image": "/Website Img/rollabel-labels.jpg",
+      "short": "Prem has always believed in bringing better ideas to the surface through technology. Introducing our new label stock line. Our label stock is an amalgamation of laminate & paper.",
+      "paragraphs": [
+        "Prem has always believed in bringing better ideas to the surface through technology. Introducing our new label stock line. Our label stock is an amalgamation of laminate & paper.",
+        "We adhere to your specific requirements, so label it whatever you see fit!",
+        "Our label stock combines laminate and paper materials to create a durable yet eco-friendly surface that accepts high-quality printing while maintaining recyclability in standard paper waste streams.",
+        "Available in various weights and finishes, our label stock accommodates diverse application methods from automated labeling lines to hand-applied solutions, ensuring compatibility with your production speed and requirements.",
+        "We offer custom die-cut shapes, sizes, and adhesive options including permanent, removable, and repositionable choices to meet specific product lifecycle and consumer experience goals.",
+        "Prem Industries' label stock line benefits from 1977 heritage in paper converting and lamination, with continuous innovation in material science to improve printability, sustainability, and performance across FMCG, pharmaceutical, and industrial labeling applications.",
+        "Our sustainable label options utilize water-based adhesives and recyclable face stocks, helping brands meet their environmental commitments without compromising on label durability or appearance.",
+        "We provide prototype development and testing services to ensure label performance on your specific packaging lines, including adhesion tests, print quality verification, and durability assessments under real-world conditions.",
+        "Our consultative approach involves working with brand teams to understand labeling requirements, regulatory compliance, and consumer experience goals, delivering tailored label solutions that enhance product visibility and shelf appeal."
+      ],
+      "features": [
+        "Laminate and paper construction",
+        "Label stock line",
+        "Customer-specific requirements",
+        "Various weights and finishes available",
+        "Custom die-cut shapes and sizes",
+        "Multiple adhesive options (permanent, removable, repositionable)",
+        "1977 heritage in paper converting and lamination",
+        "Sustainable water-based adhesive options",
+        "Prototype development and testing services",
+        "Consultative labeling solution approach"
+      ]
+    },
+    {
+      "category": "injectionmoulding",
+      "slug": "consumer-durables-components",
+      "name": "Consumer Durables",
+      "image": "/whatsnew/coolers/cooler2.jpeg",
+      "short": "AC components, cooler parts, appliance housings, and repeat-use home appliance parts.",
+      "paragraphs": [
+        "AC components, cooler parts, appliance housings, and repeat-use home appliance parts."
+      ],
+      "features": [
+        "AC components",
+        "Cooler parts",
+        "Appliance housings",
+        "Repeat-use home appliance parts"
+      ]
+    },
+    {
+      "category": "injectionmoulding",
+      "slug": "ecommerce-logistics-components",
+      "name": "E-commerce & Logistics Solutions",
+      "image": "/img/products/injection-line.webp",
+      "short": "Durable pallets, storage bins, and totes designed for heavy-duty operations.",
+      "paragraphs": [
+        "Durable pallets, storage bins, and totes designed for heavy-duty operations."
+      ],
+      "features": [
+        "Durable pallets",
+        "Storage bins",
+        "Totes",
+        "Heavy-duty operations"
+      ]
+    },
+    {
+      "category": "injectionmoulding",
+      "slug": "custom-moulded-components",
+      "name": "Custom Components",
+      "image": "/img/products/injection-machine.png",
+      "short": "Tailored moulding solutions engineered to meet product-specific industry requirements.",
+      "paragraphs": [
+        "Tailored moulding solutions engineered to meet product-specific industry requirements."
+      ],
+      "features": [
+        "Tailored moulding solutions",
+        "Product-specific requirements"
+      ]
+    },
+    {
+      "category": "injectionmoulding",
+      "slug": "cooler-components",
+      "name": "Cooler Components",
+      "image": "/whatsnew/coolers/cooler4.jpeg",
+      "short": "We manufacture cooler bodies, front grills, louvers, water tank housings, blower and fan assemblies, motor mounts, structural frames, plastic ducts, and assembly-ready sub-components.",
+      "paragraphs": [
+        "We manufacture cooler bodies, front grills, louvers, water tank housings, blower and fan assemblies, motor mounts, structural frames, plastic ducts, and assembly-ready sub-components."
+      ],
+      "features": [
+        "Cooler Bodies and Outer Cabinets",
+        "Front Grills and Louvers",
+        "Water Tank Housings",
+        "Blower and Fan Assemblies",
+        "Motor Mounts and Structural Frames",
+        "Plastic Ducts and Internal Functional Parts",
+        "Assembly-ready sub-components"
+      ]
+    }
+  ]
+}

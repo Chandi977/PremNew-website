@@ -1,0 +1,1310 @@
+{
+  "sources": {
+    "companyProfile": "Company Profile (1).pdf",
+    "companyProfileAllUnits": "Company Profile with all units shades.pdf",
+    "catalog": "prem catalog final.pdf",
+    "flexibleDivision": "UNIT 1.pdf",
+    "duplexDivision": "UNIT 2.pdf",
+    "corrugatedDivision": "UNIT 3.pdf",
+    "sheetMetalDivision": "UNIT 4.pdf"
+  },
+  "company": {
+    "name": "Prem Industries India Limited",
+    "established": "1966",
+    "disciplines": "Corrugation - Offset Print - Rigid Boxes - Flexible Solutions - Labels & Tapes - Steel - Metal Components",
+    "intro": "Prem Industries provides world-class packaging solutions such as corrugated boxes, luxury boxes, flexible laminates, mono cartons, e-commerce packaging, and outer cartons. Our mission is to provide a company with tailor-made solutions as well as the flexibility to fill orders of all sizes and to consistently provide a superior product to our customers.",
+    "about": [
+      "Established in 1966, Prem Industries India Limited stands as a pioneering force in the realm of product packaging solutions. From its inception, the company has been dedicated to innovation, quality, and client satisfaction, earning a stellar reputation in the industry. With an unwavering commitment to excellence, we specialize in an array of packaging offerings, catering to diverse industry needs worldwide.",
+      "We have a distinguished entity within the market, deeply involved in the production and trading of a wide variety of packaging items. Within our range, you'll find Corrugated Boxes, Rigid Boxes, Duplex Boxes, Pouches, Mailer Bags, Labels, Tapes, and more. These offerings are widely recognized and valued for their impeccable finish, durability, tamper resistance, reliability, and low maintenance.",
+      "Moreover, our steel fabrication division, equipped with cutting-edge facilities, delivers precision-engineered components across industries. From intricate designs to sturdy structures, our expertise ensures top-notch quality and timely deliveries, cementing our reputation for excellence.",
+      "We craft our products using premium quality raw materials and state-of-the-art technology, strictly adhering to established quality standards and norms. Sourcing materials from the most reputable vendors ensures the integrity of our components. To accommodate large-scale and urgent orders, our well-equipped manufacturing units are geared to meet customer demands efficiently."
+    ],
+    "history": [
+      "Founded over five decades ago, Prem Industries India Limited embarked on its journey with a resolute commitment to redefine packaging standards. We began with making corrugated boxes. With a commitment to precision and customer satisfaction, we rapidly expanded our offerings and expertise.",
+      "Over the years, we have evolved into a comprehensive packaging solutions provider, encompassing a wide array of products. From the sturdy reliability of corrugated boxes to the sophisticated elegance of rigid boxes, our portfolio embodies versatility and durability. Additionally, our product range includes high-quality tapes, labels, and flexible laminates, meeting diverse packaging needs across industries.",
+      "Driven by a passion for continuous improvement, we have consistently invested in cutting-edge technology and skilled manpower, ensuring products of unmatched quality. Embracing sustainable practices, we remain dedicated to eco-friendly packaging solutions, aligning with global environmental standards. Moreover, we believe in delivering premium packaging solutions that redefine industry standards and exceed customer expectations."
+    ],
+    "mission": "To pioneer innovative, eco-conscious packaging solutions, fostering enduring partnerships and enhancing brand value.",
+    "vision": "Envisioning a future where packaging solutions empower businesses, inspire sustainability, and exceed expectations.",
+    "values": [
+      "Excellence",
+      "Integrity",
+      "Innovation",
+      "Customer Focus",
+      "Sustainability"
+    ],
+    "usps": [
+      "Tailored Packaging Solutions",
+      "Client-Centric Approach",
+      "Wide Product Range",
+      "Sustainable Practices",
+      "Advanced Technology Integration"
+    ],
+    "qualityPolicies": [
+      "Stringent Quality Checks",
+      "Customer Feedback Integration",
+      "Compliance Standards",
+      "Continuous Improvement",
+      "Training and Development"
+    ],
+    "futurePlans": [
+      "Expansion Initiatives: Broadening market reach and global presence.",
+      "Technological Advancements: Embracing cutting-edge innovations for enhanced efficiency.",
+      "Sustainability Focus: Strengthening eco-friendly practices and materials.",
+      "New Product Development: Introducing innovative packaging solutions.",
+      "Partnership and Collaboration: Forming strategic alliances for mutual growth."
+    ],
+    "timeline": [
+      {
+        "year": "1966",
+        "event": "Prem Industries India Limited is established."
+      },
+      {
+        "year": "1977",
+        "event": "Installation of the first foot-operated corrugation machine; our first client, Dabur India, came on board in 1978."
+      },
+      {
+        "year": "2005",
+        "event": "Offset printing setup installed."
+      },
+      {
+        "year": "2006",
+        "event": "Automated corrugation line began."
+      },
+      {
+        "year": "2006-2012",
+        "event": "Phase of expansion, exploring technologies and advancements for the company."
+      },
+      {
+        "year": "2013",
+        "event": "New manufacturing facility launched in Greater Noida, Uttar Pradesh, spread over 2 lac sq. ft with a state-of-the-art corrugated box setup and machines from industry-leading innovators."
+      },
+      {
+        "year": "2017",
+        "event": "Started producing tailor-made flexible packaging solutions."
+      },
+      {
+        "year": "2019",
+        "event": "Paper coating division started, involving the production of label stocks and specialty tapes."
+      },
+      {
+        "year": "April 2022",
+        "event": "Became a limited company."
+      },
+      {
+        "year": "June 2022",
+        "event": "Introduced rigid box manufacturing."
+      }
+    ]
+  },
+  "divisions": [
+    {
+      "id": "unit-1",
+      "name": "Flexible Division",
+      "title": "Flexible Laminates and Pouches",
+      "description": "We produce tailor-made flexible packaging solutions to cater to almost all industries dealing in food, pharmacy, home, courier and personal care. Our high quality product range includes pre-made bags, stand-up pouches and high performance courier bags (any combination of plastic films).",
+      "detail": "We serve as a one-stop shop for our customers: extrusion lamination, printing, slitting and converting can be done in-house. To offer our customers the best solutions, we invest substantially in leading edge innovation and work together closely with our R&D team.",
+      "address": "C-209, Bulandshahar Road, Industrial Area, Ghaziabad, Uttar Pradesh 201009"
+    },
+    {
+      "id": "unit-2",
+      "name": "Duplex Boxes",
+      "title": "Offset Printed and Folding Cartons",
+      "description": "As a leading manufacturer of folding cartons, multi packs, paperboard and labels, we work with a variety of companies offering a unique breadth of capabilities. Our folding carton plant and paperboard units feature the latest technologies and are focused on delivering value through process improvement.",
+      "detail": "We are committed to delivering quality assurance, superior customer service and innovative and sustainable packaging solutions that allow your brands to connect with consumers all around the world.",
+      "address": "22/12, South Side, G.T. Road Industrial Area, Ghaziabad, Uttar Pradesh 201009"
+    },
+    {
+      "id": "unit-3",
+      "name": "Corrugated Boxes",
+      "title": "Corrugated Packaging",
+      "description": "Our corrugated packaging is one of North India's leading, vertically integrated manufacturers, offering a broad range of converting capabilities and high-quality corrugated materials and machines designed to protect, promote, deliver and display your products.",
+      "detail": "Our business intelligence is derived from strategic insights and deep industry and market expertise to envision great ideas and packaging solutions that provide a unique business value.",
+      "address": "Plot No. 32, Ecotech-12, Greater Noida, Ghaziabad, Uttar Pradesh 201301"
+    },
+    {
+      "id": "unit-4",
+      "name": "Sheet Metal Component Division",
+      "title": "Sheet Metal and Components",
+      "description": "Prem Industries India Limited will serve as your trusted partner in providing top-tier sheet fabrication services. With a fully-equipped in-house tool room for preventive and immediate maintenance of moulds/tools, we will help you cater to all your fabrication needs with precision and quality.",
+      "detail": "You can easily take advantage of our extensive knowledge of raw materials and excellent supply chain management to fulfil your sheet fabrication transformation needs. Some of the major brands associated with us are JSW, POSCO, AM/NS, and TATA.",
+      "address": "Opposite Shiv Nadar University, Dadri Bypass Road, Village Chithera, Dadri, Gautam Buddha Nagar, Uttar Pradesh 203207"
+    }
+  ],
+  "products": [
+    {
+      "slug": "corrugated-boxes",
+      "name": "Corrugated Boxes",
+      "description": "We box the best so it unboxes the best. What makes a corrugated packaging the best? We believe its high grade material technology, quality, research and machinery. We are delivering packages of excellence in the form of 3/5/7 Ply Corrugated Box, Fruit Trays, Bins, Corrugated Pallets, Pizza Boxes/E Fluted Cartons, PDQ/Displays and more. The use of advanced machinery and well curated processes make our packaging stand out.",
+      "detail": "High grade material technology, quality, research and machinery make our corrugated packaging stand out."
+    },
+    {
+      "slug": "offset-printed-cartons",
+      "name": "Offset Printed Cartons/Folding Cartons",
+      "description": "We have the greatest workforce and equipment to create specialised folding cartons for a variety of product categories and marketplaces. We provide customised folding cartons with top-notch printing options.",
+      "detail": "As a major manufacturer of folding cartons, multipacks, paperboard, and labels, we collaborate with a range of firms and companies and provide a broad range of capabilities. We create solutions for businesses that make food, serve food, make beverages, sell pharmaceuticals, healthcare and beauty items, general household products or make express mail envelopes."
+    },
+    {
+      "slug": "flexible-laminates-and-pouches",
+      "name": "Flexible Laminates & Pouches",
+      "description": "Flexible packaging means a reliable choice for your brand or goods. With custom flexible laminates and pouches, your company can go from average to spectacular. Our assortment of cutting-edge flexible laminates and pouches is composed of high-quality material, is thin, and lets you choose the best option to seal and safeguard your items.",
+      "detail": "Our unique flexible laminates and pouches are produced just by us."
+    },
+    {
+      "slug": "retort-packaging",
+      "name": "Retort Packaging",
+      "description": "Retort packaging is making life easier! Our pouches are heat-resistant laminated plastic, semi-rigid, flexible packages that are well-designed, resource-efficient and space-efficient. They are best suitable for keeping products like soups, pasta, rice, sauces, and cook-in-a-bag meals sealed and sterilized in these pouches with a maximum temperature of 121°C.",
+      "detail": "These retort pouches are extremely cost-effective to ship because the strong packaging keeps them safe throughout travel."
+    },
+    {
+      "slug": "luxury-rigid-boxes",
+      "name": "Luxury Rigid Boxes",
+      "description": "We are engaged in manufacturing and supplying stiff firm Luxury Rigid Boxes for decades. Carrying huge volumes of industrial expertise is desired nowadays and reflects in our boxes' eternal sheen and class attached to them.",
+      "detail": "A vast selection of specialty papers makes sure that we can customize our premium boxes exactly to fit your tastes. Available in posh colour combinations to cater to the niche market, we also customize the boxes with your logos and emboss them."
+    },
+    {
+      "slug": "paper-mailer-bags",
+      "name": "Paper Mailer Bags",
+      "description": "Get an innovative mix of paper and the strength and flexibility of plastic in mailer bags. We manufacture different sizes of paper mailer bags that are used by courier, parcel & freight firms for online order delivery, secure mailing, storage of sensitive data and the secure movement of their client's documents and consignments.",
+      "detail": "Our mailer bag has peel-and-seal strips for easy closure and reuse. Open along the perforated line, remove the strip, and reseal it if you wish to reuse it."
+    },
+    {
+      "slug": "corrugated-mailer-bags",
+      "name": "2 Ply Corrugated Mailer Bags",
+      "description": "We deliver high-quality corrugated mailer bags that are innovative, 100% recyclable, and a great alternative to polythene mailing bags. They are manufactured with advanced machinery and material technology.",
+      "detail": "These bags are reusable mailers and are ideal for round-trip (two-way) fulfillment of samples, replacement parts, exchanges, returns and documents. The corrugated mailer bag features a hot ply strip, perforated line and level 4 ink."
+    },
+    {
+      "slug": "tapes",
+      "name": "BOPP and Paper Tapes",
+      "description": "We present BOPP & paper tapes with high holding power and reliable case-sealing capabilities. Our tapes adhere well to fiberboard, paper, film, and a variety of other substrates by reflecting excellent grip.",
+      "detail": "Apart from being easy-to-use and versatile, these tapes are ideal for manual hand rolls or automatic machine rolls for case sealing."
+    },
+    {
+      "slug": "labels",
+      "name": "Label Stock",
+      "description": "Prem has always believed in bringing better ideas to the surface through technology. Introducing our new label stock line. Our label stock is an amalgamation of laminate & paper.",
+      "detail": "We adhere to your specific requirements, so label it whatever you see fit!"
+    },
+    {
+      "slug": "sheet-metal-components",
+      "name": "Sheet Metal Components",
+      "description": "Our sheet metal component capability includes alloyed steel single and double crank shaft with reverse operation and pneumatic presses, 45 MT to 315 MT machines, servo de-coiler units, powder coating and a complete tool room facility.",
+      "detail": "High precision presses meet level J151 standards with 8-side long guide rails and pneumatic clutch-brake units."
+    }
+  ],
+  "capabilities": {
+    "researchAndDevelopment": "We are proud to say that our Research and Development (R&D) team is well-equipped to create new packaging or discover new ways to improve the existing packaging line. Our in-house R&D team represents the fusion of various departments. When the experts from different verticals (corrugated, flexible, e-com, printing, rigid boxes etc.) come up with new ideas and innovative approaches, they create a synergy that helps adding value to the packaging solutions and evolve the range.",
+    "flexiblePackagingApproach": "We work closely with our customers to deliver the ideal flexible packaging solutions that suits their product, industry and process.",
+    "flexiblePackagingMaterials": [
+      "As one of the fastest growing segments of the packaging industry, flexible packaging combines the best qualities of plastic, film, paper and aluminium foil to deliver a broad range of protective properties",
+      "Typically taking the shape of a bag, pouch, liner flexible packaging is defined as any package or any part of a package",
+      "Flexible packages are used for consumer and institutional products and in industrial applications, to protect, market, and distribute a vast array of products."
+    ],
+    "flexibleFilmProperties": [
+      "High sealing strength",
+      "Centre Seal.",
+      "Stand up/ zipper/ 3 Side seal & shaped pouches.",
+      "Side & bottom seal.",
+      "Courier bag application machine."
+    ],
+    "flexibleInHouseProcesses": [
+      "Extrusion Coating & Lamination.",
+      "In-House Blown Film Line",
+      "Auto width & Gauge control."
+    ],
+    "cartonDesignApproach": "With insight into emerging packaging technologies, our advanced packaging development team approaches innovation with a market-driving, customer focus to create value, mitigate risk and lower overall packaging costs.",
+    "cartonDesignExpertise": "Our industry design experts work with you to create imaginative and functional designs that build your brand equity and market presence.",
+    "cartonDesignCapabilities": [
+      "3-D rendering capabilities and prototype development"
+    ],
+    "cartonPrepress": "A dedicated state-of-the-art digital design center provides complete prepress services to our Folding Carton plants and customers. Professional production artists manage all elements of graphics data including converting customer graphic files to press-ready files. The center provides both contract proofs directly on any substrate and inkjet contract proofs with stock simulation, line extensions across multiple die sizes, recovery of digital assets, and colour management from proof to printed sheet.",
+    "cartonTestingCenters": "Prem Industries's Packaging Technology Centers are dedicated to providing comprehensive and creative product development and technical support to our customers. We provide a full range of services including material testing, compliance testing, custom design testing and package performance.",
+    "printEnhancementsIntro": "Packaging enhancements can help differentiate your product at the moment of purchase.",
+    "printEnhancementOptions": [
+      "Mobile and interactive features",
+      "High visibility packaging",
+      "Metallic Ink - Low cost alternative to foil or film laminates",
+      "UV High Gloss Coating - Spot application or overall coating"
+    ],
+    "lithoLamination": [
+      "We create custom printed boxes, the quality printed sheet is laminated on the corrugated boxes that provide maximum visual impact to the product.",
+      "Litho-laminated cartons are very economical and convert old and unattractive packaging with high-quality graphics packaging."
+    ],
+    "eFluteBoxes": [
+      "We are engaged in presenting a comprehensive range of E-Flute Boxes, which is known for its high tear resistant.",
+      "Offered with 100% recyclable options, these boxes are available in various shapes and sizes.",
+      "These boxes provide earthy look to the packed products.",
+      "Preferred for high load bearing capacity and precise finish, these E-Flute Boxes are quality tested on strict quality grounds that ensure defect free nature.",
+      "E flutes provide the greatest crush resistance and a super printing surface which make it an excellent choice for die-cut custom boxes."
+    ],
+    "corrugatedSolutions": [
+      "Automatic line for massive print runs as compared to age old manual/semi automatic lines which churned out short print runs. (For brown boxes upto 2 colour printing)",
+      "Automatic E-flute Laminator (for offset printed cartons)"
+    ],
+    "rigidBoxConstruction": [
+      "The rigid box, also known as the \"set-up\" box, is an outer packaging container that undergoes production and delivery in the three-dimensional form.",
+      "The beauty of this box lies in its sturdiness, it does not collapse like a folding carton, and the board used is four times thicker than mono cartons."
+    ],
+    "digitalSampleMaking": [
+      "The Kongsberg XE is the perfect digital sample making table for folding carton and more. The Kongsberg XE provides fast results at the highest quality. A wide range of specialty tools offers speed, power and flexibility to automatically handle a wide variety of materials common in sample making, such as corrugated, folding carton, solid board, foam, coating blankets, wood and a long list of plastics.",
+      "ArtiosCAD is the leading choice in structural design software for packaging. Combining ArtiosCAD with the Kongsberg XE sample making table brings efficiency and quality output. This integrated CAD/CAM solution assures a minimum of time is spent on preparing table output. ArtiosCAD makes more information available to the table operator and ensures that line types and CAD functions are correctly handled by the table control software. Obviously, the table opens and works from CAD files directly. There's no need for a special vector file for table output.",
+      "But, the Kongsberg XE is much more than a sample making table. It also provides an excellent solution for the production of varnish blankets for offset printing. The Kongsberg Series can produce partial cuts with exact depths - along with perfect registration for the printing press - and that's why it is cost-efficient for the preparation of spot varnishing blankets for commercial print work and folding carton packaging."
+    ],
+    "quality": "We have created an efficient ecosystem to stay compliant and deliver packaging solutions consistently to achieve customer satisfaction. We have cutting-edge equipment that complies with international standards and an internal setup for everything needed to make a range of packaging. We have labs and quality testing machines/equipment with experts operating them.",
+    "sustainability": "As we work towards creating the best customer experience, we also ensure that sustainable alternatives are offered. We are a tailored company with mindful efforts toward decreasing our carbon footprint. At Prem Industries, we constantly innovate towards sustainability, building a host of eco-friendly products made from recycled materials. We advocate responsible functioning, which ensures that the footsteps of sustainable development are followed thoughtfully.",
+    "greenInitiative": "By 2030, we aim to become 100% carbon-free in electrical generation. Solar power plant of 0.5 mW already installed.",
+    "infrastructure": "Currently, there are about 800+ employees in Prem Industries. We have three specialised manufacturing units covering 4,75,000 square feet. These units incorporate the finest technologies from around the world. Our 6 warehousing locations for raw materials and finished goods cover 1,00,000 square feet in North India.",
+    "trading": "We are currently supplying 12000 metric tonnes per month. We cater to almost all major OEMs in North India.",
+    "sheetMetalIntro": "Crafting metal prototypes with quality and precision. Prem Industries India Limited will serve to be your trusted partner in providing top-tier sheet fabrication services. With a fully-equipped in-house tool room for preventive and immediate maintenance of moulds/tools, we will help you cater to all your fabrication needs with precision and quality.",
+    "sheetMetalInfrastructure": "We boast a cutting-edge infrastructure and innovative design for our sheet metal fabrication unit that sets new industry standards to deliver quality products to our customers. The factory is set up on a land of 22000 sq. mt area. The build-up area is about 4.5 lakh sq. ft having 3 floors.",
+    "sheetMetalGreenfield": "Since the Current setup had no space for further expansion, so we have moved the sheet metal component manufacturing setup to our unit-4 in Dadri, Gautam Buddh Nagar.",
+    "sheetMetalInvestment": [
+      "75 crores INR",
+      "175 crores INR projected Investment over 3 years"
+    ],
+    "sheetMetalToolRoom": "Fully equipped in-house tool room for preventive and immediate maintenance of moulds/tools: Milling, Drilling, Welding (MIG, TIG, SPOT), Surface grinder, Lathe machine.",
+    "sheetMetalFacility": {
+      "area": "22000 sq. mt",
+      "builtUpArea": "4.5 lakh sq. ft across 3 floors",
+      "powerBackup": "100%",
+      "initialInvestment": "75 crores INR",
+      "projectedInvestment": "175 crores INR over 3 years"
+    },
+    "sheetMetalPlantMachinery": [
+      "Coil slitting machine - 1",
+      "CTL (cut to length) machines - 3",
+      "Shearing machine - 1"
+    ],
+    "pressShop": [
+      "Total plan of 50 machines: 25 currently running, with 10 commencing in Qtr-3 2023 and 15 in Qtr-4 2023.",
+      "Full range of machines from 40 tons to 650 tons covering all materials required for white goods industries.",
+      "JH21 SERIES (C Frame) - 45, 60, 63, 110, 160, 250 TON",
+      "JB36 SERIES (H Frame), (DOUBLE CRANK) - 315, 650 TON"
+    ],
+    "weldShop": "All types of welding machines including MIG, TIG, ARC, SPOT, etc. Welding machines suitable for manufacturing of white goods industries.",
+    "currentTradingProducts": [
+      "MS Angle",
+      "MS Channel",
+      "MS Beam",
+      "MS Round Bar",
+      "MS Square Bar",
+      "MS Flat",
+      "MS Plate",
+      "MS Square Pipe",
+      "MS Rectangular Pipe",
+      "MS Round Pipe",
+      "GC Sheet",
+      "MS Chequered Plate",
+      "GP Sheet",
+      "GP Coil",
+      "CR Sheet",
+      "HR Coil",
+      "HR Sheet",
+      "GPSP Sheet",
+      "Chaukhat",
+      "Planks"
+    ],
+    "futureExpansionHeading": "FUTURE EXPANSION",
+    "futureExpansion": [
+      "Sheet Metal Investment (175 cr.): 2023-2024",
+      "Retailing Business for metal: 2023-2024",
+      "Plastic Injection Moulding (200 cr.): 2024-2027"
+    ],
+    "roadmap": [
+      "Green supply chain: 2025",
+      "Market Leadership: 2027",
+      "Carbon Neutrality: 2030",
+      "Develop low-carbon steel products: 2032",
+      "Get recognized eco-certifications: 2035"
+    ]
+  },
+  "equipment": [
+    {
+      "name": "Ming Wei fully computerized 5 ply automatic corrugated board line",
+      "details": [
+        "1.8 metre width",
+        "Top speed of 225 metres per minute",
+        "Automatic glue kitchen from USA",
+        "Fully computerized machine connected via ERP system",
+        "Tungsten carbide fluting rolls with A, B, C and E fluting options",
+        "Air bond system on double backer from UK",
+        "Automatic rotary slitter scorer and automatic board stacker"
+      ]
+    },
+    {
+      "name": "Heidelberg offset printing machines (7 colour UV, 6 colour, 5, 4 and 2 colour)",
+      "details": [
+        "Highly automated and intelligent Speedmaster",
+        "Machine speed: 15,000 sheets per hour",
+        "Maximum printing size: 28' x 40'",
+        "Capable for UV printing",
+        "Alcolor dampening and automatic roller wash"
+      ]
+    },
+    {
+      "name": "Cerruti 9 colour fully computerized rotogravure machine",
+      "details": [
+        "1300 mm ELS, 450 MPM line speed",
+        "Electromat auto register control and E+L web video camera",
+        "Auto viscosity control system",
+        "Reverse turn bar for 8+1 or 7+2 reverse printing",
+        "Non-stop auto turret unwinder and rewinder"
+      ]
+    },
+    {
+      "name": "Yamaha robotic positioning system (rigid box-making machine, made in Japan)",
+      "details": [
+        "Fully automatic rigid box making machine with robotic arm and visual positioning",
+        "High positioning accuracy of ±0.1 mm",
+        "Can make ear-to-ear and ear-cross-ear folding boxes",
+        "Also makes irregular shape boxes such as high-low boxes"
+      ]
+    },
+    {
+      "name": "Hotmelt coating machine",
+      "details": [
+        "Imported 1300 mm slot die coater with laminating facility",
+        "Turret rewinder",
+        "Wide coating range of 14-100 gsm",
+        "Precise coating accuracy of +/-1 gsm",
+        "PLC programmable controller, drives, HMI and PID modules",
+        "Up to 250 MPM line speed"
+      ]
+    },
+    {
+      "name": "Silicone coating machine",
+      "details": [
+        "5 roll system coating head for uniform coating",
+        "Gravure trolley and Corna coater trolley",
+        "B hood dryer system",
+        "Up to 250 MPM line speed",
+        "Capable of handling PE/BOPP/PET and paper"
+      ]
+    }
+  ],
+  "contact": {
+    "website": "www.premindustries.in",
+    "phone": "+91-84472 47227",
+    "units": [
+      {
+        "name": "Unit 1 - Corporate Office",
+        "address": "C-209, Bulandshahar Road, Industrial Area, Ghaziabad, Uttar Pradesh 201009"
+      },
+      {
+        "name": "Unit 2",
+        "address": "22/12, South Side, G.T. Road Industrial Area, Ghaziabad, Uttar Pradesh 201009"
+      },
+      {
+        "name": "Unit 3",
+        "address": "Plot No. 32, Ecotech-12, Greater Noida, Ghaziabad, Uttar Pradesh 201301"
+      },
+      {
+        "name": "Unit 4",
+        "address": "Opposite Shiv Nadar University, Dadri Bypass Road, Village Chithera, Dadri, Gautam Buddha Nagar, Uttar Pradesh 203207"
+      }
+    ]
+  },
+  "siteCopy": {
+    "global": [
+      {
+        "from": "Prem Industries India Limited has grown into a process-oriented manufacturing company serving OEMs, industrial buyers, and high-demand supply chains with dependable quality and execution discipline.",
+        "to": "company.about.0"
+      },
+      {
+        "from": "Our facilities in Uttar Pradesh and the NCR region are structured to support scalable production, disciplined quality assurance, and responsive execution for sheet metal, plastics, and industrial component programs.",
+        "to": "capabilities.infrastructure"
+      },
+      {
+        "from": "With long-term customer partnerships and continued investment in technology, people, and operational systems, we keep strengthening our ability to deliver consistent manufacturing outcomes at scale.",
+        "to": "company.about.3"
+      },
+      {
+        "from": "Our mission is to be a dependable manufacturing partner for customers by combining engineering understanding, production discipline, and long-term service commitment into one practical industrial solution.",
+        "to": "company.mission"
+      },
+      {
+        "from": "Our vision is to build a world-class manufacturing business known for quality, responsible growth, and the ability to support critical industries through sustainable value creation.",
+        "to": "company.vision"
+      },
+      {
+        "from": "Prem Industries India Limited supports D2C, retail, and B2B packaging requirements in India through custom packaging execution, bulk supply capability, and delivery-focused coordination for growing brands.",
+        "to": "company.intro"
+      },
+      {
+        "from": "Prem Industries India Limited supports sheet metal fabrication programs for OEM and industrial buyers with precision-focused execution, scalable throughput, and dependable delivery reliability.",
+        "to": "capabilities.sheetMetalIntro"
+      },
+      {
+        "from": "Custom packaging support for FMCG, retail, D2C, and industrial supply programs with dependable repeat-order execution.",
+        "to": "company.intro"
+      },
+      {
+        "from": "Precision sheet metal components for automotive, appliance, infrastructure, and OEM supply chains.",
+        "to": "divisions.3.description"
+      },
+      {
+        "from": "High-volume plastic components with controlled tolerances for appliance, consumer, and industrial applications.",
+        "to": "capabilities.futureExpansion.2"
+      },
+      {
+        "from": "Structured for repeat industrial sourcing, operational continuity, and quote-led engagement.",
+        "to": "capabilities.quality"
+      },
+      {
+        "from": "Designed to feel credible for OEM buyers, industrial procurement teams, and high-intent visitors.",
+        "to": "company.intro"
+      },
+      {
+        "from": "Clear process language, dependable execution, and production-oriented customer support.",
+        "to": "capabilities.quality"
+      },
+      {
+        "from": "We are working on updates. Stay tuned for fresh content.",
+        "to": "company.disciplines"
+      },
+      {
+        "from": "Industrial manufacturing services from Prem Industries India Limited for OEM and B2B brands that need stable production systems, quality control, and delivery-focused execution.",
+        "to": "company.intro"
+      },
+      {
+        "from": "Prem Industries India Limited delivers end-to-end production support for OEMs, industrial buyers, and high-volume product teams.",
+        "to": "company.about.2"
+      },
+      {
+        "from": "Prem Industries India Limited operates an integrated sheet metal components manufacturing division designed for dimensional accuracy, repeatability, and high-volume dispatch. From coil handling and cutting to forming and fabrication, our workflow is aligned for OEM and industrial production programs where quality consistency matters in every batch.",
+        "to": "capabilities.sheetMetalIntro"
+      },
+      {
+        "from": "Our manufacturing setup combines modern machinery, process monitoring, and trained teams to serve automotive, appliance, infrastructure, and general engineering applications. We focus on stable throughput, controlled tolerances, and practical lead times so customers can plan downstream assembly, vendor schedules, and material movement with confidence.",
+        "to": "capabilities.sheetMetalInfrastructure"
+      },
+      {
+        "from": "Prem Industries India Limited is growing across manufacturing, OEM support, quality systems, and customer-led execution. We look for people who value accountability, operational clarity, and long-term contribution inside a process-oriented industrial business.",
+        "to": "capabilities.infrastructure"
+      },
+      {
+        "from": "Prem Industries India Limited has grown from a foundational manufacturing operation into a multi-capability industrial business shaped by investment, process maturity, and customer trust.",
+        "to": "company.history.0"
+      },
+      {
+        "from": "The journey is less about isolated milestones and more about consistent capability building over time.",
+        "to": "company.history.1"
+      },
+      {
+        "from": "Prem Industries India Limited expanded capability over time through new processes, stronger systems, and continued investment in operations.",
+        "to": "company.history.2"
+      },
+      {
+        "from": "Prem Industries India Limited began with a practical manufacturing orientation built around disciplined execution, dependable delivery, and a clear focus on industrial customer needs.",
+        "to": "company.timeline.0.event"
+      },
+      {
+        "from": "From the beginning, the business was shaped by operational seriousness rather than short-term activity, creating a base for long-term manufacturing growth.",
+        "to": "company.timeline.1.event"
+      },
+      {
+        "from": "As demand increased, the company expanded across sheet metal, injection moulding, packaging-linked operations, and broader industrial execution support.",
+        "to": "company.timeline.6.event"
+      },
+      {
+        "from": "This multi-division growth helped Prem Industries India Limited serve a wider mix of OEM programs, repeat-volume requirements, and B2B manufacturing needs.",
+        "to": "company.about.2"
+      },
+      {
+        "from": "The business continued to invest in plant infrastructure, machinery, workflow visibility, and stronger quality systems to improve consistency at scale.",
+        "to": "company.about.3"
+      },
+      {
+        "from": "These improvements helped move the company toward more stable output, clearer planning, and better production reliability across manufacturing programs.",
+        "to": "company.history.2"
+      },
+      {
+        "from": "Prem Industries India Limited developed into a trusted execution partner for industrial buyers looking for repeatability, controlled quality, and dependable commercial coordination.",
+        "to": "company.about.0"
+      },
+      {
+        "from": "+91-844-724-7227",
+        "to": "contact.phone"
+      },
+      {
+        "from": "data-email=\"info@premindustries.in\"",
+        "text": ""
+      },
+      {
+        "from": "Years of Experience",
+        "text": "Established in 1966"
+      },
+      {
+        "from": "Back to About Us Business Evolution",
+        "text": "Our Journey"
+      },
+      {
+        "from": "Packaging Lead Engine",
+        "text": "Packaging Solutions"
+      },
+      {
+        "from": "Precision manufacturing systems across packaging, sheet metal, and injection moulding designed for output stability, traceability, and long-term operational confidence.",
+        "to": "company.intro"
+      },
+      {
+        "from": "For decades, we have been a trusted name in the packaging sector, specializing in high-quality solutions that cater to diverse needs. Our offerings include corrugated boxes, tapes, labels, rigid boxes, flexibles, and pouches. Committed to excellence, we ensure that your products are safely and attractively packaged every time.",
+        "to": "company.intro"
+      },
+      {
+        "from": "We keep our innovation game always on! See our latest arrivals, soon-to-be-launched products, technology, and more here.",
+        "to": "company.disciplines"
+      },
+      {
+        "from": "Supporting Indian manufacturing since 1977 with dependable industrial execution",
+        "to": "company.timeline.1.event"
+      },
+      {
+        "from": "Prem Industries India Limited Group Built for Scale. Engineered for Reliability.",
+        "to": "company.disciplines"
+      },
+      {
+        "from": "High-performance cooler solutions built for reliable everyday use.",
+        "to": "capabilities.trading"
+      },
+      {
+        "from": "We review drawings, material needs, annual volumes, and application demands before recommending the right manufacturing approach.",
+        "to": "capabilities.quality"
+      },
+      {
+        "from": "Cross-functional teams align tooling, procurement, quality checkpoints, and dispatch planning to reduce downstream uncertainty.",
+        "to": "capabilities.quality"
+      },
+      {
+        "from": "From engineering alignment and tooling support to production control and dispatch planning, every stage is managed with measurable quality systems and process visibility. We work with customers who need consistent output, practical lead times, and a long-term manufacturing partner.",
+        "to": "capabilities.quality"
+      },
+      {
+        "from": "Our focus is to manufacture reliable industrial products, reduce execution risk for customers, and strengthen supply chains with scalable, quality-driven production.",
+        "to": "company.mission"
+      },
+      {
+        "from": "By Established in 1966 Advanced Machinery B2B Partners",
+        "text": "Established in 1966"
+      },
+      {
+        "from": "Built for B2B Demand",
+        "to": "company.intro"
+      },
+      {
+        "from": "Quality-Led Delivery",
+        "to": "capabilities.quality"
+      },
+      {
+        "from": "Enterprise-Ready",
+        "to": "company.disciplines"
+      },
+      {
+        "from": "Why this page exists",
+        "text": ""
+      },
+      {
+        "from": "Built for high-intent buyers",
+        "text": ""
+      },
+      {
+        "from": "We connect engineering intent with repeatable production workflows to support consistent output quality across commercial volumes.",
+        "to": "capabilities.quality"
+      },
+      {
+        "from": "From medium to high-volume demand, we help customers sustain throughput with practical manufacturing controls and coordinated planning.",
+        "to": "capabilities.infrastructure"
+      },
+      {
+        "from": "Designed for procurement teams and OEM decision makers that need fast clarity on fit, capability, and next steps.",
+        "to": "company.intro"
+      },
+      {
+        "from": "Our manufacturing structure is designed to support sourcing teams that need consistent component quality, realistic production planning, and dependable dispatch execution across repeat cycles.",
+        "to": "company.intro"
+      },
+      {
+        "from": "From formed metal parts and injection moulded components to press-shop execution and customer-specific manufacturing support, our group model helps reduce vendor fragmentation for growing programs.",
+        "to": "capabilities.futureExpansion.2"
+      },
+      {
+        "from": "As a multi-sector manufacturing company, we combine engineering, production, quality systems, and delivery coordination to support scalable product programs across India.",
+        "to": "company.disciplines"
+      },
+      {
+        "from": "We help customers stabilize recurring orders through process discipline, production visibility, and practical execution planning.",
+        "to": "capabilities.quality"
+      },
+      {
+        "from": "From startup-friendly runs to enterprise scale, our packaging workflows support repeatability, quality consistency, and practical lead-time planning for brands that need dependable supply.",
+        "to": "company.intro"
+      },
+      {
+        "from": "We support corrugated, e-commerce, rigid, and custom packaging programs aligned to shipping performance, shelf presentation, and product protection expectations.",
+        "to": "company.intro"
+      },
+      {
+        "from": "Our packaging execution model focuses on commercial continuity, dispatch readiness, and output consistency for customers managing recurring demand.",
+        "to": "capabilities.quality"
+      },
+      {
+        "from": "We support fabrication workflows across cutting, forming, press operations, and assembly-oriented requirements with practical process control.",
+        "to": "capabilities.sheetMetalIntro"
+      },
+      {
+        "from": "Our execution model emphasizes repeatability, tolerance control, quality checkpoints, and dependable supply support for long-term industrial programs.",
+        "to": "capabilities.sheetMetalIntro"
+      },
+      {
+        "from": "We follow strict quality control systems, industry standards, and inspection protocols to deliver defect-free components that meet global manufacturing and export requirements.",
+        "to": "capabilities.quality"
+      },
+      {
+        "from": "We combine engineering discipline, advanced manufacturing, and strict quality control to ensure every production cycle delivers consistent results.",
+        "to": "capabilities.quality"
+      },
+      {
+        "from": "Our values define how we engineer, execute, and deliver across sheet metal and injection moulding manufacturing at scale.",
+        "to": "company.disciplines"
+      },
+      {
+        "from": "Advanced Machinery",
+        "text": "Advanced Technology Integration"
+      },
+      {
+        "from": "B2B Partners",
+        "text": ""
+      },
+      {
+        "from": "Professionals",
+        "text": ""
+      },
+      {
+        "from": "Purpose Customer-first manufacturing",
+        "to": "company.mission"
+      },
+      {
+        "from": "Purpose Our Mission",
+        "to": "company.mission"
+      },
+      {
+        "from": "Future Direction Built for long-term growth",
+        "to": "company.vision"
+      },
+      {
+        "from": "Future Direction Our Vision",
+        "to": "company.vision"
+      },
+      {
+        "from": "Manufacturing Excellence The Principles",
+        "to": "company.values.0"
+      },
+      {
+        "from": "Built on dependable delivery, transparent communication, and long-term customer relationships.",
+        "text": ""
+      },
+      {
+        "from": "Structured workflows, checkpoints, and process discipline designed for repeatable manufacturing outcomes.",
+        "to": "capabilities.quality"
+      },
+      {
+        "from": "A practical, delivery-minded culture that turns planning into consistent production performance.",
+        "text": ""
+      },
+      {
+        "from": "The Prem Group represents a diversified business environment with interests across manufacturing, trading, construction, and related industrial activity.",
+        "to": "company.intro"
+      },
+      {
+        "from": "four key sectors: Packaging, Retail, Steel, and Construction & Infrastructure",
+        "text": "our packaging and sheet metal divisions"
+      },
+      {
+        "from": "our Construction & Infrastructure division",
+        "text": "our sheet metal division"
+      },
+      {
+        "from": "Dedicated manufacturing support for packaging, retail, steel and construction programmes.",
+        "to": "company.disciplines"
+      },
+      {
+        "from": "Prem states on its public web presence that Dabur became its first client in 1977 and that the business relationship still continues.",
+        "to": "company.timeline.1.event"
+      },
+      {
+        "from": "The client roster is based on the confirmed accounts shown on Prem Packaging's public clients page.",
+        "text": ""
+      },
+      {
+        "from": "The roster is grouped into four practical segments covering FMCG, retail, appliances, and industrial accounts.",
+        "text": ""
+      },
+      {
+        "from": "Our chimney programme brings forming, surface finishing, assembly and quality checks together in one controlled workflow.",
+        "text": "Innovation-led chimney solutions built for modern kitchens."
+      },
+      {
+        "from": "Manufacturing insights from Prem Industries",
+        "to": "company.mission"
+      },
+      {
+        "from": "Let's get started! Contact us for a free quote on your next home improvement project.",
+        "to": "capabilities.trading"
+      },
+      {
+        "from": "Our manufacturing services provide assurance to clients that their people, processes, and products are as safe and efficient as possible. From logistics and compliance, to safety practices and training, Intertek",
+        "to": "capabilities.quality"
+      },
+      {
+        "from": "Construction &amp; Engineering",
+        "text": "Sheet Metal Fabrication"
+      },
+      {
+        "from": "Textiles &amp; Apparel",
+        "text": "Sheet Metal Components"
+      },
+      {
+        "from": "Housewares &amp; Home Decor",
+        "text": "Press Shop Services"
+      },
+      {
+        "from": "Energy &amp; Commodities",
+        "text": "Shearing Machine"
+      },
+      {
+        "from": "Construction & Engineering",
+        "text": "Sheet Metal Fabrication"
+      },
+      {
+        "from": "Housewares & Home Decor",
+        "text": "Press Shop Services"
+      },
+      {
+        "from": "Energy & Commodities",
+        "text": "Shearing Machine"
+      },
+      {
+        "from": "Oil and Gas Industry",
+        "text": "Slitting Machine"
+      },
+      {
+        "from": "Automative Manufacturing",
+        "text": "OEM Manufacturing India"
+      },
+      {
+        "from": "Industrial OEM Vertical",
+        "text": "Industrial Manufacturing Services"
+      },
+      {
+        "from": "Sheet Metal Lead Engine",
+        "text": "Sheet Metal and Components"
+      },
+      {
+        "from": "Laing O’Rourke: Moves, projects and bids",
+        "text": "Blogs &amp; Events"
+      },
+      {
+        "from": "How to turn Victorian gasholders apartments",
+        "text": "Manufacturing Updates"
+      },
+      {
+        "from": "28 Latest Updates 2021",
+        "text": ""
+      },
+      {
+        "from": "Published March 20, 2026",
+        "text": ""
+      },
+      {
+        "from": "Prem Industries India Limited marked its recent event presence at AAHAR 2026 in Bharat Mandapam, New Delhi, presenting its packaging and manufacturing capabilities to food and hospitality buyers.",
+        "text": ""
+      },
+      {
+        "from": "Official ITPO material identifies AAHAR 2026 as the 40th edition of the International Food & Hospitality Fair and confirms that it was held at Bharat Mandapam, New Delhi, from March 10-14, 2026.",
+        "text": ""
+      },
+      {
+        "from": "Prem Industries India Limited at AAHAR 2026, meeting partners across packaging, retail, steel and construction applications.",
+        "text": ""
+      },
+      {
+        "from": "40th edition",
+        "text": ""
+      },
+      {
+        "from": "March 10-14, 2026",
+        "text": ""
+      },
+      {
+        "from": "Bharat Mandapam, New Delhi",
+        "text": ""
+      },
+      {
+        "from": "2,200,000",
+        "text": ""
+      },
+      {
+        "from": "100,000",
+        "text": ""
+      },
+      {
+        "from": "700,000",
+        "text": ""
+      },
+      {
+        "from": "15,295,446",
+        "text": ""
+      },
+      {
+        "from": "45,000",
+        "text": ""
+      },
+      {
+        "from": "40,000",
+        "text": ""
+      },
+      {
+        "from": "1,600",
+        "text": ""
+      },
+      {
+        "from": "23.04.2015",
+        "text": ""
+      },
+      {
+        "from": "03.01.2001",
+        "text": ""
+      },
+      {
+        "from": "02.05.2005",
+        "text": ""
+      },
+      {
+        "from": "10.03.2001",
+        "text": ""
+      },
+      {
+        "from": "15.06.2000",
+        "text": ""
+      },
+      {
+        "from": "05.03.2001",
+        "text": ""
+      },
+      {
+        "from": "<span class=\"year\">47</span>",
+        "text": ""
+      },
+      {
+        "from": "<h3 class=\"rating_number\">9.7</h3>",
+        "text": ""
+      },
+      {
+        "from": "<h3 class=\"rating_text\">GREEN</h3>",
+        "text": ""
+      },
+      {
+        "from": "<h3 class=\"rating_text\">Delivery Cycle</h3>",
+        "text": ""
+      },
+      {
+        "from": "<h3 class=\"rating_text\">Explore Third Party Manufacturing India</h3>",
+        "text": ""
+      },
+      {
+        "from": "<span>Explore this related manufacturing page</span>",
+        "text": ""
+      },
+      {
+        "from": "+ Repeatable process control",
+        "text": ""
+      },
+      {
+        "from": "Discuss your product requirement, production volume, and delivery timeline with our team.",
+        "text": ""
+      },
+      {
+        "from": "Share your drawings, target volumes, quality expectations, and timelines with our team to start a practical project discussion.",
+        "text": ""
+      },
+      {
+        "from": "Let's plan your next manufacturing program together.",
+        "text": ""
+      },
+      {
+        "from": "<li><strong>1. Eligibility:</strong> By using our services, you confirm that you are at least 18 years old and legally capable of entering into binding contracts.</li>",
+        "text": ""
+      },
+      {
+        "from": "2018",
+        "text": ""
+      },
+      {
+        "from": "<h3>28</h3>",
+        "text": ""
+      },
+      {
+        "from": "<h3>27</h3>",
+        "text": ""
+      },
+      {
+        "from": "<h3>26</h3>",
+        "text": ""
+      },
+      {
+        "from": "<h3>25</h3>",
+        "text": ""
+      },
+      {
+        "from": "<span class=\"fn_cs_counter\" data-separator=\"\" data-from=\"0\" data-to=\"3\" data-speed=\"3000\" data-decimals=\"0\">0</span><span class=\"suffix\">k+</span>",
+        "text": ""
+      },
+      {
+        "from": "<span class=\"fn_cs_counter\" data-separator=\"\" data-from=\"0\" data-to=\"9.5\" data-speed=\"3000\" data-decimals=\"1\">0</span><span class=\"suffix\"></span>",
+        "text": ""
+      },
+      {
+        "from": "<span class=\"fn_cs_counter\" data-separator=\"\" data-from=\"0\" data-to=\"300\" data-speed=\"3000\" data-decimals=\"0\">0</span><span class=\"suffix\">+</span>",
+        "text": ""
+      },
+      {
+        "from": "<span class=\"fn_cs_counter\" data-separator=\"\" data-from=\"0\" data-to=\"950\" data-speed=\"3000\" data-decimals=\"0\">0</span><span class=\"suffix\">k+</span>",
+        "text": ""
+      },
+      {
+        "from": "AAHAR 2026",
+        "text": ""
+      },
+      {
+        "from": "Confirmed B2B accounts",
+        "text": ""
+      },
+      {
+        "from": "<a href=\"#\" download=\"\"></a>",
+        "text": ""
+      },
+      {
+        "from": "Download.PDF",
+        "text": ""
+      },
+      {
+        "from": "Download.ZIP",
+        "text": ""
+      },
+      {
+        "from": "Download.DOC",
+        "text": ""
+      },
+      {
+        "from": "A tighter featured-account strip built to read like industrial proof, not a stack of promo cards.",
+        "text": ""
+      }
+    ],
+    "files": {
+      "service-single-3.html": [
+        {
+          "from": "Prem Industries India Limited's Press Shop is designed to convert flat sheet blanks into intricate components through stamping, pressing, piercing, and forming. Housing hydraulic, mechanical, and servo press systems, our shop handles part sizes ranging from small brackets to medium panel components with exceptional repeatability and finish.",
+          "to": "capabilities.pressShop.1"
+        },
+        {
+          "from": "We operate multiple press capacities, including single-stroke and transfer-type presses for multi-stage operations. Our tooling services support progressive dies, compound operations, bending, embossing, and light coining. The integration of CAD/CAM programming and in-house tool design ensures precise control of part geometry and consistency over long runs.",
+          "to": "capabilities.pressShop.3"
+        },
+        {
+          "from": "Key advantages include:",
+          "text": "We have installed the following machines with capacities as mentioned below:"
+        },
+        {
+          "from": "Quick turnaround for custom die design and production",
+          "to": "capabilities.pressShop.2"
+        },
+        {
+          "from": "Tolerance control to plus or minus 0.05 mm where required",
+          "to": "capabilities.pressShop.3"
+        },
+        {
+          "from": "Tool monitoring, preventive maintenance, and spare tooling readiness",
+          "to": "capabilities.sheetMetalToolRoom"
+        },
+        {
+          "from": "Final inspection, deburring, and finishing inline",
+          "text": "Paint Shop - Powder Coating Paint Shop to be Installed in 2024."
+        },
+        {
+          "from": "Industries served span auto ancillaries, electronics enclosures, HVAC panels, home appliance housings, and more. Each component is inspected for form accuracy, burrs, and finishing standards before dispatch. With skilled operators, robust quality checks, and state-of-the-art machinery, our Press Shop transforms sheet metal into high-precision parts at scale.",
+          "to": "capabilities.pressShop.1"
+        }
+      ],
+      "service-single-4.html": [
+        {
+          "from": "Our CTL, or Cut to Length, Machine section expertly transforms raw coil into flat, cut sheets that match your project dimensions exactly. This precision process begins with full coil decoiling and proceeds through leveling, slitting, and precision cutting, making it ideal for clients who require sheet blanks rather than coil rolls.",
+          "to": "capabilities.sheetMetalPlantMachinery.1"
+        },
+        {
+          "from": "Equipped with modern decoilers, high-accuracy levelers, and programmable sensors, our system maintains tight control over thickness, flatness, and dimensional tolerances. We handle metals such as cold-rolled steel, hot-rolled steel, galvanized steel, aluminum, and stainless steel, with both manual setup and automated run modes to support efficient high-volume throughput.",
+          "to": "capabilities.sheetMetalInfrastructure"
+        },
+        {
+          "from": "Ideal for components requiring exact length and width specifications, our CTL facility delivers sheet metal that is ready for further fabrication, including stamping, bending, pressing, and assembly. Each sheet is flattened, square-edged, and free of coil memory, enabling smoother downstream processing and better integration into press shop or stamping lines.",
+          "to": "capabilities.sheetMetalPlantMachinery.1"
+        },
+        {
+          "from": "Quality checkpoints monitor:",
+          "text": "Plant and machinery"
+        },
+        {
+          "from": "Strip flatness and surface finish",
+          "to": "capabilities.sheetMetalPlantMachinery.0"
+        },
+        {
+          "from": "Cut-to-length precision of plus or minus 0.1 mm or better",
+          "to": "capabilities.sheetMetalPlantMachinery.1"
+        },
+        {
+          "from": "Coil tracking and handling for consistency",
+          "to": "capabilities.sheetMetalPlantMachinery.1"
+        },
+        {
+          "from": "Clients from the appliance, electrical housing, automotive, and industrial parts sectors rely on our CTL operations for streamlined supply of high-accuracy sheet blanks. Our CTL Machine section ensures superior dimensional control, faster lead times, and ready-to-use material in every batch.",
+          "to": "capabilities.trading"
+        },
+        {
+          "from": "Medical Devices",
+          "text": "CTL Machine"
+        }
+      ],
+      "service-single-5.html": [
+        {
+          "from": "At Prem Industries India Limited, our Shearing Machine facility delivers precision-cut sheet metal with industry-leading accuracy and speed. Designed for clean, burr-free edges, our shearing operations are ideal for preparing metal sheets before downstream processing.",
+          "to": "capabilities.sheetMetalPlantMachinery.2"
+        },
+        {
+          "from": "We employ high-capacity hydraulic and mechanical shears, capable of cutting mild steel, stainless steel, and aluminum across a range of thicknesses. Rapid setup and programmable back gauging ensure consistent results even when handling wide widths, custom batch orders, and tight tolerances. The robust machine build minimizes distortion while optimizing throughput, which is critical when working with demanding plant schedules.",
+          "to": "capabilities.sheetMetalInfrastructure"
+        },
+        {
+          "from": "Our operators are rigorously trained and backed by a structured maintenance and calibration regime, ensuring repeatable quality across every cut. In addition to standard flat shearing, the division offers edge trimming and specific pattern cutting inline, supporting seamless integration into shearing, slitting, or cut-to-length workflows.",
+          "to": "capabilities.sheetMetalToolRoom"
+        },
+        {
+          "from": "Clients benefit from:",
+          "text": "Plant and machinery"
+        },
+        {
+          "from": "Fast, burr-free cuts with tolerance control",
+          "to": "capabilities.sheetMetalPlantMachinery.2"
+        },
+        {
+          "from": "Flexibility across thicknesses, widths, and materials",
+          "to": "capabilities.sheetMetalPlantMachinery.2"
+        },
+        {
+          "from": "Economical batch and high-volume runs",
+          "to": "capabilities.sheetMetalPlantMachinery.2"
+        },
+        {
+          "from": "Prompt processing to match turnaround demands",
+          "to": "capabilities.sheetMetalPlantMachinery.2"
+        },
+        {
+          "from": "Whether serving automotive, construction, electronics, HVAC, or appliances, our Shearing Machine capacity ensures high-precision parts are delivered reliably and efficiently every time.",
+          "to": "capabilities.pressShop.1"
+        }
+      ],
+      "service-single-6.html": [
+        {
+          "from": "At our Slitting Division, we use top-tier slitters engineered for high-speed, high-precision conversion of coil into narrow strips or widths customized to your needs. Whether producing coils for further processing or strips for integration, our slitting line ensures consistent, burr-free, and distortion-minimized metal widths.",
+          "to": "capabilities.sheetMetalPlantMachinery.0"
+        },
+        {
+          "from": "Our slitting machinery includes precision-driven slitters and recoilers compatible with steel, aluminum, and non-ferrous alloys. The line supports width ranges typically from 300 mm to 1,400 mm, thicknesses between approximately 0.3 and 2.5 mm, and feed speeds up to about 120 m/min.",
+          "to": "capabilities.sheetMetalInfrastructure"
+        },
+        {
+          "from": "We offer slit coil weights up to 10 MT per bundle, with custom tolerance demands handled smoothly by our experienced engineering team. Whether you require narrow strips for deep-draw applications, HVAC frames, filters, or strips for welding or assembly, our Slitting Machine service is engineered for versatility.",
+          "to": "capabilities.sheetMetalPlantMachinery.0"
+        },
+        {
+          "from": "Our slitting workflow includes:",
+          "text": "Plant and machinery"
+        },
+        {
+          "from": "Coil inspection and labeling",
+          "to": "capabilities.sheetMetalPlantMachinery.0"
+        },
+        {
+          "from": "Precise slit-width selection and tolerance programming",
+          "to": "capabilities.sheetMetalPlantMachinery.0"
+        },
+        {
+          "from": "Recoiling with uniform tension and consistent coil density",
+          "to": "capabilities.sheetMetalPlantMachinery.0"
+        },
+        {
+          "from": "Visual and dimensional inspection at delivery",
+          "to": "capabilities.sheetMetalPlantMachinery.0"
+        },
+        {
+          "from": "For clients in appliance manufacturing, fabrication, auto parts, HVAC, and industrial machinery, our slitting solutions combine speed, flexibility, and accuracy, leaving no edge imperfect.",
+          "to": "capabilities.pressShop.1"
+        }
+      ],
+      "index-1.html": [
+        {
+          "from": "<a class=\"discover\" href=\"/services\">Years of Experience</a>",
+          "text": "<a class=\"discover\" href=\"/services\">Established in 1966</a>"
+        },
+        {
+          "from": "<p>Years of Experience</p>",
+          "text": "<p>Established in 1966</p>"
+        },
+        {
+          "from": "<a href=\"https://industify.frenify.net/1/contact/\">Core Strengths What Sets Prem Industries India Limited Apart</a>",
+          "text": "Excellence, Integrity, Innovation, Customer Focus, Sustainability"
+        },
+        {
+          "from": "<a href=\"https://industify.frenify.net/1/contact/\">Prem Industries India Limited</a>",
+          "text": "<a href=\"/contact\">Prem Industries India Limited</a>"
+        }
+      ],
+      "blog-single-3.html": [
+        {
+          "from": "CITB appoints Peter Lauener as new chairman",
+          "text": "Careers"
+        },
+        {
+          "from": "Share your resume, role interest, and relevant experience with our team at info@premindustries.in.",
+          "text": "Share your resume, role interest, and relevant experience with our team at Prem Industries India Limited."
+        }
+      ],
+      "index.html": [
+        {
+          "from": "+91-84472 47227 info@premindustries.in Contact Form",
+          "text": "+91-84472 47227 www.premindustries.in Contact Form"
+        },
+        {
+          "from": "<a href=\"https://industify.frenify.net/1/contact/\">Manufacturing Innovation</a>",
+          "to": "company.disciplines"
+        }
+      ],
+      "blog-single-4.html": [
+        {
+          "from": "New Tower in the Centre of Warsaw",
+          "text": "Our Journey"
+        }
+      ],
+      "service-single-9.html": [
+        {
+          "from": "Aerospace and Defense",
+          "text": "Packaging Solutions"
+        }
+      ],
+      "includes/desktop-header.html": [
+        {
+          "from": "+91-844-724-7227",
+          "to": "contact.phone"
+        },
+        {
+          "from": "tel:8447247227",
+          "text": "tel:+918447247227"
+        },
+        {
+          "from": "<span>Toll Free:</span>",
+          "text": "<span>Phone:</span>"
+        },
+        {
+          "from": "<a href=\"mailto:info@premindustries.in\">info@premindustries.in</a>",
+          "text": "<a href=\"https://www.premindustries.in\" target=\"_blank\" rel=\"noopener noreferrer\">www.premindustries.in</a>"
+        },
+        {
+          "from": "<div class=\"industify_fn_social_list\">\r\n\t\t\t\t<ul>\r\n\t\t\t\t\t<li>\r\n\t\t\t\t\t\t<a href=\"#\" target=\"_blank\">\r\n\t\t\t\t\t\t\t<img class=\"fn__svg\" src=\"/svg/social/facebook.svg\" alt=\"svg\" />\r\n\t\t\t\t\t\t</a>\r\n\t\t\t\t\t</li>\r\n\t\t\t\t\t<li>\r\n\t\t\t\t\t\t<a href=\"#\" target=\"_blank\">\r\n\t\t\t\t\t\t\t<img class=\"fn__svg\" src=\"/svg/social/twitter.svg\" alt=\"svg\" />\r\n\t\t\t\t\t\t</a>\r\n\t\t\t\t\t</li>\r\n\t\t\t\t\t<li>\r\n\t\t\t\t\t\t<a href=\"#\" target=\"_blank\">\r\n\t\t\t\t\t\t\t<img class=\"fn__svg\" src=\"/svg/social/instagram.svg\" alt=\"svg\" />\r\n\t\t\t\t\t\t</a>\r\n\t\t\t\t\t</li>\r\n\t\t\t\t\t<li>\r\n\t\t\t\t\t\t<a href=\"#\" target=\"_blank\">\r\n\t\t\t\t\t\t\t<img class=\"fn__svg\" src=\"/svg/social/vk.svg\" alt=\"svg\" />\r\n\t\t\t\t\t\t</a>\r\n\t\t\t\t\t</li>\r\n\t\t\t\t\t<li>\r\n\t\t\t\t\t\t<a href=\"#\" target=\"_blank\">\r\n\t\t\t\t\t\t\t<img class=\"fn__svg\" src=\"/svg/social/linkedin.svg\" alt=\"svg\" />\r\n\t\t\t\t\t\t</a>\r\n\t\t\t\t\t</li>\r\n\t\t\t\t</ul>\r\n\t\t\t</div>",
+          "text": ""
+        },
+        {
+          "from": "<div class=\"lang_switcher\">\r\n\t\t\t\t<span class=\"click\">Eng</span>\r\n\t\t\t\t<ul>\r\n\t\t\t\t\t<li class=\"active\"><span>Eng</span></li>\r\n\t\t\t\t\t<li><a href=\"#\"><span>Spa</span></a></li>\r\n\t\t\t\t\t<li><a href=\"#\"><span>Rus</span></a></li>\r\n\t\t\t\t</ul>\r\n\t\t\t</div>",
+          "text": ""
+        }
+      ],
+      "includes/mobile-header.html": [
+        {
+          "from": "+91-844-724-7227",
+          "to": "contact.phone"
+        },
+        {
+          "from": "tel:8447247227",
+          "text": "tel:+918447247227"
+        },
+        {
+          "from": "<span>Toll Free:</span>",
+          "text": "<span>Phone:</span>"
+        },
+        {
+          "from": "<a href=\"mailto:info@premindustries.in\">info@premindustries.in</a>",
+          "text": "<a href=\"https://www.premindustries.in\" target=\"_blank\" rel=\"noopener noreferrer\">www.premindustries.in</a>"
+        },
+        {
+          "from": "<div class=\"industify_fn_social_list\">\r\n\t\t\t<ul>\r\n\t\t\t   <li>\r\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">\r\n\t\t\t\t\t\t<img class=\"fn__svg\" src=\"/svg/social/facebook.svg\" alt=\"svg\" />\r\n\t\t\t\t\t</a>\r\n\t\t\t\t</li>\r\n\t\t\t\t<li>\r\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">\r\n\t\t\t\t\t\t<img class=\"fn__svg\" src=\"/svg/social/twitter.svg\" alt=\"svg\" />\r\n\t\t\t\t\t</a>\r\n\t\t\t\t</li>\r\n\t\t\t\t<li>\r\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">\r\n\t\t\t\t\t\t<img class=\"fn__svg\" src=\"/svg/social/instagram.svg\" alt=\"svg\" />\r\n\t\t\t\t\t</a>\r\n\t\t\t\t</li>\r\n\t\t\t\t<li>\r\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">\r\n\t\t\t\t\t\t<img class=\"fn__svg\" src=\"/svg/social/vk.svg\" alt=\"svg\" />\r\n\t\t\t\t\t</a>\r\n\t\t\t\t</li>\r\n\t\t\t\t<li>\r\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">\r\n\t\t\t\t\t\t<img class=\"fn__svg\" src=\"/svg/social/linkedin.svg\" alt=\"svg\" />\r\n\t\t\t\t\t</a>\r\n\t\t\t\t</li>\r\n\t\t\t</ul>\r\n\t\t </div>",
+          "text": ""
+        },
+        {
+          "from": "<div class=\"lang_switcher\">\r\n\t\t <ul>\r\n\t\t\t<li class=\"active\"><span>Eng</span></li>\r\n\t\t\t<li><a href=\"#\"><span>Spa</span></a></li>\r\n\t\t\t<li><a href=\"#\"><span>Rus</span></a></li>\r\n\t\t </ul>\r\n\t  </div>",
+          "text": ""
+        }
+      ],
+      "includes/footer.html": [
+        {
+          "from": "+91-844-724-7227",
+          "to": "contact.phone"
+        },
+        {
+          "from": "<span class=\"day\">Email:</span><span class=\"hours\">info@premindustries.in</span>",
+          "text": "<span class=\"day\">Website:</span><span class=\"hours\">www.premindustries.in</span>"
+        },
+        {
+          "from": "&copy; 2026 Prem Industries India Limited. All rights reserved.",
+          "text": "&copy; Prem Industries India Limited. All rights reserved."
+        },
+        {
+          "from": "<a class=\"industify_fn_totop\" href=\"#\">\r\n\t\t\t\t<span class=\"top\"></span>\r\n\t\t\t\t<span class=\"text\">To Top</span>\r\n\t\t\t</a>",
+          "text": "<button type=\"button\" class=\"industify_fn_totop\">\r\n\t\t\t\t<span class=\"top\"></span>\r\n\t\t\t\t<span class=\"text\">To Top</span>\r\n\t\t\t</button>"
+        }
+      ],
+      "index-3.html": [
+        {
+          "from": "<a href=\"https://industify.frenify.net/1/citb-appoints-peter-lauener-as-new-chairman/\">Designed for procurement teams and OEM decision makers that need fast clarity on fit, capability, and next steps.</a>",
+          "to": "company.intro"
+        }
+      ],
+      "contact.html": [
+        {
+          "from": "Visit us",
+          "text": ""
+        },
+        {
+          "from": "Our Location",
+          "text": ""
+        },
+        {
+          "from": "Prem Industries India Limited, Ghaziabad, Uttar Pradesh. Reach our team for manufacturing enquiries and site visits.",
+          "text": ""
+        }
+      ],
+      "products/chimney-odm": [
+        {
+          "from": "Our chimney programme brings forming, surface finishing, assembly and quality checks together in one controlled workflow.",
+          "text": "Innovation-led chimney solutions built for modern kitchens."
+        }
+      ],
+      "includes/sidebar.html": [
+        {
+          "from": "Company Presentation",
+          "text": "Company Profile"
+        },
+        {
+          "from": "<div class=\"widget_block widget_brochure\">\r\n\t\t\t<div class=\"wid-title\">\r\n\t\t\t\t<span>Company Profile</span>\r\n\t\t\t</div>\r\n\t\t\t<div class=\"industify_fn_widget_brochure\">\r\n\t\t\t\t<div class=\"fn_brochures\">\r\n\t\t\t\t\t<ul>\r\n\t\t\t\t\t\t<li>\r\n\t\t\t\t\t\t\t<div class=\"br_item\">\r\n\t\t\t\t\t\t\t\t<a href=\"#\" download=\"\"></a>\r\n\t\t\t\t\t\t\t\t<span class=\"icon\">\r\n\t\t\t\t\t\t\t\t\t<img class=\"fn__svg\" src=\"/svg/file-pdf.svg\" alt=\"svg\" />\r\n\t\t\t\t\t\t\t\t</span>\r\n\t\t\t\t\t\t\t\t<span class=\"text\">Download.PDF</span>\r\n\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t<li>\r\n\t\t\t\t\t\t\t<div class=\"br_item\">\r\n\t\t\t\t\t\t\t\t<a href=\"#\" download=\"\"></a>\r\n\t\t\t\t\t\t\t\t<span class=\"icon\">\r\n\t\t\t\t\t\t\t\t\t<img class=\"fn__svg\" src=\"/svg/file-zip.svg\" alt=\"svg\" />\r\n\t\t\t\t\t\t\t\t</span>\r\n\t\t\t\t\t\t\t\t<span class=\"text\">Download.ZIP</span>\r\n\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t<li>\r\n\t\t\t\t\t\t\t<div class=\"br_item\">\r\n\t\t\t\t\t\t\t\t<a href=\"#\" download=\"\"></a>\r\n\t\t\t\t\t\t\t\t<span class=\"icon\">\r\n\t\t\t\t\t\t\t\t\t<img class=\"fn__svg\" src=\"/svg/file-doc.svg\" alt=\"svg\" />\r\n\t\t\t\t\t\t\t\t</span>\r\n\t\t\t\t\t\t\t\t<span class=\"text\">Download.DOC</span>\r\n\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t</li>\r\n\t\t\t\t\t</ul>\r\n\t\t\t\t</div>\r\n\t\t\t</div>\r\n\t\t</div>",
+          "text": ""
+        }
+      ]
+    }
+  }
+}

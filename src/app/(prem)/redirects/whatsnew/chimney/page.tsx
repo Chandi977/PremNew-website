@@ -1,0 +1,27 @@
+import type { Metadata } from "next";
+
+import ChimneyProductPage from "@/components/whatsnew/ChimneyProductPage";
+
+export const metadata: Metadata = {
+  title: "Kitchen Chimney Manufacturer in India | OEM & ODM | Prem Industries",
+  description:
+    "Prem Industries India Limited is expanding into kitchen chimney and ODM programs, building on its sheet metal fabrication, injection moulding and industrial manufacturing experience. Positioned for brands, distributors, retailers and OEM/ODM buyers seeking modern kitchen chimney manufacturing under their own brand.",
+  alternates: {
+    canonical: "https://premindustries.in/redirects/whatsnew/chimney",
+  },
+  openGraph: {
+    title:
+      "Kitchen Chimney Manufacturer in India | OEM & ODM | Prem Industries",
+    description:
+      "Prem Industries brings established sheet metal, injection moulding and packaging capabilities into its expanding appliance-manufacturing platform for kitchen chimney OEM and ODM programs.",
+    url: "https://premindustries.in/redirects/whatsnew/chimney",
+  },
+};
+
+// This page renders client components that use unstable values (e.g. Math.random)
+// from dependency libraries during prerender. Force dynamic rendering.
+export const dynamic = "force-dynamic";
+
+export default function ChimneyRedirectPage() {
+  return <ChimneyProductPage />;
+}

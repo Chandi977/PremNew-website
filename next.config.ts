@@ -1,9 +1,32 @@
 import type { NextConfig } from "next";
 
+import { legacyRedirects, spacedRedirects } from "./src/lib/redirects";
+
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  async redirects() {
+    return [
+      ...Object.entries(legacyRedirects).map(([source, destination]) => ({
+        source,
+        destination,
+        permanent: true,
+      })),
+      ...spacedRedirects.map(([source, destination]) => ({
+        source,
+        destination,
+        permanent: true,
+      })),
+    ];
+  },
+  images: {
+    formats: ["image/avif", "image/webp"],
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "images.pexels.com",
+        pathname: "/photos/**",
+      },
+    ],
+  },
   turbopack: {
     rules: {
       "*.css": {

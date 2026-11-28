@@ -1,0 +1,100 @@
+// All permanent redirect maps. next.config.ts and the sitemap read from here
+// so legacy URLs only have to be maintained in one place.
+
+// Exact legacy URLs that should hand their ranking signals to the final,
+// descriptive routes. Both the route-style URLs produced by the earlier build
+// and the original template's .html URLs are included.
+export const legacyRedirects: Record<string, string> = {
+  // Earlier Next.js routes
+  "/home-1": "/about",
+  "/home-2": "/industrial-manufacturing-services",
+  "/home-3": "/manufacturing-company-india",
+  "/principles": "/about/prem-group",
+  "/protected": "/privacy-policy",
+  "/gallery": "/clients",
+  "/blog": "/blogs",
+  "/blog-full": "/blogs",
+  "/blog/blog-single-1": "/blogs/aahar-2026-delhi",
+  "/blog/blog-single-2": "/blogs/manufacturing-updates",
+  "/blog/blog-single-3": "/career",
+  "/blog/blog-single-4": "/about/our-journey",
+  "/services/service-single-1": "/sheet-metal-fabrication",
+  "/services/service-single-2": "/sheet-metal-components",
+  "/services/service-single-3": "/press-shop",
+  "/services/service-single-4": "/ctl-machine",
+  "/services/service-single-5": "/shearing-machine",
+  "/services/service-single-6": "/slitting-machine",
+  "/services/service-single-7": "/injection-molding",
+  "/services/service-single-8": "/oem-manufacturing-india",
+  "/services/service-single-9": "/packaging",
+  "/portfolio": "/case-studies",
+  "/portfolio/portfolio-single-1": "/case-studies/sheet-metal-automotive-bracket-line",
+  "/portfolio/portfolio-single-2": "/case-studies/injection-molding-appliance-housing",
+  "/portfolio/portfolio-single-3": "/case-studies/coil-processing-fast-turnaround",
+  "/portfolio/portfolio-single-4": "/clients",
+  "/portfolio/portfolio-single-5": "/contract-manufacturing-india",
+  "/portfolio/portfolio-single-6": "/custom-product-manufacturing-india",
+  "/portfolio/portfolio-single-7": "/third-party-manufacturing-india",
+  "/portfolio/portfolio-single-8": "/turnkey-manufacturing-services",
+  "/portfolio/portfolio-single-9": "/industrial-solutions-india",
+  "/injectionmoulding": "/injection-molding",
+  "/sheetmetal": "/sheet-metal-components",
+  "/sheet-metal": "/sheet-metal-components",
+  // Research & Development page moved to new URL
+  "/research-development": "/research-and-development",
+  "/research%20development": "/research-and-development",
+
+  // Original template filenames
+  "/index.html": "/",
+  "/index-1.html": "/about",
+  "/index-2.html": "/industrial-manufacturing-services",
+  "/index-3.html": "/manufacturing-company-india",
+  "/principles.html": "/about/prem-group",
+  "/protected.html": "/privacy-policy",
+  "/services.html": "/services",
+  "/service-single-1.html": "/sheet-metal-fabrication",
+  "/service-single-2.html": "/sheet-metal-components",
+  "/service-single-3.html": "/press-shop",
+  "/service-single-4.html": "/ctl-machine",
+  "/service-single-5.html": "/shearing-machine",
+  "/service-single-6.html": "/slitting-machine",
+  "/service-single-7.html": "/injection-molding",
+  "/service-single-8.html": "/oem-manufacturing-india",
+  "/service-single-9.html": "/packaging",
+  "/portfolio.html": "/case-studies",
+  "/portfolio-single-1.html": "/case-studies/sheet-metal-automotive-bracket-line",
+  "/portfolio-single-2.html": "/case-studies/injection-molding-appliance-housing",
+  "/portfolio-single-3.html": "/case-studies/coil-processing-fast-turnaround",
+  "/portfolio-single-4.html": "/clients",
+  "/portfolio-single-5.html": "/contract-manufacturing-india",
+  "/portfolio-single-6.html": "/custom-product-manufacturing-india",
+  "/portfolio-single-7.html": "/third-party-manufacturing-india",
+  "/portfolio-single-8.html": "/turnkey-manufacturing-services",
+  "/portfolio-single-9.html": "/industrial-solutions-india",
+  "/blog.html": "/blogs",
+  "/blog-full.html": "/blogs",
+  "/blog-single-1.html": "/blogs/aahar-2026-delhi",
+  "/blog-single-2.html": "/blogs/manufacturing-updates",
+  "/blog-single-3.html": "/career",
+  "/blog-single-4.html": "/about/our-journey",
+  "/gallery.html": "/clients",
+  "/contact.html": "/contact",
+  "/404.html": "/404-page",
+};
+
+// Space-encoded variants that have already appeared in inbound links.
+export const spacedRedirects: Array<[string, string]> = [
+  ["/injection molding", "/injection-molding"],
+  ["/injection%20molding", "/injection-molding"],
+  ["/injection moldin", "/injection-molding"],
+  ["/injection%20moldin", "/injection-molding"],
+  ["/injection moulding", "/injection-molding"],
+  ["/injection%20moulding", "/injection-molding"],
+  ["/sheet metal", "/sheet-metal-components"],
+  ["/sheet%20metal", "/sheet-metal-components"],
+];
+
+// Destinations that must never be listed as indexable sitemap entries.
+export const redirectedDestinations = [
+  "/research-and-development",
+] as const;
