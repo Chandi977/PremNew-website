@@ -16,33 +16,18 @@ const { whatsNew } = homePageData;
 const categories = whatsNew.categories;
 const newsItems = whatsNew.items;
 
-function NewsCard({
-  item,
-  variant,
-}: {
-  item: NewsItem;
-  variant: "featured" | "secondary";
-}) {
-  const isFeatured = variant === "featured";
-
+function NewsCard({ item }: { item: NewsItem }) {
   return (
-    <article
-      className={
-        isFeatured ? "pm-news-featured-card" : "pm-news-secondary-card"
-      }
-    >
-      <Link href={item.href} className="pm-news-card-link">
+    <article className="pm-news-card">
+      <Link href={item.href} className="pm-news-card-link" aria-label={item.title}>
         <span className="pm-news-media">
           <Image
             src={item.image}
             alt={item.imageAlt}
             fill
-            sizes={
-              isFeatured
-                ? "(max-width: 980px) 100vw, 62vw"
-                : "(max-width: 640px) 100vw, (max-width: 980px) 50vw, 24vw"
-            }
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
             className="pm-news-image"
+            loading={item.id === newsItems[0].id ? "eager" : "lazy"}
           />
         </span>
         <span className="pm-news-content">
@@ -156,31 +141,10 @@ export function WhatsNewSection() {
           {visibleItems.length === 0 ? (
             <p className="pm-news-empty">{whatsNew.empty}</p>
           ) : (
-            <div
-              className={`pm-news-grid${
-                visibleItems.length > 3
-                  ? " pm-news-grid--cards"
-                  : visibleItems.length === 1
-                    ? " pm-news-grid--single"
-                    : ""
-              }`}
-            >
-              {visibleItems.length > 3 ? (
-                visibleItems.map((item) => (
-                  <NewsCard key={item.id} item={item} variant="secondary" />
-                ))
-              ) : (
-                <>
-                  <NewsCard item={visibleItems[0]} variant="featured" />
-                  {visibleItems.length > 1 && (
-                    <div className="pm-news-stack">
-                      {visibleItems.slice(1).map((item) => (
-                        <NewsCard key={item.id} item={item} variant="secondary" />
-                      ))}
-                    </div>
-                  )}
-                </>
-              )}
+            <div className="pm-news-grid">
+              {visibleItems.map((item) => (
+                <NewsCard key={item.id} item={item} />
+              ))}
             </div>
           )}
         </div>

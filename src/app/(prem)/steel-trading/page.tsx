@@ -1,12 +1,24 @@
 import type { Metadata } from "next";
 
 import { BusinessDetailPage } from "@/components/products/BusinessDetailPage";
-import { infoPageMetadata } from "@/lib/info-pages";
+import { getInfoPage, infoPageMetadata } from "@/lib/info-pages";
 import { pdfCopy } from "@/lib/pdf-copy";
 
 export const metadata: Metadata = infoPageMetadata("/steel-trading");
 
 export default function SteelTradingPage() {
+  const page = getInfoPage("/steel-trading");
+  const mediaBlocks = page.sections
+    .filter((section) => "image" in section && section.image)
+    .map((section) => {
+      const s = section as { title: string; image: string; imageAlt: string };
+      return {
+        heading: s.title,
+        image: s.image,
+        imageAlt: s.imageAlt,
+      };
+    });
+
   return (
     <BusinessDetailPage
       title="Steel Trading"
@@ -19,6 +31,7 @@ export default function SteelTradingPage() {
       ]}
       paragraphs={[pdfCopy.trading]}
       features={pdfCopy.currentTradingProducts}
+      mediaBlocks={mediaBlocks}
       cta={{
         title: "Steel Trading",
         text: "Discuss steel trading and supply with Prem Industries India Limited.",
@@ -51,7 +64,6 @@ export default function SteelTradingPage() {
           href: "/steel-trading/steel-trading-businesses",
         },
       ]}
-      estimateText={pdfCopy.trading}
     />
   );
 }

@@ -34,6 +34,7 @@ export type NavGroup = {
   heading: string;
   href: `/${string}`;
   links: NavLink[];
+  readMore?: string;
 };
 
 export type NavChild = NavLink | NavGroup;
@@ -62,7 +63,8 @@ const group = (
   heading: string,
   href: `/${string}`,
   links: NavLink[],
-): NavGroup => ({ kind: "group", heading, href, links });
+  readMore?: string,
+): NavGroup => ({ kind: "group", heading, href, links, readMore });
 
 export const premIndustriesNav: NavItem[] = [
   // Logo links to / (handled in header); no separate "Home" text item on desktop.
@@ -72,7 +74,6 @@ export const premIndustriesNav: NavItem[] = [
     children: [
       internalLink("Company Overview", "/about"),
       internalLink("Our Journey", "/about/our-journey"),
-      internalLink("Leadership", "/about/leadership"),
       internalLink("Our Principles", "/about/growth-and-investment"),
       internalLink("Our Units", "/locations"),
       internalLink("Our Clients", "/clients"),
@@ -95,7 +96,7 @@ export const premIndustriesNav: NavItem[] = [
         internalLink("2 Ply Corrugated Mailer Bags", "/products/2-ply-corrugated-mailer-bags"),
         internalLink("BOPP & Paper Tapes", "/products/packpro-tapes"),
         internalLink("Label Stock", "/products/rollabel-labels"),
-      ]),
+      ], "https://prempackaging.com"),
       group("Injection Moulding", "/injection-molding", [
         internalLink("Custom Injection Moulding", "/injection-molding/custom-injection-moulding"),
         internalLink("Mould Design & Engineering", "/services/mould-design-and-development"),
@@ -104,13 +105,13 @@ export const premIndustriesNav: NavItem[] = [
         internalLink("Consumer Durable Components", "/injection-molding/consumer-durable-components"),
         internalLink("Material Handling & Logistics Components", "/injection-molding/material-handling-logistics"),
         internalLink("OEM / ODM Programs", "/services/oem-manufacturing"),
-      ]),
+      ], "/injection-molding"),
       group("Sheet Metal", "/sheet-metal-components", [
         internalLink("Sheet Metal Components", "/sheet-metal-components"),
         internalLink("Sheet Metal Fabrication", "/sheet-metal-components/sheet-metal-fabrication"),
         internalLink("Press Shop Services", "/services/press-shop-services"),
         internalLink("Coil Slitting, CTL & Shearing", "/services/coil-slitting"),
-      ]),
+      ], "/sheet-metal-components"),
       group("Steel Trading", "/steel-trading", [
         internalLink("Structural Steel", "/steel-trading/structural-steel"),
         internalLink("Bars & Flats", "/steel-trading/bars-flats"),

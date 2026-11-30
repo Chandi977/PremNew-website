@@ -199,7 +199,7 @@ export function ProductDetailPage({ slug }: { slug: string }) {
                         <div
                           className="abs_img"
                           style={{
-                            backgroundImage: "url('/img/widget/1.jpg')",
+                            backgroundImage: "url('/home/Innovation.jpg')",
                           }}
                         />
                       </div>

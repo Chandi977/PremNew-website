@@ -341,15 +341,6 @@ export const originalPages: Record<string, OriginalPage> = {
 			<div class="container">
 				<div class="title_holder">
 					<h3>Our Journey</h3>
-					<div class="industify_fn_breadcrumbs">
-						<ul>
-							<li><a href="/" title="Home">Home</a></li>
-							<li class="separator"><span></span></li>
-							<li><a href="/blogs" title="Blog">Blog Posts</a></li>
-							<li class="separator"><span></span></li>
-							<li><span class="bread-current">Our Journey</span></li>
-						</ul>
-					</div>
 				</div>
 			</div>
 		</div>
@@ -968,7 +959,7 @@ export const originalPages: Record<string, OriginalPage> = {
 					</div>
 				 </div>
 				 <div class="right_part">
-					<div class="o_img" data-bg-img="/img/about/rating_bg.jpg" style="background-image:url('/img/about/rating_bg.jpg')"></div>
+					<div class="o_img" data-bg-img="/img/about/rating_bg.jpg" style="background-image:url('/about/value.jpg')"></div>
 					<div class="o_color"></div>
 				 </div>
 			  </div>
@@ -1095,8 +1086,8 @@ export const originalPages: Record<string, OriginalPage> = {
 						  	<li>
 							 	<div class="item">
 									<div class="img_holder">
-								   		<img src="/img/thumb/560-375.jpg" alt="">
-								   		<div class="abs_img" data-bg-img="/img/portfolio/1.jpg" style="background-image:url('/img/portfolio/1.jpg')">
+								   		<img src="/sheetmetal/fabrication-process.jpg" alt="">
+								   		<div class="abs_img" data-bg-img="/sheetmetal/fabrication-process.jpg" style="background-image:url('/sheetmetal/fabrication-process.jpg')">
 								   			<a href="/case-studies/sheet-metal-automotive-bracket-line"></a>
 								   		</div>
 									</div>
@@ -1118,8 +1109,8 @@ export const originalPages: Record<string, OriginalPage> = {
 						  	<li>
 							 	<div class="item">
 									<div class="img_holder">
-								   		<img src="/img/thumb/560-375.jpg" alt="">
-								   		<div class="abs_img" data-bg-img="/img/portfolio/2.jpg" style="background-image:url('/img/portfolio/2.jpg')">
+								   		<img src="/injectionmolding/machine.png" alt="">
+								   		<div class="abs_img" data-bg-img="/injectionmolding/machine.png" style="background-image:url('/injectionmolding/machine.png')">
 								   			<a href="/case-studies/injection-molding-appliance-housing"></a>
 								   		</div>
 									</div>
@@ -1141,8 +1132,8 @@ export const originalPages: Record<string, OriginalPage> = {
 						  	<li>
 							 	<div class="item">
 									<div class="img_holder">
-								   		<img src="/img/thumb/560-375.jpg" alt="">
-								   		<div class="abs_img" data-bg-img="/img/portfolio/3.jpg" style="background-image:url('/img/portfolio/3.jpg')">
+								   		<img src="/about/about.jpg" alt="">
+								   		<div class="abs_img" data-bg-img="/about/about.jpg" style="background-image:url('/about/about.jpg')">
 								   			<a href="/case-studies/coil-processing-fast-turnaround"></a>
 								   		</div>
 									</div>
@@ -3086,7 +3077,7 @@ export const originalPages: Record<string, OriginalPage> = {
 					 <ul>
 						<li>
 						   <div class="item">
-							  <div class="img_holder" data-bg-img="/aahar/AaharBanner2026.jpeg" style="background-image:url('/img/blog/1.jpg')">
+							  <div class="img_holder" data-bg-img="/aahar/AaharBanner2026.jpeg" style="background-image:url('/aahar/AaharBanner2026.jpeg')">
 								 <div class="time">
 									<span></span>
 									
@@ -3097,7 +3088,7 @@ export const originalPages: Record<string, OriginalPage> = {
 								 <img src="/img/thumb/370-250.jpg" alt="">
 							  </div>
 							  <div class="title_holder">
-								 <p class="t_header">By <a href="#">Prem Industries India Limited At , New Delhi</a>Edition<a href="#"></a></p>
+								 <p class="t_header">By <a href="#">Prem Industries India Limited At New Delhi</a><a href="#"></a></p>
 								 <h3><a href="/blogs/aahar-2026-delhi">Prem Industries India Limited combines decades of operational experience with modern production systems to support OEM sourcing, industrial manufacturing, and supply continuity for growing businesses.</a></h3>
 								 <p class="t_footer"><a href="/blogs/aahar-2026-delhi">Read More</a></p>
 							  </div>
@@ -3105,38 +3096,38 @@ export const originalPages: Record<string, OriginalPage> = {
 						</li>
 						<li>
 						   <div class="item">
-							  <div class="img_holder" data-bg-img="/whatsnew/2.png" style="background-image:url('/img/blog/2.jpg')">
+							  <div class="img_holder" data-bg-img="/home/sector-packagingsector.jpg" style="background-image:url('/home/sector-packagingsector.jpg')">
 								 <div class="time">
 									<span></span>
 									
-									<h5>Dates</h5>
+									<h5>Manufacturing Sectors</h5>
 									<h5></h5>
 								 </div>
 								 <a href="/blogs/manufacturing-updates"></a>
 								 <img src="/img/thumb/370-250.jpg" alt="">
 							  </div>
 							  <div class="title_holder">
-								 <p class="t_header">By <a href="#"></a>Venue<a href="#"></a></p>
-								 <h3><a href="/blogs/manufacturing-updates">PACKAGING SECTOR STEEL SECTOR RETAIL SECTOR CONSTRUCTION SECTOR SHEET METAL INJECTION MOULDING</a></h3>
+								 <p class="t_header">By <a href="#">Prem Industries India Limited</a><a href="#"></a></p>
+								 <h3><a href="/blogs/manufacturing-updates">Packaging, Steel, Retail, Construction, Sheet Metal & Injection Moulding Sectors</a></h3>
 								 <p class="t_footer"><a href="/blogs/manufacturing-updates">Read More</a></p>
 							  </div>
 						   </div>
 						</li>
 						<li>
 						   <div class="item">
-							  <div class="img_holder" data-bg-img="/whatsnew/3.png" style="background-image:url('/img/blog/3.jpg')">
+							  <div class="img_holder" data-bg-img="/home/Innovation.jpg" style="background-image:url('/home/Innovation.jpg')">
 								 <div class="time">
 									<span></span>
 									
-									<h5>Read The Full Coverage View All Blogs</h5>
-									<h5></h5>
+									<h5>Read The Full Coverage</h5>
+									<h5>View All Blogs</h5>
 								 </div>
 								 <a href="/career"></a>
 								 <img src="/img/thumb/370-250.jpg" alt="">
 							  </div>
 							  <div class="title_holder">
-								 <p class="t_header">By <a href="#">Established in 1966</a>Advanced Technology Integration<a href="#"></a></p>
-								 <h3><a href="/career">Protecting your products with innovative solutions. Protecting your products with innovative solutions.</a></h3>
+								 <p class="t_header">By <a href="#">Established in 1966</a> <a href="#">Advanced Technology Integration</a></p>
+								 <h3><a href="/career">Protecting your products with innovative solutions.</a></h3>
 								 <p class="t_footer"><a href="/career">Read More</a></p>
 							  </div>
 						   </div>

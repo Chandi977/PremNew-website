@@ -22,8 +22,8 @@ export type InfoSection =
       image?: string;
       imageAlt?: string;
     })
-  | (InfoSectionBase & { kind: "grid"; items: InfoGridItem[] })
-  | (InfoSectionBase & { kind: "list"; items: InfoListItem[] })
+  | (InfoSectionBase & { kind: "grid"; items: InfoGridItem[]; image?: string; imageAlt?: string })
+  | (InfoSectionBase & { kind: "list"; items: InfoListItem[]; image?: string; imageAlt?: string })
   | (InfoSectionBase & { kind: "timeline"; items: InfoTimelineItem[] })
   | (InfoSectionBase & { kind: "stats"; items: InfoStatItem[] });
 
@@ -34,6 +34,7 @@ export type InfoPage = {
   lede: string;
   heroImage: string;
   heroImageAlt: string;
+  keywords?: string[];
   sections: InfoSection[];
 };
 
@@ -403,6 +404,18 @@ export const infoPages = {
     navLabel: "Steel Trading",
     title: "Steel trading",
     lede: pdfCopy.trading,
+    keywords: [
+      "steel trading India",
+      "MS angle supplier",
+      "MS channel supplier",
+      "MS beam supplier",
+      "steel supplier Delhi NCR",
+      "OEM steel supply",
+      "structural steel trading",
+      "GP sheet supplier",
+      "CR sheet supplier",
+      "HR coil supplier",
+    ],
     heroImage: "/home/sector-steelsector.jpg",
     heroImageAlt: "Steel sector at Prem Industries India Limited",
     sections: [
@@ -421,6 +434,14 @@ export const infoPages = {
         kind: "grid",
         items: pdfCopy.currentTradingProducts.map((product) => ({ label: product })),
       },
+      {
+        id: "coil-processing-materials",
+        title: "Coil processing materials",
+        kind: "grid",
+        image: "/sheetmetal/slitting-1.jpg",
+        imageAlt: "Steel coil processing materials at Prem Industries India Limited",
+        items: pdfCopy.coilProcessingMaterials.map((material) => ({ label: material })),
+      },
     ],
   },
   "/steel-trading/structural-steel": {
@@ -428,6 +449,15 @@ export const infoPages = {
     navLabel: "Structural Steel",
     title: "Structural Steel",
     lede: "MS angle, channel, beam, plate and pipe for construction, infrastructure and fabrication programmes.",
+    keywords: [
+      "structural steel India",
+      "MS angle supplier",
+      "MS channel supplier",
+      "MS beam supplier",
+      "structural steel fabrication",
+      "construction steel supplier",
+      "infrastructure steel Delhi NCR",
+    ],
     heroImage: "/home/sector-steelsector.jpg",
     heroImageAlt: "Structural steel products at Prem Industries India Limited",
     sections: [
@@ -457,6 +487,15 @@ export const infoPages = {
     navLabel: "Bars & Flats",
     title: "Bars & Flats",
     lede: "MS round bar, square bar, flat and chequered plate for general engineering and manufacturing applications.",
+    keywords: [
+      "MS round bar supplier",
+      "MS square bar supplier",
+      "MS flat supplier",
+      "MS chequered plate supplier",
+      "steel bars flats India",
+      "engineering steel supplier",
+      "MS bar trader Delhi NCR",
+    ],
     heroImage: "/home/sector-steelsector.jpg",
     heroImageAlt: "Bars and flats steel products at Prem Industries India Limited",
     sections: [
@@ -486,6 +525,16 @@ export const infoPages = {
     navLabel: "Plates & Sheets",
     title: "Plates & Sheets",
     lede: "GC sheet, GP sheet, CR sheet, HR coil and HR sheet for appliance, automotive and industrial supply chains.",
+    keywords: [
+      "GC sheet supplier",
+      "GP sheet supplier",
+      "CR sheet supplier",
+      "HR coil supplier",
+      "HR sheet supplier",
+      "GPSP sheet supplier",
+      "steel sheets plates India",
+      "appliance steel sheet supplier",
+    ],
     heroImage: "/home/sector-steelsector.jpg",
     heroImageAlt: "Plates and sheets steel products at Prem Industries India Limited",
     sections: [
@@ -517,6 +566,15 @@ export const infoPages = {
     navLabel: "Pipes & Hollow Sections",
     title: "Pipes & Hollow Sections",
     lede: "MS square pipe, rectangular pipe and round tube for structural and mechanical applications.",
+    keywords: [
+      "MS square pipe supplier",
+      "MS rectangular pipe supplier",
+      "MS round pipe supplier",
+      "steel hollow sections India",
+      "structural pipe supplier",
+      "mechanical steel tube supplier",
+      "hollow section trader Delhi NCR",
+    ],
     heroImage: "/home/sector-steelsector.jpg",
     heroImageAlt: "Pipes and hollow sections steel products at Prem Industries India Limited",
     sections: [
@@ -545,8 +603,17 @@ export const infoPages = {
     navLabel: "Coils / Processed Steel",
     title: "Coils / Processed Steel",
     lede: "Processed steel coils and sheets available in various grades, dimensions and tolerances as per customer requirements.",
-    heroImage: "/home/sector-steelsector.jpg",
-    heroImageAlt: "Steel coils and processed products at Prem Industries India Limited",
+    keywords: [
+      "GP coil supplier",
+      "HR coil supplier",
+      "processed steel coils",
+      "cut to length sheets",
+      "steel coil processing India",
+      "slit coils supplier",
+      "GP HR coil trader",
+    ],
+    heroImage: "/sheetmetal/slitting-1.jpg",
+    heroImageAlt: "Coil slitting line at Prem Industries India Limited",
     sections: [
       {
         id: "coils-processed-steel-overview",
@@ -567,6 +634,14 @@ export const infoPages = {
           { label: "Cut-to-Length Sheets" },
         ],
       },
+      {
+        id: "coil-processing-capabilities",
+        title: "Coil Processing Capabilities",
+        kind: "list",
+        image: "/sheetmetal/ctl-1.jpg",
+        imageAlt: "CTL cut to length machine at Prem Industries India Limited",
+        items: pdfCopy.coilProcessingCapabilities.map((capability) => ({ label: capability })),
+      },
     ],
   },
   "/steel-trading/steel-trading-businesses": {
@@ -574,6 +649,14 @@ export const infoPages = {
     navLabel: "Steel Trading Businesses",
     title: "Steel Trading Businesses",
     lede: "PH Steel is the dedicated group entity for steel trading and supply.",
+    keywords: [
+      "PH Steel trading",
+      "steel trading business India",
+      "steel supply company",
+      "OEM steel supplier",
+      "steel trading Delhi NCR",
+      "PH Steel group entity",
+    ],
     heroImage: "/home/sector-steelsector.jpg",
     heroImageAlt: "Steel trading business at Prem Industries India Limited",
     sections: [
@@ -687,8 +770,18 @@ export const infoPages = {
     navLabel: "Sheet Metal Fabrication",
     title: "Sheet Metal Fabrication",
     lede: "Precision sheet metal fabrication services including blanking, punching, bending, forming and deep drawing for industrial component supply.",
+    keywords: [
+      "sheet metal fabrication India",
+      "precision sheet metal components",
+      "press shop services",
+      "coil slitting services",
+      "CTL cut to length",
+      "shearing services",
+      "sheet metal fabrication Dadri",
+      "industrial sheet metal components",
+    ],
     heroImage: "/sheetmetal/press-new.jpg",
-    heroImageAlt: "Sheet metal fabrication at Prem Industries India Limited",
+    heroImageAlt: "Sheet metal fabrication press shop at Prem Industries India Limited",
     sections: [
       {
         id: "sheet-metal-fabrication-overview",
@@ -696,6 +789,7 @@ export const infoPages = {
         paragraphs: [
           "Prem Industries offers integrated sheet metal fabrication from steel coil to finished component. Press shop operations include blanking, punching, bending, forming and deep drawing with machines from 40 to 650 tons.",
           "Fabrication capabilities support automotive, appliance, industrial and engineered product applications where repeatability, fit and finish are important.",
+          "Our end-to-end workflow combines coil handling, precision cutting, forming and finishing under one roof, reducing vendor coordination and improving delivery timelines for production-critical components.",
         ],
       },
       {
@@ -710,39 +804,21 @@ export const infoPages = {
           { label: "Deep drawing" },
         ],
       },
-    ],
-  },
-  "/about/leadership": {
-    route: "/about/leadership",
-    navLabel: "Leadership",
-    title: "Prem Industries Leadership | Management Team",
-    lede: "Prem Industries India Limited is led by an experienced leadership team dedicated to manufacturing excellence across packaging, sheet metal, injection moulding and steel trading. Our management team drives corporate vision, manufacturing strategy and operational discipline across the Prem Group ecosystem.",
-    heroImage: "/about/about.jpg",
-    heroImageAlt: "Prem Industries India Limited leadership team",
-    sections: [
       {
-        id: "leadership-overview",
-        title: "Our Leadership",
+        id: "sheet-metal-fabrication-capabilities",
+        title: "Fabrication Capabilities",
         paragraphs: [
-          pdfCopy.about[0],
-          pdfCopy.about[3],
+          "From prototype single-offs to production-scale runs, our fabrication facility supports diverse component geometries and material thicknesses. Key capabilities include precision blanking for close-tolerance parts, progressive die stamping for high-volume production, multi-stage forming for complex shapes, and deep drawing for hollow components. We work with carbon steel, stainless steel, aluminium, and coated sheet products, delivering components that meet exacting dimensional and surface finish requirements.",
         ],
+        kind: "prose",
       },
       {
-        id: "company-values",
-        title: "Guiding Values",
-        kind: "grid",
-        items: pdfCopy.values.map((value) => ({ label: value })),
-      },
-      {
-        id: "company-mission",
-        title: "Our Mission",
-        paragraphs: [pdfCopy.mission],
-      },
-      {
-        id: "company-vision",
-        title: "Our Vision",
-        paragraphs: [pdfCopy.vision],
+        id: "sheet-metal-component-types",
+        title: "Sheet Metal Component Types",
+        kind: "list",
+        image: "/sheetmetal/fabrication-process.jpg",
+        imageAlt: "Sheet metal fabrication process at Prem Industries India Limited",
+        items: pdfCopy.sheetMetalComponentTypes.map((type) => ({ label: type })),
       },
     ],
   },
@@ -760,6 +836,7 @@ export const infoPages = {
         paragraphs: [
           "Prem Industries supports injection moulding programmes with dedicated mould design and engineering capability. From initial concept through to production tooling, our engineering team works with customers to develop moulds that meet dimensional, functional and manufacturability requirements.",
           "The capability covers mould flow analysis, tool design, material selection and design for manufacturability (DFM) support, helping customers optimise part geometry for reliable, repeatable production.",
+          "Our engineers leverage advanced simulation tools and industry best practices to validate designs before tooling, reducing iterations and accelerating time-to-market. We collaborate closely with customers from prototype evaluation through full-scale production, ensuring moulds perform consistently across run lengths and part variants.",
         ],
       },
       {
@@ -773,6 +850,20 @@ export const infoPages = {
           { label: "Prototype development and sampling" },
           { label: "Production mould manufacturing" },
           { label: "Mould trial and validation" },
+        ],
+      },
+      {
+        id: "mould-capabilities",
+        title: "Design Capabilities",
+        kind: "list",
+        items: [
+          { label: "3D CAD modelling and surfacing" },
+          { label: "Mould flow and thermal analysis" },
+          { label: "Generative design optimisation" },
+          { label: "Component and undercut design" },
+          { label: "Hot runner and cold runner system design" },
+          { label: "Magnetic and latch lock mechanisms" },
+          { label: "Family mould and multi-cavity design" },
         ],
       },
     ],
@@ -789,7 +880,8 @@ export const infoPages = {
         id: "secondary-ops-overview",
         title: "Secondary Operations",
         paragraphs: [
-          "Prem Industries provides secondary operations that support both injection moulding and sheet metal fabrication programmes. These value-added processes bring components closer to finished goods, reducing the need for downstream vendor management.",
+          "Prem Industries provides secondary operations that support both injection moulding and sheet metal fabrication programmes. These value-added processes bring components closer to finished goods, reducing the need for downstream vendor management and enabling faster time-to-market for finished products.",
+          "Our integrated workshop combines welding, finishing, assembly and quality under one roof, eliminating the coordination overhead of engaging multiple specialist vendors. From small batches to production volumes, we deliver consistent results that meet your specifications and quality standards.",
         ],
       },
       {
@@ -808,6 +900,14 @@ export const infoPages = {
         id: "secondary-ops-weld",
         title: "Weld Shop",
         paragraphs: [pdfCopy.weldShop],
+      },
+      {
+        id: "secondary-ops-capabilities",
+        title: "Capabilities and Benefits",
+        paragraphs: [
+          "By consolidating secondary operations on-site, customers reduce lead times, improve quality control and simplify logistics. Our facilities support both prototyping and production-scale work, with flexible scheduling to match your project timelines. We work with a wide range of materials, from standard engineering plastics to aluminium, stainless steel and coated sheet metal.",
+        ],
+        kind: "prose",
       },
     ],
   },
@@ -830,6 +930,24 @@ export const infoPages = {
         kind: "list",
         items: pdfCopy.qualityPolicies.map((policy) => ({ label: policy })),
       },
+      {
+        id: "quality-framework",
+        title: "Quality Framework",
+        paragraphs: [
+          "Our quality management system is aligned with international standards and includes documented procedures for incoming material inspection, in-process checks at critical control points, and final product validation before dispatch. Each manufacturing division maintains its own quality laboratory equipped with testing instruments calibrated to national standards.",
+        ],
+        kind: "prose",
+      },
+      {
+        id: "quality-certifications",
+        title: "Certifications and Compliance",
+        kind: "list",
+        items: [
+          { label: "ISO 9001:2015 certified quality management system" },
+          { label: "Regulatory compliance for automotive, appliance and industrial sectors" },
+          { label: "Material traceability from receipt through final dispatch" },
+        ],
+      },
     ],
   },
   "/services/oem-manufacturing": {
@@ -846,6 +964,7 @@ export const infoPages = {
         paragraphs: [
           "Prem Industries supports OEM and ODM customers with custom component development, prototype sampling, tooling support and volume production. The capability spans injection moulding, sheet metal fabrication and packaging applications.",
           "Customers benefit from design for manufacturability support, material selection guidance and production scaling from prototype to commercial volumes, backed by quality assurance and validation at every stage.",
+          "We work closely with engineering teams from product concept through volume production, ensuring designs are optimised for manufacturing efficiency, cost control and quality consistency at scale.",
         ],
       },
       {
@@ -867,6 +986,28 @@ export const infoPages = {
           { label: "Manufacturing outsourcing India" },
         ],
       },
+      {
+        id: "oem-capabilities",
+        title: "Manufacturing Capabilities",
+        paragraphs: [
+          "Our integrated manufacturing platform supports the full product lifecycle from prototype development to sustained volume production. Key capabilities include: injection moulding for plastic components, sheet metal fabrication for enclosures and structural parts, press shop operations for high-precision component cutting and forming, and secondary operations including welding, finishing and assembly. Each capability is supported by quality systems and process monitoring to ensure repeatable output across production runs.",
+        ],
+        kind: "prose",
+      },
+      {
+        id: "oem-industries",
+        title: "Served Industries",
+        kind: "list",
+        items: [
+          { label: "Appliances and white goods" },
+          { label: "Automotive and automotive electronics" },
+          { label: "Consumer durables and electronics" },
+          { label: "HVAC and climate control" },
+          { label: "Industrial machinery and equipment" },
+          { label: "Medical devices and healthcare" },
+          { label: "Packaging and consumer products" },
+        ],
+      },
     ],
   },
   "/services/press-shop-services": {
@@ -883,6 +1024,7 @@ export const infoPages = {
         paragraphs: [
           "Prem Industries' press shop converts flat sheet blanks into intricate components through stamping, pressing, piercing and forming. Housing hydraulic, mechanical and servo press systems, our shop handles part sizes ranging from small brackets to medium panel components.",
           "We support sheet metal pressing, metal blanking and punching, sheet metal bending services and deep drawing components for industrial customers who need repeatable quality and dimensional control.",
+          "Our integrated press shop combines stamping, forming and fabrication capabilities under one roof, eliminating the need for external press shops and reducing component handoffs. This integrated approach improves quality consistency, shortens lead times and provides a single point of accountability for pressed component programs.",
         ],
       },
       {
@@ -902,6 +1044,14 @@ export const infoPages = {
           { label: "Industrial press shop services" },
         ],
       },
+      {
+        id: "press-shop-benefits",
+        title: "Why Integrated Press Shop",
+        paragraphs: [
+          "By consolidating press shop operations on-site, customers benefit from reduced logistics complexity, improved quality control through continuous process monitoring, and faster design-to-production cycles. Our press shop supports prototype development through production volumes, with flexible scheduling and engineering support to optimize tooling and process parameters for each component specification.",
+        ],
+        kind: "prose",
+      },
     ],
   },
   "/services/coil-slitting": {
@@ -918,6 +1068,7 @@ export const infoPages = {
         paragraphs: [
           "Prem Industries operates coil slitting, cut-to-length (CTL) and shearing machinery for processing steel coil into narrow strips, sheets and blanks. These services support fabrication, press shop and manufacturing programmes across automotive, appliance and industrial sectors.",
           "As an industrial steel processing company, we deliver steel coil slitting services, cut-to-length steel processing and precision steel slitting for customers who need consistent gauge, tight tolerances and reliable turnaround.",
+          "Our steel service centre maintains inventory of coil stocks in multiple grades and finishes, enabling just-in-time delivery to production lines and reducing storage costs for high-volume programmes.",
         ],
       },
       {
@@ -939,11 +1090,50 @@ export const infoPages = {
           { label: "Steel processing for OEMs" },
         ],
       },
+      {
+        id: "coil-slitting-industries",
+        title: "Served Industries",
+        paragraphs: [
+          "Our steel processing services support a diverse range of manufacturing sectors. Automotive customers rely on precision slit coils for body panels and structural components. Appliance manufacturers depend on galvanised and PPGI coils for equipment enclosures. Industrial fabricators use cut-to-length sheets for machinery components, frames and supports. OEM programmes benefit from consistent material supply and tight tolerance control across production runs.",
+        ],
+        kind: "prose",
+      },
+    ],
+  },
+  "/about/our-journey": {
+    route: "/about/our-journey",
+    navLabel: "Our Journey",
+    title: "Our Journey | Prem Industries India Limited",
+    lede: pdfCopy.history[0],
+    keywords: [
+      "Prem Industries journey",
+      "company history India",
+      "manufacturing heritage",
+      "Prem Industries timeline",
+      "packaging company history",
+    ],
+    heroImage: "/about/about.jpg",
+    heroImageAlt: "Prem Industries manufacturing heritage journey",
+    sections: [
+      {
+        id: "journey-timeline",
+        title: "Company Timeline",
+        kind: "timeline",
+        items: pdfCopy.timeline.map((event) => ({ label: event.year ?? "", detail: event.event })),
+      },
+      {
+        id: "company-history",
+        title: "Our Story",
+        kind: "prose",
+        paragraphs: pdfCopy.history,
+      },
     ],
   },
 } satisfies Record<string, InfoPage>;
 
 export type InfoRoute = keyof typeof infoPages;
+
+export default infoPageMetadata;
 
 export const infoPageRoutes = Object.keys(infoPages) as InfoRoute[];
 
@@ -960,6 +1150,7 @@ export function infoPageMetadata(route: InfoRoute): Metadata {
     metadataBase: new URL(siteConfig.url),
     title,
     description,
+    keywords: page.keywords,
     alternates: { canonical: route },
     openGraph: {
       type: "website",

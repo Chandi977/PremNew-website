@@ -146,6 +146,133 @@
 
 }
 
+/* ==========================================================================
+   Navbar and mega menu transition enhancements
+   ========================================================================== */
+
+/* Animated navigation underlines */
+.main-nav a,
+.main-nav .pm-products-trigger {
+  position: relative;
+  overflow: hidden;
+  transition: color 250ms var(--standard-ease, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+/* Underline reveal on active/hover state */
+.main-nav a::after,
+.main-nav .pm-products-trigger::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--color-accent, #b33f12);
+  transition: width 250ms var(--standard-ease, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.main-nav a:hover::after,
+.main-nav a:focus-visible::after,
+.pm-products-trigger:hover::after,
+.pm-products-trigger:focus-visible::after {
+  width: 100%;
+}
+
+/* Mobile navbar drawer transitions */
+.pm-mobile-drawer.is-open {
+  transition: transform 250ms var(--standard-ease, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+/* Mobile submenu staggered reveal */
+.pm-mobile-submenu li {
+  transition: opacity 250ms var(--standard-ease, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.pm-mobile-submenu li.is-active {
+  opacity: 1;
+}
+
+/* Mega menu panel reveal */
+.sub-menu {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 350ms var(--standard-ease, cubic-bezier(0.22, 1, 0.36, 1)),
+    visibility 250ms linear linear;
+}
+
+.sub-menu.is-visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.sub-menu .product-group {
+  transition: opacity 350ms var(--standard-ease, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.sub-menu .product-group.is-visible {
+  opacity: 1;
+}
+
+/* Mobile header hamburger to close transition */
+.pm-mobile-toggle-lines span {
+  transition: transform 250ms var(--standard-ease, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.pm-mobile-toggle.is-active .pm-mobile-toggle-lines span {
+  transform: rotate(45deg) translate(4px, 4px);
+}
+
+/* Navbar link focus-visible state */
+.main-nav a:focus-visible,
+.pm-products-trigger:focus-visible {
+  outline: 2px solid var(--color-accent, #b33f12);
+  outline-offset: 2px;
+}
+
+/* Mobile nav item active state */
+.pm-mobile-item.is-active a {
+  color: var(--color-accent, #b33f12);
+}
+
+/* Products nav item underline */
+.products-nav-item.pm-products-trigger {
+  transition: color 250ms var(--standard-ease, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.products-nav-item.pm-products-trigger.is-open {
+  color: var(--color-accent, #b33f12);
+}
+
+/* Reduced motion adjustments */
+@media (prefers-reduced-motion: reduce) {
+  .main-nav a::after,
+  .main-nav .pm-products-trigger::after,
+  .sub-menu,
+  .pm-mobile-drawer,
+  .pm-mobile-toggle-lines span,
+  .pm-mobile-submenu li {
+    transition: none !important;
+  }
+
+  .main-nav a::after,
+  .main-nav .pm-products-trigger::after {
+    display: none;
+  }
+
+  .sub-menu {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .pm-mobile-submenu li {
+    opacity: 1;
+  }
+}
+
+/* ==========================================================================
+   End navbar and mega menu transition enhancements
+   ========================================================================== */
+
 @media (prefers-reduced-motion: reduce) {}
 
 /* The shared Home header remains in normal flow on the newer long-form pages. */

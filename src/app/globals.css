@@ -89,6 +89,15 @@ body {
   color: var(--accent);
 }
 
+/* Diagonal red accent for section headings */
+.diagonal-accent {
+  inline-size: 20px;
+  block-size: 2px;
+  background: var(--accent);
+  transform: rotate(-45deg);
+  margin-inline: auto 2px;
+}
+
 .industify_fn_footer button.industify_fn_totop {
   appearance: none;
   border: 0;

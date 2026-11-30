@@ -1,22 +1,69 @@
-import PdfInfoPage from "@/components/pages/PdfInfoPage";
+import type { Metadata } from "next";
+
+import { BusinessDetailPage } from "@/components/products/BusinessDetailPage";
 import { getInfoPage, infoPageMetadata } from "@/lib/info-pages";
 
 const route = "/steel-trading/plates-sheets" as const;
 
-export const metadata = infoPageMetadata(route);
+export const metadata: Metadata = infoPageMetadata(route);
 
 export default function PlatesSheetsPage() {
   const page = getInfoPage(route);
 
   return (
-    <>
-      <PdfInfoPage
-        title={page.title}
-        lede={page.lede}
-        heroImage={page.heroImage}
-        heroImageAlt={page.heroImageAlt}
-        sections={page.sections}
-      />
-    </>
+    <BusinessDetailPage
+      title={page.title}
+      image={page.heroImage}
+      imageAlt={page.heroImageAlt}
+      breadcrumbs={[
+        { label: "Home", href: "/" },
+        { label: "Businesses", href: "/products" },
+        { label: "Steel Trading", href: "/steel-trading" },
+        { label: page.title, href: route },
+      ]}
+      paragraphs={[
+        page.lede,
+        ...page.sections
+          .filter((section) => section.kind === "prose")
+          .flatMap((section) => (section as { paragraphs: string[] }).paragraphs),
+      ]}
+      features={page.sections
+        .filter((section) => section.kind === "list")
+        .flatMap((section) =>
+          (section as { items: { label: string }[] }).items.map((item) => item.label),
+        )}
+      cta={{
+        title: "Plates & Sheets",
+        text: "Discuss GC/GP/CR/HR sheet supply with Prem Industries India Limited.",
+        href: "/contact",
+        linkLabel: "Contact Us",
+      }}
+      related={[
+        {
+          label: "Steel Trading",
+          href: "/steel-trading",
+        },
+        {
+          label: "Structural Steel",
+          href: "/steel-trading/structural-steel",
+        },
+        {
+          label: "Bars & Flats",
+          href: "/steel-trading/bars-flats",
+        },
+        {
+          label: "Pipes & Hollow Sections",
+          href: "/steel-trading/pipes-hollow-sections",
+        },
+        {
+          label: "Coils / Processed Steel",
+          href: "/steel-trading/coils-processed-steel",
+        },
+        {
+          label: "Steel Trading Businesses",
+          href: "/steel-trading/steel-trading-businesses",
+        },
+      ]}
+    />
   );
 }

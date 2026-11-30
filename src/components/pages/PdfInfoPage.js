@@ -1,6 +1,22 @@
 import Image from "next/image";
 
+import { Rubik, Open_Sans } from "next/font/google";
+
 import "./pdf-info-page.css";
+
+const rubik = Rubik({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-pdf-display",
+  display: "swap",
+});
+
+const openSans = Open_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-pdf-sans",
+  display: "swap",
+});
 
 function SectionHeading({ id, title }) {
   return (
@@ -138,7 +154,13 @@ export default function PdfInfoPage({
   sections,
 }) {
   return (
-    <article className="pdf-info">
+    <article
+      className="pdf-info"
+      style={{
+        "--font-display": rubik.variable,
+        "--font-sans": openSans.variable,
+      }}
+    >
       <header className="pdf-info-hero">
         <Image
           src={heroImage}

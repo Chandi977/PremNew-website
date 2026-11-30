@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 
 import { BusinessDetailPage } from "@/components/products/BusinessDetailPage";
 import { infoPageMetadata } from "@/lib/info-pages";
-import { pdfCopy } from "@/lib/pdf-copy";
 
 export const metadata: Metadata = infoPageMetadata(
   "/injection-molding/material-handling-logistics",
@@ -71,7 +70,6 @@ export default function MaterialHandlingLogisticsPage() {
           href: "/services/oem-manufacturing",
         },
       ]}
-      estimateText={pdfCopy.trading}
     />
   );
 }

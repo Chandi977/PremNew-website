@@ -1,8 +1,28 @@
-import Image from "next/image";
+"use client";
 
-import "@/components/home/home-sections.css";
+import Image from "next/image";
+import Link from "next/link";
+
+import { Rubik, Open_Sans } from "next/font/google";
+
 import { originalPages } from "@/lib/content/original-pages";
 import { aboutPageData } from "@/lib/pages/about";
+
+import "./about-page.css";
+
+const rubik = Rubik({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-about-display",
+  display: "swap",
+});
+
+const openSans = Open_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-about-sans",
+  display: "swap",
+});
 
 const { legacy, overview } = aboutPageData;
 const aboutMarkup = originalPages["/about"].html;
@@ -18,51 +38,77 @@ const legacyAfter = aboutMarkup
   .slice(aboutEndIndex + legacy.endMarker.length)
   .replaceAll(legacy.imageReplacement.from, legacy.imageReplacement.to);
 
-function AboutOverviewSection() {
+const breadcrumbItems = [
+  { label: "Home", href: "/" },
+  { label: "About Us", href: "/about" },
+];
+
+export function AboutOverviewSection() {
   return (
-    <section
-      className="pm-section pm-about pm-about--page"
-      aria-labelledby="about-mission-title"
-    >
-      <div className="pm-shell">
-        <div className="pm-about-grid pm-about-grid--page">
-          <div className="pm-about-content">
+    <section className="about-page-section" aria-labelledby="about-mission-title">
+      <nav aria-label="Breadcrumb" className="about-page-breadcrumb">
+        <ol>
+          {breadcrumbItems.map((crumb, index) => {
+            const isLast = index === breadcrumbItems.length - 1;
+            return (
+              <li key={crumb.label} className="about-page-breadcrumb-item">
+                {isLast ? (
+                  <span aria-current="page">{crumb.label}</span>
+                ) : (
+                  <>
+                    <Link href={crumb.href}>{crumb.label}</Link>
+                    <span className="about-page-breadcrumb-sep" aria-hidden="true">
+                      /
+                    </span>
+                  </>
+                )}
+              </li>
+            );
+          })}
+        </ol>
+      </nav>
+
+      <div className="about-page-shell">
+        <div className="about-page-grid">
+          <div className="about-page-content">
             <h2
               id="about-mission-title"
-              className="pm-about-heading pm-about-heading--mission"
+              className="about-page-heading"
             >
               {overview.heading}
             </h2>
+            <span className="about-page-heading-rule" aria-hidden="true" />
 
-            <div className="pm-about-copy">
+            <div className="about-page-copy">
               {overview.paragraphs.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
             </div>
 
-            <div className="pm-stats" aria-label={overview.ariaLabel}>
+            <div className="about-page-stats" aria-label={overview.ariaLabel}>
               {overview.stats.map((stat) => (
-                <div key={stat.label} className="pm-stat">
-                  <span className="pm-stat-value">{stat.value}</span>
-                  <span className="pm-stat-label">{stat.label}</span>
+                <div key={stat.label} className="about-page-stat">
+                  <span className="about-page-stat-value">{stat.value}</span>
+                  <span className="about-page-stat-label">{stat.label}</span>
                 </div>
               ))}
             </div>
 
-            <div className="pm-about-vision">
-              <h3 className="pm-about-vision-title">{overview.vision.heading}</h3>
-              <p className="pm-about-vision-copy">{overview.vision.copy}</p>
+            <div className="about-page-vision">
+              <h3 className="about-page-vision-title">{overview.vision.heading}</h3>
+              <p className="about-page-vision-copy">{overview.vision.copy}</p>
             </div>
           </div>
 
-          <div className="pm-about-media pm-about-media--facility">
-            <div className="pm-about-media-inner">
+          <div className="about-page-media about-page-media--facility">
+            <div className="about-page-media-inner">
               <Image
                 src={overview.image.src}
                 alt={overview.image.alt}
                 fill
+                priority
                 sizes="(max-width: 980px) 100vw, 46vw"
-                className="pm-about-image pm-about-image--center"
+                className="about-page-image about-page-image--center"
               />
             </div>
           </div>
@@ -74,7 +120,14 @@ function AboutOverviewSection() {
 
 export function AboutPageSections() {
   return (
-    <div className="industify-next-body" suppressHydrationWarning>
+    <div
+      className="industify-next-body about-page-wrapper"
+      suppressHydrationWarning
+      style={{
+        "--font-display": rubik.variable,
+        "--font-sans": openSans.variable,
+      } as React.CSSProperties}
+    >
       <div
         className="pm-legacy-part"
         dangerouslySetInnerHTML={{ __html: legacyBefore }}

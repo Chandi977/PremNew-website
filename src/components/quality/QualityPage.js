@@ -1,9 +1,25 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
 
 import { qualityPageData } from "@/lib/pages/quality";
 
-import "./quality-page.css";
+import { Rubik, Open_Sans } from "next/font/google";
+
+const rubik = Rubik({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-q-display",
+  display: "swap",
+});
+
+const openSans = Open_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-q-sans",
+  display: "swap",
+});
 
 const {
   heroCopy,
@@ -20,7 +36,13 @@ const {
 
 export default function QualityPage({ title, heroImage, heroImageAlt }) {
   return (
-    <article className="quality-page">
+    <article
+      className="quality-page"
+      style={{
+        "--font-q-display": rubik.variable,
+        "--font-q-sans": openSans.variable,
+      }}
+    >
       <header className="quality-hero">
         <Image
           src={heroImage}
@@ -31,7 +53,7 @@ export default function QualityPage({ title, heroImage, heroImageAlt }) {
           className="quality-hero-image"
           formats={["image/avif", "image/webp"]}
         />
-        <div className="quality-container quality-hero-shell">
+        <div className="quality-hero-shell">
           <div className="quality-hero-panel">
             <span className="quality-hero-accent" aria-hidden="true" />
             <h1>{title}</h1>
@@ -73,17 +95,14 @@ export default function QualityPage({ title, heroImage, heroImageAlt }) {
             <span className="quality-heading-rule" aria-hidden="true" />
             <p>{prioritiesCopy}</p>
           </div>
-          <ol className="quality-priority-list">
-            {priorities.map((item, index) => (
+          <ul className="quality-priority-list">
+            {priorities.map((item) => (
               <li key={item.label} className="quality-priority-item">
-                <span className="quality-priority-number">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
                 <h3>{item.label}</h3>
                 <p>{item.description}</p>
               </li>
             ))}
-          </ol>
+          </ul>
         </div>
       </section>
 
@@ -97,9 +116,9 @@ export default function QualityPage({ title, heroImage, heroImageAlt }) {
             <span className="quality-heading-rule" aria-hidden="true" />
             <p>{controlsCopy}</p>
           </div>
-          <ol className="quality-control-grid">
+          <ul className="quality-control-grid">
             {controlBlocks.map((block) => (
-              <li key={block.number} className="quality-control-item">
+              <li key={block.title} className="quality-control-item">
                 <div className="quality-control-media">
                   <Image
                     src={block.src}
@@ -111,13 +130,12 @@ export default function QualityPage({ title, heroImage, heroImageAlt }) {
                   />
                 </div>
                 <div className="quality-control-content">
-                  <span className="quality-control-number">{block.number}</span>
                   <h3>{block.title}</h3>
                   <p>{block.copy}</p>
                 </div>
               </li>
             ))}
-          </ol>
+          </ul>
           <nav className="quality-related" aria-label={relatedAriaLabel}>
             {relatedLinks.map((link) => (
               <Link key={link.href} href={link.href}>

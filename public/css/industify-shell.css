@@ -1225,6 +1225,30 @@ body:has(.industify-next-body[data-nav-skin="transdark"]) .industify_fn_header {
   box-shadow: inset 0 -1px 0 currentColor;
 }
 
+.industify_fn_header .vert_nav > li.products-nav-item > ul.products-nav-menu > li.product-group > li.product-group-readmore {
+  margin: 12px 0 0;
+  padding-top: 8px;
+  border-top: 1px solid var(--pm-nav-border);
+}
+
+.industify_fn_header .vert_nav > li.products-nav-item > ul.products-nav-menu > li.product-group > li.product-group-readmore > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--pm-nav-ink);
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 1;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.industify_fn_header .vert_nav > li.products-nav-item > ul.products-nav-menu > li.product-group > li.product-group-readmore > a:hover {
+  color: var(--pm-nav-accent);
+  box-shadow: inset 0 -1px 0 currentColor;
+}
+
 .industify_fn_header .vert_nav > li.products-nav-item > ul.products-nav-menu > li.products-nav-footer {
   grid-column: 1 / -1;
   margin: 18px 0 0;

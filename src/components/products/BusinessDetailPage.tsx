@@ -1,29 +1,25 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
 
-import "./product-detail.css";
+import { Rubik, Open_Sans } from "next/font/google";
 
-function CheckIcon() {
-  return (
-    <svg
-      className="fn__svg"
-      width="16"
-      height="16"
-      viewBox="0 0 16 16"
-      fill="none"
-      aria-hidden="true"
-      focusable="false"
-    >
-      <path
-        d="M3 8.5 6.25 11.75 13 4.75"
-        stroke="currentColor"
-        strokeWidth="1.75"
-        strokeLinecap="square"
-        strokeLinejoin="miter"
-      />
-    </svg>
-  );
-}
+import "./business-detail.css";
+
+const rubik = Rubik({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-bd-display",
+  display: "swap",
+});
+
+const openSans = Open_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-bd-sans",
+  display: "swap",
+});
 
 export interface BusinessDetailPageProps {
   title: string;
@@ -33,6 +29,11 @@ export interface BusinessDetailPageProps {
   paragraphs: string[];
   features: string[];
   featuresHeading?: string;
+  mediaBlocks?: Array<{
+    heading?: string;
+    image: string;
+    imageAlt: string;
+  }>;
   cta: {
     title: string;
     text: string;
@@ -41,7 +42,6 @@ export interface BusinessDetailPageProps {
   };
   related: Array<{ label: string; href: string }>;
   relatedHeading?: string;
-  estimateText: string;
 }
 
 export function BusinessDetailPage({
@@ -55,40 +55,42 @@ export function BusinessDetailPage({
   cta,
   related,
   relatedHeading = "More in this division",
-  estimateText,
+  mediaBlocks = [],
 }: BusinessDetailPageProps) {
   return (
-    <div className="industify-next-body">
-      <header className="pm-product-hero pm-product-hero--photo">
-        <div className="pm-product-hero-media">
+    <article
+      className="bd-page"
+      style={{
+        "--font-bd-display": rubik.variable,
+        "--font-bd-sans": openSans.variable,
+      } as React.CSSProperties}
+    >
+      <header className="bd-hero">
+        <div className="bd-hero-media">
           <Image
             src={image}
             alt={imageAlt}
             fill
             priority
             sizes="100vw"
-            className="pm-product-hero-img pm-product-hero-img--photo"
+            className="bd-hero-img"
           />
         </div>
-
-        <div className="container pm-product-hero-inner">
-          <nav className="pm-product-breadcrumbs" aria-label="Breadcrumb">
+        <div className="bd-shell bd-hero-inner">
+          <nav aria-label="Breadcrumb" className="bd-breadcrumb">
             <ol>
               {breadcrumbs.map((crumb, index) => (
-                <li key={crumb.href}>
+                <li key={crumb.href} className="bd-breadcrumb-item">
                   {index < breadcrumbs.length - 1 ? (
                     <>
                       <Link href={crumb.href}>{crumb.label}</Link>
-                      <span
-                        className="pm-product-breadcrumbs-sep"
-                        aria-hidden="true"
-                      >
+                      <span className="bd-breadcrumb-sep" aria-hidden="true">
                         /
                       </span>
                     </>
                   ) : (
                     <span
-                      className="pm-product-breadcrumbs-current"
+                      className="bd-breadcrumb-current"
                       aria-current="page"
                     >
                       {crumb.label}
@@ -98,113 +100,96 @@ export function BusinessDetailPage({
               ))}
             </ol>
           </nav>
-
-          <div className="pm-product-hero-title-wrap">
-            <h1 className="pm-product-hero-title">{title}</h1>
+          <div className="bd-hero-title-wrap">
+            <h1 className="bd-hero-title">{title}</h1>
           </div>
         </div>
       </header>
 
-      <div className="industify_fn_sidebarpage pm-product-sidebarpage">
-        <div className="container">
-          <div className="s_inner">
-            <div className="industify_fn_leftsidebar">
-              <div className="industify_fn_service_single">
-                <div className="desc_holder">
-                  {paragraphs.map((paragraph, index) => (
-                    <p
-                      key={paragraph}
-                      className={index === 0 ? "product_lede" : undefined}
-                    >
-                      {paragraph}
-                    </p>
-                  ))}
-                </div>
+      <div className="bd-sidebarpage">
+        <div className="bd-shell">
+          <div className="bd-inner">
+            <div className="bd-main">
+              <div className="bd-content">
+                {paragraphs.map((paragraph, index) => (
+                  <p
+                    key={paragraph}
+                    className={index === 0 ? "bd-lede" : undefined}
+                  >
+                    {paragraph}
+                  </p>
+                ))}
 
                 {features.length > 0 && (
-                  <div className="fn_cs_check_list">
-                    <h3>{featuresHeading}</h3>
-                    <div className="list">
-                      <ul>
-                        {features.map((feature) => (
-                          <li key={feature}>
-                            <div className="item">
-                              <CheckIcon />
-                              <p>{feature}</p>
-                            </div>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
-                )}
-
-                <div className="fn_cs_call_to_action corner">
-                  <div className="container">
-                    <div className="cta_holder">
-                      <div className="title_holder">
-                        <h3>{cta.title}</h3>
-                        <p>{cta.text}</p>
-                      </div>
-                      <div className="link_holder">
-                        <Link href={cta.href}>
-                          {cta.linkLabel ?? "Contact Us"}
-                        </Link>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="industify_fn_rightsidebar">
-              {related.length > 0 && (
-                <div className="service_list_as_function">
-                  <div className="title">
-                    <h3>{relatedHeading}</h3>
-                  </div>
-                  <div className="list_holder">
-                    <ul>
-                      {related.map((item) => (
-                        <li key={item.href}>
-                          <Link href={item.href}>{item.label}</Link>
+                  <div className="bd-features">
+                    <h3 className="bd-features-heading">{featuresHeading}</h3>
+                    <ul className="bd-feature-list">
+                      {features.map((feature) => (
+                        <li key={feature} className="bd-feature-item">
+                          {feature}
                         </li>
                       ))}
                     </ul>
                   </div>
-                </div>
-              )}
+                )}
 
-              <div className="industify_fn_sidebar">
-                <div className="industify_fn_sidebar_in">
-                  <div className="widget_block">
-                    <div className="industify_fn_widget_estimate">
-                      <div className="img_holder">
-                        <span className="helper1" />
-                        <span className="helper2" />
-                        <span className="helper3" />
-                        <span className="helper4" />
-                        <span className="helper5" />
-                        <span className="helper6" />
-                        <div
-                          className="abs_img"
-                          style={{
-                            backgroundImage: "url('/img/widget/1.jpg')",
-                          }}
+                {mediaBlocks.length > 0 && (
+                  <div className="bd-media-blocks">
+                    {mediaBlocks.map((block, index) => (
+                      <div
+                        key={index}
+                        className="bd-media-block"
+                      >
+                        {block.heading && (
+                          <h3 className="bd-media-heading">
+                            {block.heading}
+                          </h3>
+                        )}
+                        <Image
+                          src={block.image}
+                          alt={block.imageAlt}
+                          fill
+                          sizes="(max-width: 768px) 100vw, (max-width: 1250px) 48vw, 600px"
+                          className="bd-media-img"
+                          style={{ aspectRatio: "16 / 10" }}
                         />
                       </div>
-                      <div className="bfwe_inner">
-                        <p>{estimateText}</p>
-                        <Link href="/contact">Request an Estimate</Link>
-                      </div>
-                    </div>
+                    ))}
                   </div>
+                )}
+
+                <div className="bd-cta">
+                  <h3 className="bd-cta-title">{cta.title}</h3>
+                  <p>{cta.text}</p>
+                  <Link
+                    href={cta.href}
+                    className="bd-cta-link"
+                  >
+                    {cta.linkLabel ?? "Contact Us"}
+                  </Link>
                 </div>
               </div>
             </div>
+
+            <aside className="bd-sidebar">
+              {related.length > 0 && (
+                <div className="bd-related">
+                  <h3 className="bd-related-heading">
+                    {relatedHeading}
+                  </h3>
+                  <ul className="bd-related-list">
+                    {related.map((item) => (
+                      <li key={item.href} className="bd-related-item">
+                        <Link href={item.href}>{item.label}</Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </aside>
           </div>
         </div>
       </div>
-    </div>
+    </article>
   );
 }

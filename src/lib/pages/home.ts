@@ -89,7 +89,7 @@ const newsItems: NewsItem[] = [
     title: sheetMetalDivision.title,
     description: sheetMetalDivision.description,
     href: "/sheet-metal-components",
-    image: "/sheetmetal/fabrication-process.jpg",
+    image: "/sheetmetal/infrastructure/1.jpg",
     imageAlt: whatsNewUi.sheetMetalAlt,
     cta: whatsNewUi.viewUpdates,
   },
@@ -99,7 +99,7 @@ const newsItems: NewsItem[] = [
     categories: ["injection-moulding"],
     title: pdfCopy.injectionExpansion,
     href: "/injection-molding",
-    image: "/injectionmolding/machine.png",
+    image: "/injectionmolding/machinecut.jpg",
     imageAlt: whatsNewUi.injectionAlt,
     cta: whatsNewUi.viewUpdates,
   },
@@ -162,7 +162,7 @@ export const homePageData = {
       number: "01",
       title: ui.qualityEcosystem,
       description: pdfCopy.mission,
-      image: { src: "/home/Innovation.jpg", alt: ui.deliveryImageAlt },
+      image: { src: "/sheetmetal/infrastructure/bg.jpg", alt: ui.deliveryImageAlt },
     },
     planning: {
       steps: [
@@ -170,7 +170,7 @@ export const homePageData = {
         { number: "03", label: ui.inHouseToolRoom },
       ],
       note: { number: "04", label: ui.greenInitiative },
-      image: { src: "/injectionmolding/machinecut.jpg", alt: ui.machineryAlt },
+      image: { src: "/sheetmetal/press-new.jpg", alt: ui.machineryAlt },
     },
     figure: {
       src: "/home/hero-packaging.jpg",

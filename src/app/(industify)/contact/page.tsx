@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 
-import { OriginalPage, originalMetadata } from "@/components/OriginalPage";
+import { originalMetadata } from "@/components/OriginalPage";
+
+import ContactPage from "@/components/contact/ContactPage";
 
 // Light-theme contact page overrides.
 import "@/app/prem.css";
@@ -27,5 +29,5 @@ export const metadata: Metadata = {
 };
 
 export default function Contact() {
-  return <OriginalPage route="/contact" />;
+  return <ContactPage />;
 }

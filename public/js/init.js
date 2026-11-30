@@ -684,6 +684,14 @@ window.addEventListener("load", function(){
 			Industify.BgImg();
 			$('.industify_slider_alpha').each(function(){
 				var images 			= $(this);
+				var existingSlider 	= this.swiper;
+				if(existingSlider){
+					existingSlider.update();
+					if(existingSlider.autoplay && !existingSlider.autoplay.running){
+						existingSlider.autoplay.start();
+					}
+					return;
+				}
 				var autoplaySwitch 	= images.data('autoplay-switch');
 				var effect		 	= images.data('effect');
 				var autoplayTime;
@@ -805,9 +813,12 @@ window.addEventListener("load", function(){
 			});
 		},
     
-  	};
-  	
+	};
 	
+	window.addEventListener('industify:route-ready', function(){
+		Industify.alphaSlider();
+	});
+
 	// READY Functions
 	$(document).ready(function(){
 		Industify.getIncludedHTML();

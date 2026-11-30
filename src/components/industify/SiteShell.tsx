@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
+import { useEffect, useLayoutEffect, useState } from "react";
 
 import { siteConfig } from "@/lib/site";
 
@@ -36,6 +37,8 @@ const orderedScripts = [
     legacyScripts.includes(src as (typeof legacyScripts)[number]),
 );
 
+let legacyScriptsPromise: Promise<void> | null = null;
+
 /** Inject a single script tag and resolve when it has finished loading. */
 function loadScript(src: string): Promise<void> {
   return new Promise((resolve, reject) => {
@@ -49,16 +52,58 @@ function loadScript(src: string): Promise<void> {
 }
 
 /** Load every legacy script strictly one after another so dependency order holds. */
-async function loadLegacyScriptsInOrder() {
-  for (const src of orderedScripts) {
-    await loadScript(src);
+function loadLegacyScriptsInOrder() {
+  if (!legacyScriptsPromise) {
+    legacyScriptsPromise = (async () => {
+      for (const src of orderedScripts) {
+        await loadScript(src);
+      }
+    })();
   }
+
+  return legacyScriptsPromise;
+}
+
+function resumeHomeHeroMedia() {
+  window.dispatchEvent(new Event("industify:route-ready"));
+
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  const activeVideos = document.querySelectorAll<HTMLVideoElement>(
+    ".industify_slider_alpha .swiper-slide-active .slider-media",
+  );
+  const videos = activeVideos.length
+    ? activeVideos
+    : document.querySelectorAll<HTMLVideoElement>(
+        ".industify_slider_alpha .slider-media",
+      );
+
+  videos.forEach((video) => {
+    video.muted = true;
+    video.defaultMuted = true;
+    video.playsInline = true;
+    void video.play().catch(() => {
+      // The poster remains a valid fallback if the browser blocks autoplay.
+    });
+  });
 }
 
 export default function IndustifySiteShell({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
+  const pathname = usePathname();
   const [legacyScriptsLoaded, setLegacyScriptsLoaded] = useState(false);
+
+  useLayoutEffect(() => {
+    if (window.location.hash) return;
+
+    const scrollToTop = () =>
+      window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+    scrollToTop();
+    const frame = window.requestAnimationFrame(scrollToTop);
+
+    return () => window.cancelAnimationFrame(frame);
+  }, [pathname]);
 
   useEffect(() => {
     let cancelled = false;
@@ -77,6 +122,30 @@ export default function IndustifySiteShell({
       cancelled = true;
     };
   }, []);
+
+  useEffect(() => {
+    if (!legacyScriptsLoaded || pathname !== "/") return;
+
+    let mediaFrame = 0;
+    const routeFrame = window.requestAnimationFrame(() => {
+      mediaFrame = window.requestAnimationFrame(resumeHomeHeroMedia);
+    });
+
+    const handlePageShow = () => resumeHomeHeroMedia();
+    const handleVisibilityChange = () => {
+      if (document.visibilityState === "visible") resumeHomeHeroMedia();
+    };
+
+    window.addEventListener("pageshow", handlePageShow);
+    document.addEventListener("visibilitychange", handleVisibilityChange);
+
+    return () => {
+      window.cancelAnimationFrame(routeFrame);
+      window.cancelAnimationFrame(mediaFrame);
+      window.removeEventListener("pageshow", handlePageShow);
+      document.removeEventListener("visibilitychange", handleVisibilityChange);
+    };
+  }, [legacyScriptsLoaded, pathname]);
 
   return (
     <>

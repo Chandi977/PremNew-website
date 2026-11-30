@@ -1,9 +1,26 @@
+"use client";
+
 import Image from "next/image";
-import Link from "next/link";
+
+import { Rubik, Open_Sans } from "next/font/google";
 
 import { researchDevelopmentPageData } from "@/lib/pages/research-development";
 
 import "./research-development.css";
+
+const rubik = Rubik({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-rd-display",
+  display: "swap",
+});
+
+const openSans = Open_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-rd-sans",
+  display: "swap",
+});
 
 const {
   hero,
@@ -22,22 +39,26 @@ export default function ResearchDevelopmentPage({
   heroImageAlt = hero.image.alt,
 }) {
   return (
-    <article className="rd-page">
+    <article
+      className="rd-page"
+      style={{
+        "--font-rd-display": rubik.variable,
+        "--font-rd-sans": openSans.variable,
+      }}
+    >
       <header className="rd-hero">
         <Image
           src={heroImage}
           alt={heroImageAlt}
           fill
-          preload
+          priority
           sizes="100vw"
           className="rd-hero-image"
-          key="hero-image"
         />
         <div className="rd-hero-scrim" aria-hidden="true" />
-        <div className="rd-hero-diagonal" aria-hidden="true" />
-        <div className="rd-container rd-hero-shell">
+        <div className="rd-hero-shell">
           <div className="rd-hero-content">
-            <div className="rd-hero-accent" aria-hidden="true" />
+            <span className="rd-hero-accent" aria-hidden="true" />
             <h1>{title}</h1>
             <p>{lede}</p>
           </div>
@@ -46,20 +67,19 @@ export default function ResearchDevelopmentPage({
 
       <section className="rd-section rd-overview" aria-labelledby="rd-overview-title">
         <div className="rd-container">
-          <div className="rd-overview-grid">
-            <div className="rd-overview-text">
+          <div className="rd-editorial-grid">
+            <div className="rd-copy">
               <h2 id="rd-overview-title">{overview.heading}</h2>
-              <div className="rd-heading-rule" aria-hidden="true" />
+              <span className="rd-heading-rule" aria-hidden="true" />
               <p>{overview.copy}</p>
             </div>
-            <div className="rd-overview-image">
+            <div className="rd-media">
               <Image
                 src={overview.image.src}
                 alt={overview.image.alt}
                 fill
-                sizes="(max-width: 1100px) 100vw, (max-width: 1440px) 46vw, 640px"
+                sizes="(max-width: 900px) 100vw, 48vw"
                 className="rd-image"
-                key="overview-image"
               />
             </div>
           </div>
@@ -69,18 +89,17 @@ export default function ResearchDevelopmentPage({
       <section className="rd-section rd-focus" aria-labelledby="rd-focus-title">
         <div className="rd-container">
           <h2 id="rd-focus-title">Key focus areas</h2>
+          <span className="rd-heading-rule" aria-hidden="true" />
           <div className="rd-focus-grid">
             {focusAreas.map((area) => (
               <div key={area.title} className="rd-focus-item">
-                <div className="rd-focus-icon">
-                  <Image
-                    src={area.icon}
-                    alt=""
-                    width={40}
-                    height={40}
-                    unoptimized
-                  />
-                </div>
+                <Image
+                  src={area.icon}
+                  alt=""
+                  width={600}
+                  height={400}
+                  className="rd-focus-image"
+                />
                 <h3>{area.title}</h3>
                 <p>{area.description}</p>
               </div>
@@ -94,47 +113,23 @@ export default function ResearchDevelopmentPage({
         aria-labelledby="rd-infrastructure-title"
       >
         <div className="rd-container">
-          <div className="rd-infrastructure-grid">
-            <div className="rd-infrastructure-image">
+          <div className="rd-editorial-grid rd-editorial-grid--image-first">
+            <div className="rd-media">
               <Image
                 src={infrastructure.image.src}
                 alt={infrastructure.image.alt}
                 fill
-                sizes="(max-width: 1100px) 100vw, (max-width: 1440px) 55vw, 768px"
+                sizes="(max-width: 900px) 100vw, 48vw"
                 className="rd-image"
-                key="infrastructure-image"
               />
             </div>
-            <div className="rd-infrastructure-copy">
+            <div className="rd-copy">
               <h2 id="rd-infrastructure-title">{infrastructure.heading}</h2>
+              <span className="rd-heading-rule" aria-hidden="true" />
               <p>{infrastructure.copy}</p>
               <ul className="rd-capabilities">
                 {infrastructure.capabilities.map((capability) => (
-                  <li key={capability}>
-                    <svg
-                      viewBox="0 0 24 24"
-                      aria-hidden="true"
-                      className="rd-check-icon"
-                    >
-                      <circle
-                        cx="12"
-                        cy="12"
-                        r="8"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="2"
-                      />
-                      <path
-                        d="M8.5 12.2 11 14.7l4.5-5"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                    </svg>
-                    <span>{capability}</span>
-                  </li>
+                  <li key={capability}>{capability}</li>
                 ))}
               </ul>
             </div>
@@ -144,22 +139,22 @@ export default function ResearchDevelopmentPage({
 
       <section className="rd-section rd-process" aria-labelledby="rd-process-title">
         <div className="rd-container">
-          <h2 id="rd-process-title">{process.heading}</h2>
-          <p className="rd-process-description">{process.description}</p>
-
+          <div className="rd-copy-center">
+            <h2 id="rd-process-title">{process.heading}</h2>
+            <span className="rd-heading-rule" aria-hidden="true" />
+            <p className="rd-process-description">{process.description}</p>
+          </div>
           <div className="rd-process-grid">
             {process.stages.map((stage) => (
-              <div key={stage.stage} className="rd-process-item">
+              <div key={stage.title} className="rd-process-item">
                 <div className="rd-process-media">
                   <Image
                     src={stage.image}
                     alt={stage.imageAlt}
                     fill
-                    sizes="(max-width: 960px) 100vw, (max-width: 1400px) 20vw, 264px"
+                    sizes="(max-width: 960px) 100vw, (max-width: 1400px) 30vw, 300px"
                     className="rd-image"
-                    key={`stage-${stage.stage}-image`}
                   />
-                  <div className="rd-process-number">{stage.stage}</div>
                 </div>
                 <div className="rd-process-content">
                   <h3>{stage.title}</h3>
@@ -177,19 +172,18 @@ export default function ResearchDevelopmentPage({
       >
         <div className="rd-container">
           <h2 id="rd-businesses-title">{businesses.heading}</h2>
-
+          <span className="rd-heading-rule" aria-hidden="true" />
           <div className="rd-businesses-grid">
             {businesses.items.map((item) => (
               <div key={item.business} className="rd-business-item">
-                <Link href={item.link} className="rd-business-link">
-                  <div className="rd-business-image">
+                <a href={item.link} className="rd-business-link">
+                  <div className="rd-business-media">
                     <Image
                       src={item.image}
                       alt={item.imageAlt}
                       fill
                       sizes="(max-width: 1100px) 100vw, 33vw"
                       className="rd-image"
-                      key={`business-${item.business}-image`}
                     />
                   </div>
                   <div className="rd-business-content">
@@ -200,7 +194,7 @@ export default function ResearchDevelopmentPage({
                       ))}
                     </ul>
                   </div>
-                </Link>
+                </a>
               </div>
             ))}
           </div>
@@ -214,16 +208,15 @@ export default function ResearchDevelopmentPage({
           fill
           sizes="100vw"
           className="rd-closing-image"
-          key="closing-image"
         />
         <div className="rd-container rd-closing-content">
           <div className="rd-closing-panel">
             <h2>{closing.heading}</h2>
-            <div className="rd-closing-rule" aria-hidden="true" />
+            <span className="rd-heading-rule" aria-hidden="true" />
             <p>{closing.copy}</p>
-            <Link href={closing.cta.href} className="rd-cta">
+            <a href={closing.cta.href} className="rd-cta">
               {closing.cta.label}
-            </Link>
+            </a>
           </div>
         </div>
       </section>

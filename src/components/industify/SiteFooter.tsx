@@ -263,7 +263,6 @@ export function IndustifyFooter() {
               links={[
                 { label: "Company Overview", href: "/about" },
                 { label: "Our Journey", href: "/about/our-journey" },
-                { label: "Leadership", href: "/about/leadership" },
                 { label: "Our Principles", href: "/about/growth-and-investment" },
                 { label: "Our Units", href: "/locations" },
                 { label: "Our Clients", href: "/clients" },

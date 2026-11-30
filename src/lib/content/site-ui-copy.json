@@ -33,20 +33,23 @@
       {
         "number": "01",
         "title": "Packaging",
-        "description": "Corrugated boxes, rigid boxes, flexible laminates, and cartons engineered for dependable repeat-order supply.",
-        "href": "/products"
+        "description": "Our packaging division manufactures corrugated boxes, rigid boxes, flexible laminates, and cartons. We provide customised packaging solutions that protect products, strengthen brands, and assure reliable delivery across food, pharmaceutical, household, and industrial sectors.",
+        "href": "https://prempackaging.com",
+        "external": true
       },
       {
         "number": "02",
         "title": "Injection Moulding",
-        "description": "High-volume plastic injection moulding for appliance, consumer, and industrial applications.",
-        "href": "/injection-molding"
+        "description": "Our injection moulding division produces high-quality plastic components for consumer durables, appliances, and industrial assemblies. With capacity from 160 to 3000 tons, we deliver precise, repeatable, and scalable manufacturing for OEM customers.",
+        "href": "/injection-molding",
+        "external": false
       },
       {
         "number": "03",
         "title": "Sheet metal",
-        "description": "Precision sheet metal fabrication and components backed by an in-house tool room for OEM supply chains.",
-        "href": "/sheet-metal-components"
+        "description": "Our sheet metal division offers precision fabrication, coil processing, pressing, welding, and component manufacturing. Supported by an in-house tool room, we produce accurate, durable metal components for automotive, appliance, and industrial applications.",
+        "href": "/sheet-metal-components",
+        "external": false
       }
     ],
     "deliveryModel": "Delivery Model",
@@ -105,7 +108,6 @@
     "helpful": [
       { "label": "Company Overview", "href": "/about" },
       { "label": "Our Journey", "href": "/about/our-journey" },
-      { "label": "Leadership", "href": "/about/leadership" },
       { "label": "Our Principles", "href": "/about/growth-and-investment" },
       { "label": "Our Units", "href": "/locations" },
       { "label": "Our Clients", "href": "/clients" }

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { originalPages } from "@/lib/content/original-pages";
 import { homePageData } from "@/lib/pages/home";
 
+import { Reveal } from "../reveal";
 import { ArrowRightIcon } from "./ArrowRightIcon";
 import { DeliveryModelSection } from "./DeliveryModelSection";
 import { WhatsNewSection } from "./WhatsNewSection";
@@ -67,16 +68,33 @@ function DivisionCardsSection() {
               <li key={card.number}>
                 <div className="item">
                   <div className="title_holder">
-                    <Link
-                      href={card.href}
-                      className="pm-principle-link"
-                      aria-label={card.title}
-                    />
-                    <h3>{card.title}</h3>
-                    <p>{card.description}</p>
-                    <span className="icon">
-                      <ArrowRightIcon />
-                    </span>
+                    {card.external ? (
+                      <a
+                        href={card.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="pm-principle-link"
+                        aria-label={card.title}
+                      >
+                        <h3>{card.title}</h3>
+                        <p>{card.description}</p>
+                        <span className="icon">
+                          <ArrowRightIcon />
+                        </span>
+                      </a>
+                    ) : (
+                      <Link
+                        href={card.href}
+                        className="pm-principle-link"
+                        aria-label={card.title}
+                      >
+                        <h3>{card.title}</h3>
+                        <p>{card.description}</p>
+                        <span className="icon">
+                          <ArrowRightIcon />
+                        </span>
+                      </Link>
+                    )}
                   </div>
                   <div className="number_holder">{card.number}</div>
                 </div>

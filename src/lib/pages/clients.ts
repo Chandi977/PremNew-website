@@ -13,7 +13,7 @@ export type ClientSegment = {
   clients: string[];
 };
 
-export const rosterSource = "https://prempackaging.com/clients";
+export const rosterSource = "https://premindustries.in/clients";
 
 export const featuredClients = [
   {
@@ -140,16 +140,17 @@ export const clientsPageData = {
     eyebrow: ui.eyebrow,
     heading: ui.heading,
     lede: `${ui.establishedPrefix} ${pdfCopy.established}, ${pdfCopy.name} ${ui.heroLedeContext} ${firstClientEvent}`,
-    actions: [
-      { label: ui.contactCta, href: "/contact" },
-      { label: ui.sourceLink, href: rosterSource, external: true },
-    ],
+    action: {
+      label: ui.contactCta,
+      href: "/contact",
+    },
     stats: [
       { value: pdfCopy.established, label: ui.establishedLabel },
       { value: firstClientYear, label: ui.firstClientLabel },
       { value: manufacturingUnits, label: ui.unitsLabel },
     ],
     banner: { src: "/clients/banner.jpg", alt: pdfCopy.name },
+    image: { src: "/clients/banner.jpg", alt: pdfCopy.name },
   },
   featured: {
     kicker: ui.featuredKicker,

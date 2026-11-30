@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+import { ChevronRight } from "lucide-react";
 import {
   useEffect,
   useId,
@@ -126,6 +128,31 @@ export function ProductsNavItem({ item }: { item: NavItem }) {
                 </li>
               ))}
             </ul>
+            {group.readMore && (
+              <div className="product-group-readmore">
+                {group.readMore.startsWith("http") ? (
+                  <a
+                    href={group.readMore}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="footer-link"
+                    aria-label={`Explore ${group.heading} on external site (opens in a new tab)`}
+                  >
+                    Read More
+                    <ChevronRight size={12} className="footer-link-chevron" aria-hidden="true" />
+                  </a>
+                ) : (
+                  <Link
+                    href={group.readMore}
+                    className="footer-link"
+                    aria-label={`Explore ${group.heading}`}
+                  >
+                    Read More
+                    <ChevronRight size={12} className="footer-link-chevron" aria-hidden="true" />
+                  </Link>
+                )}
+              </div>
+            )}
           </li>
         ))}
 

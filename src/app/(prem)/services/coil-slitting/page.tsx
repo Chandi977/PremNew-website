@@ -1,22 +1,69 @@
-import PdfInfoPage from "@/components/pages/PdfInfoPage";
+import type { Metadata } from "next";
+
+import { BusinessDetailPage } from "@/components/products/BusinessDetailPage";
 import { getInfoPage, infoPageMetadata } from "@/lib/info-pages";
 
 const route = "/services/coil-slitting" as const;
 
-export const metadata = infoPageMetadata(route);
+export const metadata: Metadata = infoPageMetadata(route);
 
 export default function CoilSlittingPage() {
   const page = getInfoPage(route);
 
   return (
-    <>
-      <PdfInfoPage
-        title={page.title}
-        lede={page.lede}
-        heroImage={page.heroImage}
-        heroImageAlt={page.heroImageAlt}
-        sections={page.sections}
-      />
-    </>
+    <BusinessDetailPage
+      title={page.title}
+      image={page.heroImage}
+      imageAlt={page.heroImageAlt}
+      breadcrumbs={[
+        { label: "Home", href: "/" },
+        { label: "Businesses", href: "/products" },
+        { label: "Sheet Metal", href: "/sheet-metal-components" },
+        { label: "Coil Slitting", href: route },
+      ]}
+      paragraphs={[
+        page.lede,
+        ...page.sections
+          .filter((section) => section.kind === "prose")
+          .flatMap((section) => (section as { paragraphs: string[] }).paragraphs),
+      ]}
+      features={page.sections
+        .filter((section) => section.kind === "list")
+        .flatMap((section) =>
+          (section as { items: { label: string }[] }).items.map((item) => item.label),
+        )}
+      cta={{
+        title: "Coil Slitting",
+        text: "Discuss steel coil processing and slitting programmes with Prem Industries India Limited.",
+        href: "/contact",
+        linkLabel: "Contact Us",
+      }}
+      related={[
+        {
+          label: "Sheet Metal Fabrication",
+          href: "/sheet-metal-components/sheet-metal-fabrication",
+        },
+        {
+          label: "Sheet Metal Components",
+          href: "/sheet-metal-components",
+        },
+        {
+          label: "Press Shop Services",
+          href: "/services/press-shop-services",
+        },
+        {
+          label: "Custom Injection Moulding",
+          href: "/injection-molding/custom-injection-moulding",
+        },
+        {
+          label: "Mould Design & Engineering",
+          href: "/services/mould-design-and-development",
+        },
+        {
+          label: "Secondary Operations",
+          href: "/services/secondary-operations",
+        },
+      ]}
+    />
   );
 }

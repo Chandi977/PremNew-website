@@ -44,6 +44,6 @@ export const siteConfig = {
       "owl-carousel.js",
       "init.js",
     ],
-    scriptVersion: "ver=3",
+    scriptVersion: "ver=4",
   },
 } as const;
