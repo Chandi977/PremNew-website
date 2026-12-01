@@ -27,14 +27,22 @@ export type ExternalNavLink = {
   external: true;
 };
 
+export type TextNavEntry = {
+  kind: "text";
+  label: string;
+};
+
 export type NavLink = InternalNavLink | ExternalNavLink;
+export type NavGroupLink = NavLink | TextNavEntry;
 
 export type NavGroup = {
   kind: "group";
   heading: string;
   href: `/${string}`;
-  links: NavLink[];
+  links: NavGroupLink[];
+  subGroups?: NavGroup[];
   readMore?: string;
+  textOnly?: boolean;
 };
 
 export type NavChild = NavLink | NavGroup;
@@ -59,12 +67,19 @@ const externalLink = (
 const infoLink = (route: keyof typeof infoPages): InternalNavLink =>
   internalLink(infoPages[route].navLabel, route);
 
+const textItem = (label: string): TextNavEntry => ({
+  kind: "text",
+  label,
+});
+
 const group = (
   heading: string,
   href: `/${string}`,
-  links: NavLink[],
+  links: NavGroupLink[],
+  subGroups?: NavGroup[],
   readMore?: string,
-): NavGroup => ({ kind: "group", heading, href, links, readMore });
+  textOnly?: boolean,
+): NavGroup => ({ kind: "group", heading, href, links, subGroups, readMore, textOnly });
 
 export const premIndustriesNav: NavItem[] = [
   // Logo links to / (handled in header); no separate "Home" text item on desktop.
@@ -96,7 +111,7 @@ export const premIndustriesNav: NavItem[] = [
         internalLink("2 Ply Corrugated Mailer Bags", "/products/2-ply-corrugated-mailer-bags"),
         internalLink("BOPP & Paper Tapes", "/products/packpro-tapes"),
         internalLink("Label Stock", "/products/rollabel-labels"),
-      ], "https://prempackaging.com"),
+      ], undefined, "https://prempackaging.com"),
       group("Injection Moulding", "/injection-molding", [
         internalLink("Custom Injection Moulding", "/injection-molding/custom-injection-moulding"),
         internalLink("Mould Design & Engineering", "/services/mould-design-and-development"),
@@ -105,21 +120,34 @@ export const premIndustriesNav: NavItem[] = [
         internalLink("Consumer Durable Components", "/injection-molding/consumer-durable-components"),
         internalLink("Material Handling & Logistics Components", "/injection-molding/material-handling-logistics"),
         internalLink("OEM / ODM Programs", "/services/oem-manufacturing"),
-      ], "/injection-molding"),
-      group("Sheet Metal", "/sheet-metal-components", [
-        internalLink("Sheet Metal Components", "/sheet-metal-components"),
+      ]),
+      group("Sheet Metal & Steel", "/sheet-metal-components", [
         internalLink("Sheet Metal Fabrication", "/sheet-metal-components/sheet-metal-fabrication"),
         internalLink("Press Shop Services", "/services/press-shop-services"),
         internalLink("Coil Slitting, CTL & Shearing", "/services/coil-slitting"),
-      ], "/sheet-metal-components"),
-      group("Steel Trading", "/steel-trading", [
         internalLink("Structural Steel", "/steel-trading/structural-steel"),
         internalLink("Bars & Flats", "/steel-trading/bars-flats"),
         internalLink("Plates & Sheets", "/steel-trading/plates-sheets"),
         internalLink("Pipes & Hollow Sections", "/steel-trading/pipes-hollow-sections"),
         internalLink("Coils / Processed Steel", "/steel-trading/coils-processed-steel"),
-        internalLink("Steel Trading Businesses", "/steel-trading/steel-trading-businesses"),
       ]),
+      group("Other Group Businesses", "/sectors", [], [
+        group("Steel Trading Businesses", "/steel-trading/steel-trading-businesses", [
+          textItem("Mangaldeep Steels"),
+          textItem("Premhari"),
+          textItem("PH Steels"),
+          textItem("Dream Metplast"),
+        ], undefined, undefined, true),
+        group("Retail Sector", "/sectors/retail", [
+          textItem("Prem Paints"),
+          textItem("Nourishing Foods"),
+          textItem("Prem Shanti"),
+          textItem("Prem Pigments"),
+        ], undefined, undefined, true),
+        group("Construction Sector", "/sectors/construction", [
+          textItem("Ved Kranti Constructions"),
+        ], undefined, undefined, true),
+      ], undefined, true),
     ],
   },
   {

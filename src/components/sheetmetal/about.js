@@ -115,10 +115,10 @@ export default function AboutTwo() {
 
   return (
     <>
-      <section className="about-section mb-5 overflow-x-hidden">
+      <section className="about-section overflow-x-hidden">
         <div className="mx-auto w-full max-w-[1380px] px-[14px] py-4 sm:px-[18px] sm:py-5 lg:px-6 lg:py-6">
           <div className="max-w-[1220px]">
-            <h3 className="font-condensed text-[clamp(2.1rem,4vw,3.5rem)] uppercase leading-[1.02] tracking-[0.01em] text-[#0b1b2b]">
+            <h3 className="font-condensed text-[clamp(2.1rem,4vw,3.5rem)] uppercase leading-[1.02] tracking-[0.01em] text-[#0b1b2b]" style={{fontFamily: 'var(--font-display)'}}>
               Sheet Metal Component Division
             </h3>
 
@@ -275,7 +275,7 @@ export default function AboutTwo() {
         .coverage-text h2 {
           font-size: clamp(26px, 3.5vw, 40px);
           margin: 0 0 16px;
-          font-family: var(--font-condensed);
+          font-family: var(--font-display);
           text-transform: uppercase;
           color: #ffffff;
           text-shadow: 0 6px 18px rgba(0, 0, 0, 0.55);

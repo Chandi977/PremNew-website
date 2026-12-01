@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { BusinessDetailPage } from "@/components/products/BusinessDetailPage";
+import { ProductDetailView } from "@/components/products/ProductDetailPage";
 import { getInfoPage, infoPageMetadata } from "@/lib/info-pages";
 
 const route = "/sheet-metal-components/sheet-metal-fabrication" as const;
@@ -9,19 +9,9 @@ export const metadata: Metadata = infoPageMetadata(route);
 
 export default function SheetMetalFabricationPage() {
   const page = getInfoPage(route);
-  const mediaBlocks = page.sections
-    .filter((section) => "image" in section && section.image)
-    .map((section) => {
-      const s = section as { title: string; image: string; imageAlt: string };
-      return {
-        heading: s.title,
-        image: s.image,
-        imageAlt: s.imageAlt,
-      };
-    });
 
   return (
-    <BusinessDetailPage
+    <ProductDetailView
       title={page.title}
       image={page.heroImage}
       imageAlt={page.heroImageAlt}
@@ -42,13 +32,13 @@ export default function SheetMetalFabricationPage() {
         .flatMap((section) =>
           (section as { items: { label: string }[] }).items.map((item) => item.label),
         )}
-      mediaBlocks={mediaBlocks}
       cta={{
         title: "Sheet Metal Fabrication",
         text: "Discuss sheet metal fabrication programmes with Prem Industries India Limited.",
         href: "/contact",
         linkLabel: "Contact Us",
       }}
+      relatedHeading="More in Sheet Metal"
       related={[
         {
           label: "Sheet Metal Components",

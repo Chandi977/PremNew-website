@@ -70,7 +70,7 @@ export default function CorporateVideo() {
         }
       `}</style>
 
-      <div className="w-full pt-1 pattern-bg" />
+      <div className="w-full pattern-bg" />
 
       <div className="mx-auto w-full max-w-[1380px] px-[14px] sm:px-[18px] lg:px-6">
         <div className="text-center">
@@ -82,7 +82,7 @@ export default function CorporateVideo() {
         </div>
       </div>
 
-      <div className="video-outer pb-5">
+      <div className="video-outer">
         <div className="video-wrap">
           <video className="video-el" controls preload="metadata" playsInline>
             <source src="/sheetmetal/sheet-metal-small.mp4" type="video/mp4" />

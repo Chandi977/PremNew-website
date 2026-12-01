@@ -15,7 +15,7 @@ const fadeUp = {
 export default function FabricationProcess() {
   return (
     <motion.section
-      className="mx-auto w-full max-w-[1380px] px-[14px] pt-2 text-center sm:px-[18px] lg:px-6"
+      className="mx-auto w-full max-w-[1380px] px-[14px] text-center sm:px-[18px] lg:px-6"
       initial="hidden"
       whileInView="show"
       viewport={{ once: true, amount: 0.2 }}

@@ -2,8 +2,15 @@
   overflow-x: clip;
   background: #ffffff;
   color: var(--color-brand-navy);
-  --font-display: var(--font-clients-display, var(--font-display));
-  --font-sans: var(--font-clients-sans, var(--font-sans));
+  --color-brand-navy: #14254c;
+  --color-brand-navy-deep: #001041;
+  --color-brand-red: #d4141a;
+  --color-brand-slate: #53545a;
+  --color-brand-surface: #f6f8fc;
+  --color-brand-border: #d9e1f0;
+  --color-brand-white: #ffffff;
+  --font-display: var(--font-clients-display, "Rubik", Arial, sans-serif);
+  --font-sans: var(--font-clients-sans, "Open Sans", Arial, sans-serif);
   font-family: var(--font-sans);
 }
 
@@ -56,7 +63,7 @@
 
 /* ===== Breadcrumb ===== */
 .clients-breadcrumb {
-  padding-block: 20px 0;
+  padding-block: 20px 16px;
 }
 
 .clients-breadcrumb ol {
@@ -219,28 +226,29 @@
 
 .clients-partnerships-heading {
   font-family: var(--font-display);
-  font-size: clamp(2.15rem, 3.65vw, 3.6rem);
+  font-size: clamp(1.75rem, 2.8vw, 2.5rem);
   font-weight: 700;
-  letter-spacing: -0.035em;
-  line-height: 1.04;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
   color: var(--color-brand-navy);
-  margin-bottom: 22px;
+  margin-bottom: 28px;
 }
 
 .clients-partnerships-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: clamp(16px, 2vw, 3rem) clamp(24px, 3vw, 3rem);
-  align-items: center;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px 28px;
+  align-items: start;
 }
 
 .clients-partnership-item {
   display: flex;
   align-items: center;
-  gap: clamp(8px, 1vw, 0.5rem);
+  padding-left: 16px;
+  border-left: 2px solid var(--color-brand-red);
   font-family: var(--font-sans);
   font-size: 0.9375rem;
+  font-weight: 600;
   color: var(--color-brand-navy);
   text-align: left;
 }
@@ -249,11 +257,16 @@
   color: var(--color-brand-navy);
 }
 
+@media (max-width: 1024px) {
+  .clients-partnerships-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 767px) {
   .clients-partnerships-grid {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: clamp(12px, 2vw, 1rem);
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
 }
 
@@ -273,8 +286,8 @@
 }
 
 .clients-section-head {
-  max-width: 48ch;
-  margin-bottom: clamp(24px, 3vw, 40px);
+  max-width: 60ch;
+  margin-bottom: clamp(28px, 3.5vw, 44px);
 }
 
 .clients-showcase-heading {
@@ -284,7 +297,7 @@
   letter-spacing: -0.035em;
   line-height: 1.04;
   color: var(--color-brand-navy);
-  margin-bottom: 12px;
+  margin-bottom: 14px;
 }
 
 .clients-showcase-description {
@@ -293,7 +306,7 @@
   line-height: 1.72;
   color: var(--color-brand-slate);
   margin: 0;
-  max-width: 48ch;
+  max-width: 56ch;
 }
 
 /* Logo grid */
@@ -451,8 +464,8 @@
 @media (min-width: 1100px) {
   .clients-network-highlights {
     width: auto;
-    flex-wrap: nowrap;
-    gap: clamp(24px, 3vw, 3rem);
+    flex-wrap: wrap;
+    gap: 16px 32px;
     justify-content: flex-start;
   }
 }

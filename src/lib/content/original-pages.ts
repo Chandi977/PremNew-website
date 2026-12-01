@@ -282,7 +282,7 @@ export const originalPages: Record<string, OriginalPage> = {
 							<div class="desc_holder">
 								<h5>Build With Prem Careers for people who want to build disciplined industrial work.</h5>
 								<ul>
-									<li>Currently, there are about 800+ employees in Prem Industries. We have three specialised manufacturing units covering 4,75,000 square feet. These units incorporate the finest technologies from around the world. Our 6 warehousing locations for raw materials and finished goods cover 1,00,000 square feet in North India.</li>
+									<li>Currently, there are about 800+ employees in Prem Industries. We have four specialised manufacturing units covering 4,75,000 square feet. These units incorporate the finest technologies from around the world. Our 6 warehousing locations for raw materials and finished goods cover 1,00,000 square feet in North India.</li>
 									<li>Built for operators, engineers, planners, and business teams who want structured industrial execution.</li>
 									<li>Where You Can Contribute Core career paths across operations, quality, engineering, and growth.</li>
 								</ul>
@@ -293,7 +293,7 @@ export const originalPages: Record<string, OriginalPage> = {
 									<img class="alignleft" src="/img/widget/1.jpg" alt="" />Customer-facing roles that align quotations, onboarding, coordination, and long-term account growth.</p>
 								<p>We value clarity and practical alignment. If your background fits our work environment, our team will connect with you for the next stage.</p>
 								<p>Share your resume, role interest, and relevant experience with our team at Prem Industries India Limited.</p>
-								<p>Currently, there are about 800+ employees in Prem Industries. We have three specialised manufacturing units covering 4,75,000 square feet. These units incorporate the finest technologies from around the world. Our 6 warehousing locations for raw materials and finished goods cover 1,00,000 square feet in North India.</p>
+								<p>Currently, there are about 800+ employees in Prem Industries. We have four specialised manufacturing units covering 4,75,000 square feet. These units incorporate the finest technologies from around the world. Our 6 warehousing locations for raw materials and finished goods cover 1,00,000 square feet in North India.</p>
 							</div>
 							
 							<div class="industify_fn_tags">
@@ -333,7 +333,7 @@ export const originalPages: Record<string, OriginalPage> = {
 		<!-- Footer -->
 		<!-- /Footer -->`,
     title: "Careers at Prem Industries",
-    description: "Currently, there are about 800+ employees in Prem Industries. We have three specialised manufacturing units covering 4,75,000 square feet. These units incorporate the finest technologies from around the world. Our 6 warehousing locations for raw materials and finished goods cover 1,00,000 square feet in North India.",
+    description: "Currently, there are about 800+ employees in Prem Industries. We have four specialised manufacturing units covering 4,75,000 square feet. These units incorporate the finest technologies from around the world. Our 6 warehousing locations for raw materials and finished goods cover 1,00,000 square feet in North India.",
   },
   "/about/our-journey": {
     html: `<!-- Page Title -->
@@ -892,7 +892,7 @@ export const originalPages: Record<string, OriginalPage> = {
 					 <div class="leftpart">
 						<div class="title_holder">
 						   <h3 class="title">To pioneer innovative, eco-conscious packaging solutions, fostering enduring partnerships and enhancing brand value.</h3>
-						   <p>Currently, there are about 800+ employees in Prem Industries. We have three specialised manufacturing units covering 4,75,000 square feet. These units incorporate the finest technologies from around the world. Our 6 warehousing locations for raw materials and finished goods cover 1,00,000 square feet in North India.</p>
+						   <p>Currently, there are about 800+ employees in Prem Industries. We have four specialised manufacturing units covering 4,75,000 square feet. These units incorporate the finest technologies from around the world. Our 6 warehousing locations for raw materials and finished goods cover 1,00,000 square feet in North India.</p>
 						   <p>We craft our products using premium quality raw materials and state-of-the-art technology, strictly adhering to established quality standards and norms. Sourcing materials from the most reputable vendors ensures the integrity of our components. To accommodate large-scale and urgent orders, our well-equipped manufacturing units are geared to meet customer demands efficiently.</p>
 						</div>
 						<div class="sign_holder">
@@ -1224,7 +1224,7 @@ export const originalPages: Record<string, OriginalPage> = {
 								 <img src="/img/thumb/370-250.jpg" alt="">
 							  </div>
 							  <div class="title_holder">
-								 <p class="t_header">By <a href="#"></a>To pioneer innovative, eco-conscious packaging solutions, fostering enduring partnerships and enhancing brand value.<a href="#">To pioneer innovative, eco-conscious packaging solutions, fostering enduring partnerships and enhancing brand value.</a></p>
+								 <p class="t_header">By <a href="#"></a>To pioneer innovative, eco-conscious packaging solutions...</p>
 								 <h3><a href="/blogs/aahar-2026-delhi"></a></h3>
 								 <p class="t_footer"><a href="/blogs/aahar-2026-delhi">Read More</a></p>
 							  </div>
@@ -1244,7 +1244,7 @@ export const originalPages: Record<string, OriginalPage> = {
 							  </div>
 							  <div class="title_holder">
 								 <p class="t_header">By <a href="#">Envisioning a future where packaging solutions empower businesses, inspire sustainability, and exceed expectations.</a>Excellence<a href="#">Behind Every</a></p>
-								 <h3><a href="/blogs/manufacturing-updates">We have created an efficient ecosystem to stay compliant and deliver packaging solutions consistently to achieve customer satisfaction. We have cutting-edge equipment that complies with international standards and an internal setup for everything needed to make a range of packaging. We have labs and quality testing machines/equipment with experts operating them.</a></h3>
+								 <h3><a href="/blogs/manufacturing-updates">We have created an efficient ecosystem to stay compliant and deliver packaging solutions consistently...</a></h3>
 								 <p class="t_footer"><a href="/blogs/manufacturing-updates">Read More</a></p>
 							  </div>
 						   </div>
@@ -1418,7 +1418,7 @@ export const originalPages: Record<string, OriginalPage> = {
 								   	<img class="fn__svg" src="/svg/service/design.svg" alt="svg" />
 								</span>
 								<h3>Discuss Industrial Requirement View Industrial Solutions WhatsApp</h3>
-								<p>Currently, there are about 800+ employees in Prem Industries. We have three specialised manufacturing units covering 4,75,000 square feet. These units incorporate the finest technologies from around the world. Our 6 warehousing locations for raw materials and finished goods cover 1,00,000 square feet in North India.</p>
+								<p>Currently, there are about 800+ employees in Prem Industries. We have four specialised manufacturing units covering 4,75,000 square feet. These units incorporate the finest technologies from around the world. Our 6 warehousing locations for raw materials and finished goods cover 1,00,000 square feet in North India.</p>
 								<span class="more_details">
 									<a href="#">More Internal Service Links<img class="fn__svg" src="/svg/arrow-r.svg" alt="svg" />
 									</a>
@@ -1539,7 +1539,7 @@ export const originalPages: Record<string, OriginalPage> = {
 						<div class="fn_cs_sticky_section">
 							<div class="left_part_in">
 								<h3>Discuss Industrial Requirement View Industrial Solutions WhatsApp</h3>
-								<p>Currently, there are about 800+ employees in Prem Industries. We have three specialised manufacturing units covering 4,75,000 square feet. These units incorporate the finest technologies from around the world. Our 6 warehousing locations for raw materials and finished goods cover 1,00,000 square feet in North India.</p>
+								<p>Currently, there are about 800+ employees in Prem Industries. We have four specialised manufacturing units covering 4,75,000 square feet. These units incorporate the finest technologies from around the world. Our 6 warehousing locations for raw materials and finished goods cover 1,00,000 square feet in North India.</p>
 								<a href="/case-studies">Quick navigation</a>
 							</div>
 						</div>
@@ -6071,7 +6071,7 @@ export const originalPages: Record<string, OriginalPage> = {
 										</div>
 										<div class="title">
 											<h3><a href="/ctl-machine">We have created an efficient ecosystem to stay compliant and deliver packaging solutions consistently to achieve customer satisfaction. We have cutting-edge equipment that complies with international standards and an internal setup for everything needed to make a range of packaging. We have labs and quality testing machines/equipment with experts operating them.</a></h3>
-											<p>Currently, there are about 800+ employees in Prem Industries. We have three specialised manufacturing units covering 4,75,000 square feet. These units incorporate the finest technologies from around the world. Our 6 warehousing locations for raw materials and finished goods cover 1,00,000 square feet in North India.</p>
+											<p>Currently, there are about 800+ employees in Prem Industries. We have four specialised manufacturing units covering 4,75,000 square feet. These units incorporate the finest technologies from around the world. Our 6 warehousing locations for raw materials and finished goods cover 1,00,000 square feet in North India.</p>
 										</div>
 										<div class="read_more">
 											<a href="/ctl-machine">Read More</a>

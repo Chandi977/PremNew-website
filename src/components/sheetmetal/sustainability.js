@@ -11,7 +11,7 @@ import {
 
 export default function SustainabilitySection() {
   return (
-    <section className="relative mt-12 mb-24 min-h-[600px] overflow-hidden bg-white px-4 py-12 md:mt-16 md:mb-28 md:min-h-[700px] md:py-16 lg:mt-20 lg:mb-32 lg:py-20">
+    <section className="relative min-h-[600px] overflow-hidden bg-white px-4 py-12 md:min-h-[700px] md:py-16 lg:py-20">
       <div className="mx-auto w-full max-w-[1720px] px-2 md:px-4 xl:px-6">
         <div className="grid items-center gap-12 md:gap-16 lg:grid-cols-[15%_40%_45%] lg:items-center lg:gap-10 xl:gap-8 2xl:grid-cols-[13%_41%_46%] 2xl:gap-6">
           <motion.div
@@ -24,7 +24,7 @@ export default function SustainabilitySection() {
           >
             <span
               className="pointer-events-none rotate-[-90deg] text-[150px] font-bold uppercase text-[#1f2a5a]/8 xl:text-[180px]"
-              style={{ fontFamily: 'var(--font-home, "Exo 2", sans-serif)' }}
+              style={{ fontFamily: 'var(--font-display)' }}
             >
               GREEN
             </span>

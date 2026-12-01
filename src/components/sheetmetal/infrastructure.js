@@ -174,7 +174,6 @@ export default function Infrastructure() {
             rgba(247, 250, 255, 0.9) 55%,
             #ffffff 100%
           );
-          padding: 72px 0;
           color: #0b1b2b;
         }
 
@@ -189,7 +188,7 @@ export default function Infrastructure() {
           font-size: clamp(26px, 3.4vw, 40px);
           margin: 0 0 12px;
           color: #0b1b2b;
-          font-family: var(--font-condensed);
+          font-family: var(--font-display);
         }
 
         .press-infra-text p {

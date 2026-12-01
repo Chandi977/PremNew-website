@@ -1,11 +1,10 @@
 "use client";
 
-import { infrastructureStats } from "./data";
+import Link from "next/link";
 
 import "./infrastructure.css";
 import { InfrastructureHero } from "./InfrastructureHero";
 import { InfrastructureOverview } from "./InfrastructureOverview";
-import { InfrastructureStats } from "./InfrastructureStats";
 import { ManufacturingUnitNavigation } from "./ManufacturingUnitNavigation";
 import { ManufacturingUnitSection } from "./ManufacturingUnitSection";
 import { manufacturingUnits } from "./data";
@@ -42,7 +41,7 @@ export function InfrastructurePage({
         <div className="infra-container">
           <ol className="infra-breadcrumb-list">
             <li>
-              <a href="/">Home</a>
+              <Link href="/">Home</Link>
             </li>
             <li aria-current="page">Infrastructure</li>
           </ol>
@@ -56,14 +55,12 @@ export function InfrastructurePage({
         heroImageAlt={heroImageAlt}
       />
 
-      <section className="infra-section" aria-labelledby="infra-overview-title">
-        <InfrastructureOverview
-          heading="Manufacturing Excellence at Scale"
-          paragraphs={overviewParagraphs}
-          imageSrc="/sheetmetal/infrastructure/bg.jpg"
-          imageAlt="Aerial view of Prem Industries manufacturing facility"
-        />
-      </section>
+      <InfrastructureOverview
+        heading="Manufacturing Excellence at Scale"
+        paragraphs={overviewParagraphs}
+        imageSrc="/sheetmetal/best.jpg"
+        imageAlt="Aerial view of Prem Industries manufacturing facility"
+      />
 
       <section
         className="infra-section"

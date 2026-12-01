@@ -1,5 +1,4 @@
-// Client logo catalogue published by Prem Packaging, a Prem Industries business.
-// Source: https://prempackaging.com/clients
+// Client logo catalogue published by Prem Industries.
 
 export interface ClientItem {
   id: string;
@@ -89,31 +88,6 @@ export const CLIENTS_DATA: ClientItem[] = [
   { id: "eastman", name: "Eastman", logo: logoPath("eastman.png"), alt: "Eastman logo" },
   { id: "wingreens", name: "Wingreens", logo: logoPath("wingreen.png"), alt: "Wingreens logo" },
   { id: "masterchow", name: "MasterChow", logo: logoPath("masterchow.png"), alt: "MasterChow logo" },
-  // NEW CLIENTS ADDED (24 brands from the task list)
-  // These logo paths follow the naming convention; actual logo files should be placed in public/clients/logos/
-  { id: "ekart", name: "Ekart", logo: logoPath("ekart.svg"), alt: "Ekart logo" },
-  { id: "apis", name: "Apis", logo: logoPath("apis.svg"), alt: "Apis logo" },
-  { id: "cornitose", name: "Cornitose", logo: logoPath("cornitose.svg"), alt: "Cornitose logo" },
-  { id: "first-crop", name: "First Crop", logo: logoPath("first-crop.svg"), alt: "First Crop logo" },
-  { id: "dmart", name: "DMart", logo: logoPath("dmart.svg"), alt: "DMart logo" },
-  { id: "daily-nut", name: "Daily Nut", logo: logoPath("daily-nut.svg"), alt: "Daily Nut logo" },
-  { id: "fex", name: "Fex", logo: logoPath("fex.svg"), alt: "Fex logo" },
-  { id: "good-morning", name: "Good Morning", logo: logoPath("good-morning.svg"), alt: "Good Morning logo" },
-  { id: "happilo", name: "Happilo", logo: logoPath("happilo.svg"), alt: "Happilo logo" },
-  { id: "fritfood", name: "Fritfood", logo: logoPath("fritfood.svg"), alt: "Fritfood logo" },
-  { id: "kewal", name: "Kewal", logo: logoPath("kewal.svg"), alt: "Kewal logo" },
-  { id: "nezline", name: "Nezline", logo: logoPath("nezline.svg"), alt: "Nezline logo" },
-  { id: "nut-phat", name: "Nut Phat", logo: logoPath("nut-phat.svg"), alt: "Nut Phat logo" },
-  { id: "oyes-puff", name: "Oyes Puff", logo: logoPath("oyes-puff.svg"), alt: "Oyes Puff logo" },
-  { id: "pulse", name: "Pulse", logo: logoPath("pulse.svg"), alt: "Pulse logo" },
-  { id: "veeta-day", name: "Veeta Day", logo: logoPath("veeta-day.svg"), alt: "Veeta Day logo" },
-  { id: "whale", name: "Whale", logo: logoPath("whale.svg"), alt: "Whale logo" },
-  { id: "barkyard", name: "Barkyard", logo: logoPath("barkyard.svg"), alt: "Barkyard logo" },
-  { id: "quick-eat-food", name: "Quick Eat Food", logo: logoPath("quick-eat-food.svg"), alt: "Quick Eat Food logo" },
-  { id: "hm", name: "H&M", logo: logoPath("hm.svg"), alt: "H&M logo" },
-  { id: "nutraj", name: "Nutraj", logo: logoPath("nutraj.svg"), alt: "Nutraj logo" },
-  { id: "lt-foods", name: "LT Foods", logo: logoPath("lt-foods.svg"), alt: "LT Foods logo" },
-  { id: "dharampal-premachand", name: "Dharampal Premachand (BABA)", logo: logoPath("baba.svg"), alt: "Dharampal Premachand logo" },
 ];
 
 export const CLIENT_COUNT = CLIENTS_DATA.length;

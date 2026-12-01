@@ -73,26 +73,30 @@ const roadmap = [
 
 export default function GrowthAndInvestmentPage() {
   return (
-    <article
-      className="growth-page"
-      style={{
-        "--font-display": rubik.variable,
-        "--font-sans": openSans.variable,
-      } as React.CSSProperties}
-    >
-      <nav aria-label="Breadcrumb" className="gi-breadcrumb">
-        <ol>
-          {breadcrumbs.map((crumb) => (
-            <li key={crumb.label} className="gi-breadcrumb-item">
-              {crumb.href ? (
-                <Link href={crumb.href}>{crumb.label}</Link>
-              ) : (
-                <span aria-current="page">{crumb.label}</span>
-              )}
-            </li>
-          ))}
-        </ol>
-      </nav>
+    <article className={`growth-page ${rubik.variable} ${openSans.variable}`}>
+      <div className="gi-shell">
+        <nav aria-label="Breadcrumb" className="gi-breadcrumb">
+          <ol>
+            {breadcrumbs.map((crumb, index) => {
+              const isLast = index === breadcrumbs.length - 1;
+              return (
+                <li key={crumb.label} className="gi-breadcrumb-item">
+                  {isLast ? (
+                    <span aria-current="page">{crumb.label}</span>
+                  ) : (
+                    <>
+                      <Link href={crumb.href}>{crumb.label}</Link>
+                      <span className="gi-breadcrumb-sep" aria-hidden="true">
+                        /
+                      </span>
+                    </>
+                  )}
+                </li>
+              );
+            })}
+          </ol>
+        </nav>
+      </div>
 
       <header className="gi-hero">
         <div className="gi-shell gi-hero-grid">
@@ -141,9 +145,7 @@ export default function GrowthAndInvestmentPage() {
                 </div>
               ))}
             </div>
-            <p className="gi-source">
-              Source: Company Profile (1), pages 15–16 and 25
-            </p>
+
           </div>
         </section>
 
@@ -194,14 +196,14 @@ export default function GrowthAndInvestmentPage() {
                   </tbody>
                 </table>
               </figure>
-              <p className="gi-source gi-source-left">
-                Source: Corporate Profile, page 7
-              </p>
+
             </div>
 
             <div className="gi-expansion">
-              <h2>Manufacturing Expansion – Unit 4</h2>
-              <span className="gi-heading-rule" aria-hidden="true" />
+              <div className="gi-expansion-head">
+                <h2>Manufacturing Expansion – Unit 4</h2>
+                <span className="gi-heading-rule" aria-hidden="true" />
+              </div>
               <div className="gi-expansion-copy">
                 <p>
                   A greenfield development designed to significantly enhance our
@@ -239,7 +241,6 @@ export default function GrowthAndInvestmentPage() {
         <section className="gi-priorities" aria-labelledby="priorities-title">
           <div className="gi-shell gi-priority-grid">
             <h2 id="priorities-title">Strategic Investment Priorities</h2>
-            <span className="gi-heading-rule" aria-hidden="true" />
             {priorities.map((priority) => (
               <div className="gi-priority" key={priority.title}>
                 <h3>{priority.title}</h3>

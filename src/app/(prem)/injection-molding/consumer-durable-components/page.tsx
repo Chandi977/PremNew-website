@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { BusinessDetailPage } from "@/components/products/BusinessDetailPage";
+import { ProductDetailView } from "@/components/products/ProductDetailPage";
 import { infoPageMetadata } from "@/lib/info-pages";
 
 export const metadata: Metadata = infoPageMetadata(
@@ -9,7 +9,7 @@ export const metadata: Metadata = infoPageMetadata(
 
 export default function ConsumerDurableComponentsPage() {
   return (
-    <BusinessDetailPage
+    <ProductDetailView
       title="Consumer Durable Components"
       image="/injectionmolding/machine.png"
       imageAlt="Consumer durable components at Prem Industries India Limited"
@@ -17,7 +17,10 @@ export default function ConsumerDurableComponentsPage() {
         { label: "Home", href: "/" },
         { label: "Businesses", href: "/products" },
         { label: "Injection Moulding", href: "/injection-molding" },
-        { label: "Consumer Durable Components", href: "/injection-molding/consumer-durable-components" },
+        {
+          label: "Consumer Durable Components",
+          href: "/injection-molding/consumer-durable-components",
+        },
       ]}
       paragraphs={[
         "Injection moulded components for consumer durables including home appliances, electronics and durable goods. Products include appliance housings, pallets, bins, totes and custom components.",
@@ -35,6 +38,7 @@ export default function ConsumerDurableComponentsPage() {
         href: "/contact",
         linkLabel: "Contact Us",
       }}
+      relatedHeading="More in Injection Moulding"
       related={[
         {
           label: "Custom Injection Moulding",

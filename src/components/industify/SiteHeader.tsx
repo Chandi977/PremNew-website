@@ -56,11 +56,20 @@ function NavChildren({ items }: { items: NavChild[] }) {
             <li key={`group-${item.heading}-${index}`} className="product-group">
               <p className="menu-heading">{item.heading}</p>
               <ul>
-                {item.links.map((entry, linkIndex) => (
-                  <li key={`link-${entry.label}-${entry.href}-${linkIndex}`}>
-                    <NavAnchor item={entry} />
-                  </li>
-                ))}
+                {item.links.map((entry, linkIndex) => {
+                  if (entry.kind === "text") {
+                    return (
+                      <li key={`text-${entry.label}-${linkIndex}`}>
+                        {entry.label}
+                      </li>
+                    );
+                  }
+                  return (
+                    <li key={`link-${entry.label}-${entry.href}-${linkIndex}`}>
+                      <NavAnchor item={entry} />
+                    </li>
+                  );
+                })}
               </ul>
             </li>
           );

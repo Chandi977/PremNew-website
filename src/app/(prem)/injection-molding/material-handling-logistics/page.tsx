@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { BusinessDetailPage } from "@/components/products/BusinessDetailPage";
+import { ProductDetailView } from "@/components/products/ProductDetailPage";
 import { infoPageMetadata } from "@/lib/info-pages";
 
 export const metadata: Metadata = infoPageMetadata(
@@ -9,7 +9,7 @@ export const metadata: Metadata = infoPageMetadata(
 
 export default function MaterialHandlingLogisticsPage() {
   return (
-    <BusinessDetailPage
+    <ProductDetailView
       title="Material Handling & Logistics Components"
       image="/injectionmolding/machine.png"
       imageAlt="Material handling components at Prem Industries India Limited"
@@ -44,6 +44,7 @@ export default function MaterialHandlingLogisticsPage() {
         href: "/contact",
         linkLabel: "Contact Us",
       }}
+      relatedHeading="More in Injection Moulding"
       related={[
         {
           label: "Custom Injection Moulding",

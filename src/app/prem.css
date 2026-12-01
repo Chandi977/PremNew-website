@@ -4,7 +4,7 @@
 @theme {
   --font-inter: var(--font-inter-ui, "Inter"), sans-serif;
   --font-home: var(--font-home-ui, "Exo 2"), sans-serif;
-  --font-sans: var(--font-inter-ui, "Inter"), sans-serif;
+  --font-sans: "Open Sans", sans-serif;
   --font-display: var(--font-jakarta-display, "Plus Jakarta Sans"), sans-serif;
   --font-condensed: var(--font-condensed-ui, "Oswald"), sans-serif;
   --font-hero: var(--font-hero-ui, "Montserrat"), sans-serif;
@@ -151,16 +151,14 @@
    ========================================================================== */
 
 /* Animated navigation underlines */
-.main-nav a,
-.main-nav .pm-products-trigger {
+.main-nav a {
   position: relative;
   overflow: hidden;
   transition: color 250ms var(--standard-ease, cubic-bezier(0.22, 1, 0.36, 1));
 }
 
 /* Underline reveal on active/hover state */
-.main-nav a::after,
-.main-nav .pm-products-trigger::after {
+.main-nav a::after {
   content: "";
   position: absolute;
   bottom: -4px;
@@ -172,10 +170,15 @@
 }
 
 .main-nav a:hover::after,
-.main-nav a:focus-visible::after,
-.pm-products-trigger:hover::after,
-.pm-products-trigger:focus-visible::after {
+.main-nav a:focus-visible::after {
   width: 100%;
+}
+
+.industify_fn_header .vert_nav > li.products-nav-item > ul.products-nav-menu li.product-group .product-group-readmore a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
 }
 
 /* Mobile navbar drawer transitions */
@@ -213,6 +216,48 @@
   opacity: 1;
 }
 
+/* Sub-group list within a group */
+.sub-group-list {
+  margin-top: 8px;
+  padding-left: 16px;
+  border-left: 1px solid rgba(20, 37, 76, 0.1);
+}
+
+.sub-menu-heading {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0b1b2b;
+  margin-bottom: 6px;
+  text-decoration: none;
+}
+
+.sub-menu-heading:hover,
+.sub-menu-heading:focus-visible {
+  color: #e92227;
+}
+
+/* Mobile sub-group heading */
+.pm-mobile-subgroup-heading {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0b1b2b;
+  margin: 12px 0 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+.pm-mobile-subgroup-heading:hover,
+.pm-mobile-subgroup-heading:focus-visible {
+  color: #e92227;
+}
+
+.pm-mobile-subgroup-links {
+  padding-left: 16px;
+  border-left: 1px solid rgba(20, 37, 76, 0.1);
+}
+
 /* Mobile header hamburger to close transition */
 .pm-mobile-toggle-lines span {
   transition: transform 250ms var(--standard-ease, cubic-bezier(0.22, 1, 0.36, 1));
@@ -246,7 +291,6 @@
 /* Reduced motion adjustments */
 @media (prefers-reduced-motion: reduce) {
   .main-nav a::after,
-  .main-nav .pm-products-trigger::after,
   .sub-menu,
   .pm-mobile-drawer,
   .pm-mobile-toggle-lines span,
@@ -254,8 +298,7 @@
     transition: none !important;
   }
 
-  .main-nav a::after,
-  .main-nav .pm-products-trigger::after {
+  .main-nav a::after {
     display: none;
   }
 

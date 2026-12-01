@@ -13,13 +13,12 @@ export const metadata: Metadata = sheetMetalMetadata;
 
 export default function SheetMetalPage() {
   return (
-    <div className="intro-shell">
+    <div className="intro-shell space-y-16">
       <HeroTwo />
       <AboutTwo />
       <FabricationProcess />
       <Infrastructure />
       <CorporateVideo />
-      <Clients />
       <SustainabilitySection />
     </div>
   );

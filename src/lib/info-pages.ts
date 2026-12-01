@@ -306,9 +306,9 @@ export const infoPages = {
     navLabel: "Infrastructure",
     title: "Industrial Manufacturing Infrastructure India | Prem Industries",
     lede: "Prem Industries operates industrial manufacturing infrastructure across specialised manufacturing units in Uttar Pradesh, with production infrastructure covering packaging, sheet metal, injection moulding and steel processing. Our manufacturing facilities support precision component production, warehousing and industrial supply chain operations.",
-    heroImage: "/sheetmetal/infrastructure/bg.jpg",
+    heroImage: "/img/products/home-hero-packaging.jpg",
     heroImageAlt:
-      "Sheet metal fabrication facility at Prem Industries India Limited",
+      "Manufacturing floor and automated production lines at Prem Industries India Limited",
     sections: [
       {
         id: "company-footprint",
@@ -384,13 +384,34 @@ export const infoPages = {
     route: "/locations",
     navLabel: "Our Units",
     title: "Prem Industries Manufacturing Facilities Uttar Pradesh",
-    lede: "Prem Industries manufacturing facilities span specialised manufacturing units and warehousing locations across Uttar Pradesh and Delhi NCR. Our industrial facilities support packaging, sheet metal, injection moulding and steel processing operations with production infrastructure, warehousing and logistics capabilities for B2B and OEM customers.",
-    heroImage: "/sheetmetal/infrastructure/bg.jpg",
-    heroImageAlt: siteUiCopy.home.deliveryImageAlt,
+    lede:
+      "Prem Industries manufacturing facilities span specialised manufacturing units across Ghaziabad, Greater Noida and Dadri in Uttar Pradesh. Our industrial facilities support packaging, sheet metal, injection moulding and steel processing operations with production infrastructure and logistics capabilities for B2B and OEM customers.",
+    heroImage: "/unit/Unit-2.jpg.jpeg",
+    heroImageAlt: "Prem Industries manufacturing facility in Uttar Pradesh",
+    keywords: [
+      "manufacturing facilities Uttar Pradesh",
+      "Prem Industries locations",
+      "Ghaziabad manufacturing",
+      "Greater Noida industrial",
+      "Dadri manufacturing",
+      "flexible packaging",
+      "offset printing",
+      "corrugated boxes",
+      "sheet metal manufacturing",
+    ],
     sections: [
       {
+        id: "hero-intro",
+        title: "Manufacturing Overview",
+        kind: "prose",
+        paragraphs: [
+          "Built for Precision. Equipped for Scale.",
+          "Prem Industries operates four specialised manufacturing units across three industrial locations in Uttar Pradesh, with a legacy of engineering excellence since 1966. Our facilities combine advanced technology with disciplined production processes to deliver consistent packaging and metal components for demanding B2B and OEM requirements.",
+        ],
+      },
+      {
         id: "units",
-        title: "Documented unit addresses",
+        title: "Our Manufacturing Units",
         kind: "list",
         items: pdfCopy.units.map((unit) => ({
           label: unit.name,

@@ -33,7 +33,12 @@ if (aboutStartIndex === -1 || aboutEndIndex === -1) {
   throw new Error("The about page legacy section markers were not found.");
 }
 
-const legacyBefore = aboutMarkup.slice(0, aboutStartIndex);
+const legacyBefore = aboutMarkup
+  .slice(0, aboutStartIndex)
+  .replace(
+    'style="background-size:cover;background-position:center;background-repeat:no-repeat" style="background-image:url(\'/img/hero.jpg\')"',
+    'style="background-image:url(\'/about/vision.jpg\');background-size:cover;background-position:center;background-repeat:no-repeat"',
+  );
 const legacyAfter = aboutMarkup
   .slice(aboutEndIndex + legacy.endMarker.length)
   .replaceAll(legacy.imageReplacement.from, legacy.imageReplacement.to);
@@ -46,29 +51,29 @@ const breadcrumbItems = [
 export function AboutOverviewSection() {
   return (
     <section className="about-page-section" aria-labelledby="about-mission-title">
-      <nav aria-label="Breadcrumb" className="about-page-breadcrumb">
-        <ol>
-          {breadcrumbItems.map((crumb, index) => {
-            const isLast = index === breadcrumbItems.length - 1;
-            return (
-              <li key={crumb.label} className="about-page-breadcrumb-item">
-                {isLast ? (
-                  <span aria-current="page">{crumb.label}</span>
-                ) : (
-                  <>
-                    <Link href={crumb.href}>{crumb.label}</Link>
-                    <span className="about-page-breadcrumb-sep" aria-hidden="true">
-                      /
-                    </span>
-                  </>
-                )}
-              </li>
-            );
-          })}
-        </ol>
-      </nav>
-
       <div className="about-page-shell">
+        <nav aria-label="Breadcrumb" className="about-page-breadcrumb">
+          <ol>
+            {breadcrumbItems.map((crumb, index) => {
+              const isLast = index === breadcrumbItems.length - 1;
+              return (
+                <li key={crumb.label} className="about-page-breadcrumb-item">
+                  {isLast ? (
+                    <span aria-current="page">{crumb.label}</span>
+                  ) : (
+                    <>
+                      <Link href={crumb.href}>{crumb.label}</Link>
+                      <span className="about-page-breadcrumb-sep" aria-hidden="true">
+                        /
+                      </span>
+                    </>
+                  )}
+                </li>
+              );
+            })}
+          </ol>
+        </nav>
+
         <div className="about-page-grid">
           <div className="about-page-content">
             <h2
@@ -83,20 +88,6 @@ export function AboutOverviewSection() {
               {overview.paragraphs.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
-            </div>
-
-            <div className="about-page-stats" aria-label={overview.ariaLabel}>
-              {overview.stats.map((stat) => (
-                <div key={stat.label} className="about-page-stat">
-                  <span className="about-page-stat-value">{stat.value}</span>
-                  <span className="about-page-stat-label">{stat.label}</span>
-                </div>
-              ))}
-            </div>
-
-            <div className="about-page-vision">
-              <h3 className="about-page-vision-title">{overview.vision.heading}</h3>
-              <p className="about-page-vision-copy">{overview.vision.copy}</p>
             </div>
           </div>
 
@@ -113,6 +104,19 @@ export function AboutOverviewSection() {
             </div>
           </div>
         </div>
+
+        <div className="about-page-stats" aria-label={overview.ariaLabel}>
+          {overview.stats.map((stat) => (
+            <div key={stat.label} className="about-page-stat">
+              <span className="about-page-stat-value">{stat.value}</span>
+              <span className="about-page-stat-label">{stat.label}</span>
+            </div>
+          ))}
+          <div className="about-page-stat about-page-vision">
+            <h3 className="about-page-vision-title">{overview.vision.heading}</h3>
+            <p className="about-page-vision-copy">{overview.vision.copy}</p>
+          </div>
+        </div>
       </div>
     </section>
   );
@@ -121,12 +125,8 @@ export function AboutOverviewSection() {
 export function AboutPageSections() {
   return (
     <div
-      className="industify-next-body about-page-wrapper"
+      className={`industify-next-body about-page-wrapper ${rubik.variable} ${openSans.variable}`}
       suppressHydrationWarning
-      style={{
-        "--font-display": rubik.variable,
-        "--font-sans": openSans.variable,
-      } as React.CSSProperties}
     >
       <div
         className="pm-legacy-part"

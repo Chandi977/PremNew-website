@@ -45,7 +45,7 @@ export function InfrastructureGallery() {
             {infrastructureGallery.map((item, i) => (
               <div
                 key={item.id}
-                className={`infra-gallery-cell ${i % 3 === 0 ? "is-large" : ""}`}
+                className={`infra-gallery-cell ${i === 0 || i === 6 ? "is-large" : i === 12 ? "is-wide" : ""}`}
               >
                 <button
                   type="button"

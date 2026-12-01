@@ -3,10 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import {
-  locationsPageData,
-  mapsHref,
-} from "@/lib/pages/locations";
+import { getInfoPage } from "@/lib/info-pages";
 
 import { Rubik, Open_Sans } from "next/font/google";
 
@@ -26,14 +23,8 @@ const openSans = Open_Sans({
   display: "swap",
 });
 
-const { hero, intro, units, context } = locationsPageData;
-
-type LocationsPageProps = {
-  title: string;
-  lede: string;
-  heroImage: string;
-  heroImageAlt: string;
-};
+const route = "/locations" as const;
+const page = getInfoPage(route);
 
 const breadcrumbItems = [
   { label: "Home", href: "/" },
@@ -41,44 +32,51 @@ const breadcrumbItems = [
   { label: "Our Units", href: "/locations" },
 ];
 
-export default function LocationsPageView({ title }: LocationsPageProps) {
+export default function LocationsPageView() {
+  const overviewSection = page.sections[0];
+  const overviewTitle = overviewSection?.title ?? "Manufacturing Overview";
+  const overviewParagraphs =
+    overviewSection && (!overviewSection.kind || overviewSection.kind === "prose")
+      ? overviewSection.paragraphs
+      : [];
+  const unitsSection = page.sections[1];
+  const unitsItems = unitsSection?.kind === "list" ? unitsSection.items : [];
+
   return (
     <article
-      className="locations-page"
-      style={{
-        "--font-display": rubik.variable,
-        "--font-sans": openSans.variable,
-      } as React.CSSProperties}
+      className={`locations-page ${rubik.variable} ${openSans.variable}`}
     >
-      <nav aria-label="Breadcrumb" className="locations-breadcrumb">
-        <ol>
-          {breadcrumbItems.map((crumb, index) => {
-            const isLast = index === breadcrumbItems.length - 1;
-            return (
-              <li key={crumb.label} className="locations-breadcrumb-item">
-                {isLast ? (
-                  <span aria-current="page">{crumb.label}</span>
-                ) : (
-                  <>
-                    <Link href={crumb.href}>{crumb.label}</Link>
-                    <span className="locations-breadcrumb-sep" aria-hidden="true">
-                      /
-                    </span>
-                  </>
-                )}
-              </li>
-            );
-          })}
-        </ol>
-      </nav>
+      <div className="locations-shell">
+        <nav aria-label="Breadcrumb" className="locations-breadcrumb">
+          <ol>
+            {breadcrumbItems.map((crumb, index) => {
+              const isLast = index === breadcrumbItems.length - 1;
+              return (
+                <li key={crumb.label} className="locations-breadcrumb-item">
+                  {isLast ? (
+                    <span aria-current="page">{crumb.label}</span>
+                  ) : (
+                    <>
+                      <Link href={crumb.href}>{crumb.label}</Link>
+                      <span className="locations-breadcrumb-sep" aria-hidden="true">
+                        /
+                      </span>
+                    </>
+                  )}
+                </li>
+              );
+            })}
+          </ol>
+        </nav>
+      </div>
 
       <section
         className="locations-hero"
         aria-labelledby="locations-title"
       >
         <Image
-          src={hero.image.src}
-          alt={hero.image.alt}
+          src={page.heroImage}
+          alt={page.heroImageAlt}
           fill
           priority
           sizes="100vw"
@@ -86,12 +84,13 @@ export default function LocationsPageView({ title }: LocationsPageProps) {
         />
         <div className="locations-hero__scrim" aria-hidden="true" />
         <div className="locations-hero__inner">
-          <div className="locations-shell locations-hero__shell">
-            <div className="locations-hero__panel">
-              <h1 id="locations-title">{title}</h1>
-              <p>{hero.lede}</p>
-              <Link href={hero.action.href} className="locations-hero__action">
-                {hero.action.label}
+          <div className="locations-shell">
+            <div className="locations-hero__content">
+              <span className="locations-hero__rule" aria-hidden="true" />
+              <h1 id="locations-title">{page.title}</h1>
+              <p>{page.lede}</p>
+              <Link href="#units" className="locations-hero__action">
+                View our units
                 <span aria-hidden="true">→</span>
               </Link>
             </div>
@@ -104,19 +103,27 @@ export default function LocationsPageView({ title }: LocationsPageProps) {
         aria-labelledby="locations-footprint-title"
       >
         <div className="locations-shell locations-intro__grid">
-          <h2 id="locations-footprint-title">{intro.heading}</h2>
+          <h2 id="locations-footprint-title">{overviewTitle}</h2>
           <div className="locations-intro__copy">
-            <p>{intro.copy}</p>
+            {overviewParagraphs.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
           </div>
         </div>
         <div className="locations-shell">
-          <dl className="locations-stats" aria-label={intro.statsAriaLabel}>
-            {intro.stats.map((stat) => (
-              <div key={stat.label}>
-                <dt>{stat.label}</dt>
-                <dd>{stat.value}</dd>
-              </div>
-            ))}
+          <dl className="locations-stats" aria-label="Manufacturing footprint summary">
+            <div>
+              <dt>Specialised Units in Uttar Pradesh</dt>
+              <dd>4</dd>
+            </div>
+            <div>
+              <dt>Industrial Hubs (Ghaziabad, Greater Noida, Dadri)</dt>
+              <dd>3</dd>
+            </div>
+            <div>
+              <dt>Established Manufacturing Legacy</dt>
+              <dd>1966</dd>
+            </div>
           </dl>
         </div>
       </section>
@@ -124,55 +131,100 @@ export default function LocationsPageView({ title }: LocationsPageProps) {
       <section className="locations-units" id="units" aria-labelledby="locations-units-title">
         <div className="locations-shell">
           <div className="locations-units__head">
-            <h2 id="locations-units-title">{units.heading}</h2>
-            <p>{units.description}</p>
+            <h2 id="locations-units-title">{unitsSection.title}</h2>
+            <p>{page.lede}</p>
           </div>
 
           <div className="locations-unit-list">
-            {units.items.map((unit, index) => (
-              <article
-                key={unit.name}
-                className={`locations-unit${index % 2 === 1 ? " locations-unit--reverse" : ""}`}
-              >
-                <div className="locations-unit__media">
-                  <Image
-                    src={unit.image.src}
-                    alt={unit.image.alt}
-                    fill
-                    sizes="(max-width: 980px) 100vw, 46vw"
-                  />
-                </div>
-                <div className="locations-unit__content">
-                  <span className="locations-unit__number">
-                    {unit.number}
-                  </span>
-                  <h3>{unit.name}</h3>
-                  <p className="locations-unit__address">{unit.address}</p>
-                  <a
-                    className="locations-unit__map"
-                    href={mapsHref(unit.address)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`Open ${unit.name} in maps`}
-                  >
-                    {units.mapLabel}
-                    <span aria-hidden="true">↗</span>
-                  </a>
-                </div>
-              </article>
-            ))}
+            {unitsItems.map((unit, index) => {
+              const unitName = unit.label;
+              const unitAddress = unit.detail ?? "";
+
+              const numberMatch = unitName.match(/Unit\s*(\d+)/i);
+              const unitNumber = numberMatch ? numberMatch[1] : String(index + 1);
+
+              const unitImageMap: Record<string, { src: string; alt: string }> = {
+                "Unit 1 - Corporate Office": {
+                  src: "/unit/Unit1.png",
+                  alt: "Prem Industries Unit 1 corporate office in Ghaziabad",
+                },
+                "Unit 2": {
+                  src: "/unit/Unit-2.jpg.jpeg",
+                  alt: "Prem Industries Unit 2 facility in Ghaziabad",
+                },
+                "Unit 3": {
+                  src: "/unit/Unit3.png",
+                  alt: "Prem Industries Unit 3 facility in Greater Noida",
+                },
+                "Unit 4": {
+                  src: "/unit/Unit4.png",
+                  alt: "Prem Industries Unit 4 facility in Dadri",
+                },
+              };
+
+              const unitImage = unitImageMap[unitName] || {
+                src: "/unit/Unit1.png",
+                alt: "Prem Industries facility",
+              };
+
+              return (
+                <article
+                  key={unitName}
+                  className={`locations-unit${index % 2 === 1 ? " locations-unit--reverse" : ""}`}
+                >
+                  <div className="locations-unit__media">
+                    <Image
+                      src={unitImage.src}
+                      alt={unitImage.alt}
+                      fill
+                      sizes="(max-width: 980px) 100vw, 46vw"
+                    />
+                  </div>
+                  <div className="locations-unit__content">
+                    <span className="locations-unit__number">
+                      {unitNumber}
+                    </span>
+                    <h3>{unitName}</h3>
+                    <p className="locations-unit__address">{unitAddress}</p>
+                    <a
+                      className="locations-unit__map"
+                      href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(unitAddress)}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Open ${unitName} in maps`}
+                    >
+                      Open in maps
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </article>
+              );
+            })}
           </div>
         </div>
       </section>
 
-      <section className="locations-context" aria-labelledby="locations-context-title">
+      <section
+        className="locations-context"
+        aria-labelledby="locations-infrastructure-title"
+      >
         <div className="locations-shell locations-context__grid">
           <div>
-            <h2 id="locations-context-title">{context.heading}</h2>
-            <p>{context.copy}</p>
+            <h2 id="locations-infrastructure-title">
+              Advanced Manufacturing Infrastructure
+            </h2>
+            <p>
+              Prem Industries&apos; manufacturing infrastructure comprises four specialised
+              units across three Uttar Pradesh locations, supported by advanced technology,
+              in-house tooling and quality systems established since 1966. Our facilities
+              support packaging solutions and sheet metal components for B2B and OEM customers.
+            </p>
           </div>
-          <Link href={context.link.href} className="locations-context__action">
-            {context.link.label}
+          <Link
+            href="/infrastructure"
+            className="locations-context__action"
+          >
+            See our infrastructure
             <span aria-hidden="true">→</span>
           </Link>
         </div>

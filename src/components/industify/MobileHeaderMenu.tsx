@@ -49,9 +49,13 @@ function hasActiveChild(children: NavChild[] | undefined, currentPath: string) {
   if (!children) return false;
   return children.some((child) => {
     if (child.kind === "group") {
-      return child.links.some(
-        (entry) => !entry.external && normalizePath(entry.href) === currentPath,
-      );
+      if (child.links.some((entry) => entry.kind !== "text" && !entry.external && normalizePath(entry.href) === currentPath)) {
+        return true;
+      }
+      if (Array.isArray(child.subGroups) && child.subGroups.some((sg) => sg.links.some((entry) => entry.kind !== "text" && !entry.external && normalizePath(entry.href) === currentPath))) {
+        return true;
+      }
+      return false;
     }
     return !child.external && normalizePath(child.href) === currentPath;
   });
@@ -124,27 +128,79 @@ function MobileSubmenu({
         if (item.kind === "group") {
           return (
             <li key={`mobile-group-${item.heading}-${index}`} className="pm-mobile-group">
-              <NavAnchor
-                item={{ label: item.heading, href: item.href }}
-                className="pm-mobile-group-heading"
-                onClick={onNavigate}
-              />
-              <ul className="pm-mobile-group-links">
-                {item.links.map((entry, linkIndex) => {
-                  const active =
-                    !entry.external && normalizePath(entry.href) === currentPath;
-                  return (
-                    <li key={`mobile-link-${entry.label}-${entry.href}-${linkIndex}`}>
-                      <NavAnchor
-                        item={entry}
-                        onClick={onNavigate}
-                        ariaCurrent={active ? "page" : undefined}
-                        className={`pm-mobile-sublink${active ? " is-active" : ""}`}
-                      />
+              {item.textOnly ? (
+                <span className="pm-mobile-group-heading">{item.heading}</span>
+              ) : (
+                <NavAnchor
+                  item={{ label: item.heading, href: item.href }}
+                  className="pm-mobile-group-heading"
+                  onClick={onNavigate}
+                />
+              )}
+              {Array.isArray(item.subGroups) && item.subGroups.length > 0 ? (
+                <ul className="pm-mobile-subgroups">
+                  {item.subGroups.map((subGroup, subIndex) => (
+                    <li key={`mobile-subgroup-${subGroup.heading}-${subIndex}`} className="pm-mobile-subgroup">
+                      {subGroup.textOnly ? (
+                        <span className="pm-mobile-subgroup-heading">{subGroup.heading}</span>
+                      ) : (
+                        <NavAnchor
+                          item={{ label: subGroup.heading, href: subGroup.href }}
+                          className="pm-mobile-subgroup-heading"
+                          onClick={onNavigate}
+                        />
+                      )}
+                      <ul className="pm-mobile-subgroup-links">
+                        {subGroup.links.map((entry, linkIndex) => {
+                          if (entry.kind === "text") {
+                            return (
+                              <li key={`mobile-subtext-${entry.label}-${linkIndex}`}>
+                                <span className="pm-mobile-sublink">{entry.label}</span>
+                              </li>
+                            );
+                          }
+                          const active =
+                            !entry.external && normalizePath(entry.href) === currentPath;
+                          return (
+                            <li key={`mobile-sublink-${entry.label}-${entry.href}-${linkIndex}`}>
+                              <NavAnchor
+                                item={entry}
+                                onClick={onNavigate}
+                                ariaCurrent={active ? "page" : undefined}
+                                className={`pm-mobile-sublink${active ? " is-active" : ""}`}
+                              />
+                            </li>
+                          );
+                        })}
+                      </ul>
                     </li>
-                  );
-                })}
-              </ul>
+                  ))}
+                </ul>
+              ) : (
+                <ul className="pm-mobile-group-links">
+                  {item.links.map((entry, linkIndex) => {
+                    if (entry.kind === "text") {
+                      return (
+                        <li key={`mobile-text-${entry.label}-${linkIndex}`}>
+                          <span className="pm-mobile-sublink">{entry.label}</span>
+                        </li>
+                      );
+                    }
+                    const active =
+                      !entry.external && normalizePath(entry.href) === currentPath;
+                    return (
+                      <li key={`mobile-link-${entry.label}-${entry.href}-${linkIndex}`}>
+                        <NavAnchor
+                          item={entry}
+                          onClick={onNavigate}
+                          ariaCurrent={active ? "page" : undefined}
+                          className={`pm-mobile-sublink${active ? " is-active" : ""}`}
+                        />
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
             </li>
           );
         }

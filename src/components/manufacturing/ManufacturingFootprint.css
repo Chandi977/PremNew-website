@@ -1,0 +1,193 @@
+/* ===== Manufacturing Footprint ===== */
+.manufacturing-footprint {
+  background: #fff;
+  color: #14254c;
+  overflow: hidden;
+}
+
+/* Explicitly remove all borders and outlines */
+.manufacturing-footprint *,
+.manufacturing-footprint *::before,
+.manufacturing-footprint *::after {
+  border-style: none !important;
+  outline-style: none !important;
+}
+
+/* Shell */
+.manufacturing-footprint > .oj-shell {
+  padding: 0;
+  max-width: 100%;
+}
+
+/* ===== Header - NO lines whatsoever ===== */
+.footprint-header {
+  padding: clamp(2rem, 4vw, 3rem) 0 clamp(1.5rem, 3vw, 2rem);
+  text-align: left;
+}
+
+.footprint-title {
+  font-family: "Rubik", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(2.15rem, 3.65vw, 3.6rem);
+  letter-spacing: -0.035em;
+  line-height: 1.04;
+  color: #14254c;
+  margin: 0 0 0.5rem !important;
+  /* CRITICAL: No underline, no border, no decoration */
+  text-decoration: none !important;
+  border: none !important;
+}
+
+/* Lede paragraph */
+.footprint-lede {
+  font-family: "Open Sans", system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.72;
+  color: #53545a;
+  margin: 0 !important;
+  /* No bottom border line */
+  padding-bottom: 0 !important;
+}
+
+/* ===== Main Grid ===== */
+.footprint-main-grid {
+  display: grid;
+  gap: 0;
+}
+
+/* Desktop: image 55% left, content 45% right */
+@media (min-width: 1025px) {
+  .footprint-main-grid {
+    grid-template-columns: 55% 45%;
+    align-items: start;
+  }
+}
+
+/* Mobile: stack image above content */
+@media (max-width: 1024px) {
+  .footprint-main-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Image Column ===== */
+.footprint-image-column {
+  /* No background, no borders */
+  background: transparent;
+}
+
+.footprint-hero-image {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.footprint-hero-img {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+  object-position: center;
+  /* No border, no radius, no shadow */
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* ===== Content Column ===== */
+.footprint-content-column {
+  background: transparent;
+  padding: 0;
+}
+
+/* ===== Stats - DEFINITION LIST, NO LINES ===== */
+.footprint-stats {
+  padding: 0;
+  margin: 0;
+}
+
+.footprint-stat-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none !important;
+}
+
+/* Stat term - the label (e.g., "Established") */
+.footprint-stat-term {
+  font-family: "Rubik", system-ui, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #53545a;
+  margin: 0 !important;
+  padding: 0 !important;
+  /* NO underline, NO border */
+  text-decoration: none !important;
+}
+
+/* Stat detail - the value + description */
+.footprint-stat-detail {
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Stat value - the number (e.g., "1966") */
+.footprint-stat-value {
+  font-family: "Rubik", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.85rem, 2.6vw, 2.5rem);
+  line-height: 1;
+  color: #14254c;
+  white-space: nowrap;
+  margin: 0 !important;
+  padding: 0 !important;
+  /* NO bottom border line */
+  border-bottom: none !important;
+}
+
+/* Stat extra/description */
+.footprint-stat-extra {
+  font-family: "Open Sans", system-ui, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1;
+  color: #53545a;
+  margin: 0 !important;
+  padding: 0 !important;
+  white-space: nowrap;
+}
+
+/* ===== Footer/Text Section ===== */
+.footprint-footer {
+  padding: clamp(1.5rem, 3vw, 2rem) 0;
+  margin: 0;
+  background: transparent;
+}
+
+.footprint-footer-copy {
+  font-family: "Open Sans", system-ui, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #53545a;
+  margin: 0 !important;
+  padding: 0 !important;
+  /* No decorative line */
+}
+
+/* ===== Reduced Motion ===== */
+@media (prefers-reduced-motion: reduce) {
+  .manufacturing-footprint *,
+  .manufacturing-footprint *::before,
+  .manufacturing-footprint *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

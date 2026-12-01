@@ -187,19 +187,19 @@ export const manufacturingUnits: ManufacturingUnit[] = [
         alt: "Sheet metal components facility exterior at Prem Industries India Limited, Dadri",
       },
       {
-        src: "/img/sheet-about.jpg",
+        src: "/img/products/sheet-about.jpg",
         alt: "Sheet metal processing at Prem Industries India Limited",
       },
       {
-        src: "/img/sheet-press.jpg",
+        src: "/img/products/sheet-press.jpg",
         alt: "Press shop at Prem Industries India Limited",
       },
       {
-        src: "/img/sheet-weld.jpg",
+        src: "/img/products/sheet-weld.jpg",
         alt: "Weld shop at Prem Industries India Limited",
       },
       {
-        src: "/img/sheet-tool.jpg",
+        src: "/img/products/sheet-tool.jpg",
         alt: "In-house tool room at Prem Industries India Limited",
       },
     ],
@@ -242,7 +242,7 @@ export const technologySlides: TechnologySlide[] = [
     title: "Steel Processing",
     description:
       "Steel coil processing and cut-to-length operations for fabrication and press shop supply.",
-    src: "/img/sheet-infra-1.jpg",
+    src: "/img/products/sheet-infra-1.jpg",
     alt: "Steel processing at Prem Industries India Limited",
   },
   {
@@ -250,7 +250,7 @@ export const technologySlides: TechnologySlide[] = [
     title: "Press Shop",
     description:
       "Industrial pressing infrastructure supporting precision sheet metal component manufacturing.",
-    src: "/img/sheet-press.jpg",
+    src: "/img/products/sheet-press.jpg",
     alt: "Press shop at Prem Industries India Limited",
   },
   {
@@ -258,7 +258,7 @@ export const technologySlides: TechnologySlide[] = [
     title: "Weld Shop",
     description:
       "MIG, TIG, ARC and spot welding capabilities for industrial components.",
-    src: "/img/sheet-weld.jpg",
+    src: "/img/products/sheet-weld.jpg",
     alt: "Weld shop at Prem Industries India Limited",
   },
   {
@@ -266,7 +266,7 @@ export const technologySlides: TechnologySlide[] = [
     title: "In-house Tool Room",
     description:
       "Milling, drilling, grinding and tooling maintenance infrastructure.",
-    src: "/img/sheet-tool.jpg",
+    src: "/img/products/sheet-tool.jpg",
     alt: "In-house tool room at Prem Industries India Limited",
   },
 ];
@@ -337,7 +337,7 @@ export const manufacturingLocations: LocationItem[] = [
 export const infrastructureGallery: GalleryItem[] = [
   {
     id: "gallery-01",
-    src: "/sheetmetal/infrastructure/bg.jpg",
+    src: "/sheetmetal/best.jpg",
     alt: "Aerial view of Prem Industries manufacturing facility",
     category: "Factory exterior",
   },
@@ -361,37 +361,37 @@ export const infrastructureGallery: GalleryItem[] = [
   },
   {
     id: "gallery-05",
-    src: "/img/sheet-fabrication.jpg",
+    src: "/img/products/sheet-fabrication.jpg",
     alt: "Sheet metal fabrication production line",
     category: "Production floor",
   },
   {
     id: "gallery-06",
-    src: "/img/products/flexible-laminates-pouches.jpg",
+    src: "/sheetmetal/infrastructure/4.jpg",
     alt: "Flexible packaging machinery at Prem Industries India Limited",
     category: "Packaging machinery",
   },
   {
     id: "gallery-07",
-    src: "/img/products/corrugated-boxes.jpg",
+    src: "/sheetmetal/infrastructure/5.jpg",
     alt: "Corrugated packaging machinery at Prem Industries India Limited",
     category: "Packaging machinery",
   },
   {
     id: "gallery-08",
-    src: "/img/sheet-press.jpg",
+    src: "/img/products/sheet-press.jpg",
     alt: "Press shop at Prem Industries India Limited",
     category: "Press shop",
   },
   {
     id: "gallery-09",
-    src: "/img/sheet-weld.jpg",
+    src: "/img/products/sheet-weld.jpg",
     alt: "Weld shop at Prem Industries India Limited",
     category: "Weld shop",
   },
   {
     id: "gallery-10",
-    src: "/img/sheet-tool.jpg",
+    src: "/img/products/sheet-tool.jpg",
     alt: "In-house tool room at Prem Industries India Limited",
     category: "Tool room",
   },

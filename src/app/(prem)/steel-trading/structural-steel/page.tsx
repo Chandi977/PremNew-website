@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { BusinessDetailPage } from "@/components/products/BusinessDetailPage";
+import { ProductDetailView } from "@/components/products/ProductDetailPage";
 import { getInfoPage, infoPageMetadata } from "@/lib/info-pages";
 
 const route = "/steel-trading/structural-steel" as const;
@@ -11,7 +11,7 @@ export default function StructuralSteelPage() {
   const page = getInfoPage(route);
 
   return (
-    <BusinessDetailPage
+    <ProductDetailView
       title={page.title}
       image={page.heroImage}
       imageAlt={page.heroImageAlt}
@@ -38,6 +38,7 @@ export default function StructuralSteelPage() {
         href: "/contact",
         linkLabel: "Contact Us",
       }}
+      relatedHeading="More in Steel Trading"
       related={[
         {
           label: "Steel Trading",

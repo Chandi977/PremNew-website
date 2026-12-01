@@ -58,33 +58,30 @@ const breadcrumbItems = [
 
 export default function ClientsPage() {
   return (
-    <div className="clients-page"
-      style={{
-        "--font-clients-display": rubik.variable,
-        "--font-clients-sans": openSans.variable,
-      } as React.CSSProperties}
-    >
-      <nav aria-label="Breadcrumb" className="clients-breadcrumb">
-        <ol>
-          {breadcrumbItems.map((crumb, index) => {
-            const isLast = index === breadcrumbItems.length - 1;
-            return (
-              <li key={crumb.label} className="clients-breadcrumb-item">
-                {isLast ? (
-                  <span aria-current="page">{crumb.label}</span>
-                ) : (
-                  <>
-                    <Link href={crumb.href}>{crumb.label}</Link>
-                    <span className="clients-breadcrumb-sep" aria-hidden="true">
-                      /
-                    </span>
-                  </>
-                )}
-              </li>
-            );
-          })}
-        </ol>
-      </nav>
+    <div className={`clients-page ${rubik.variable} ${openSans.variable}`}>
+      <div className="site-shell-tight">
+        <nav aria-label="Breadcrumb" className="clients-breadcrumb">
+          <ol>
+            {breadcrumbItems.map((crumb, index) => {
+              const isLast = index === breadcrumbItems.length - 1;
+              return (
+                <li key={crumb.label} className="clients-breadcrumb-item">
+                  {isLast ? (
+                    <span aria-current="page">{crumb.label}</span>
+                  ) : (
+                    <>
+                      <Link href={crumb.href}>{crumb.label}</Link>
+                      <span className="clients-breadcrumb-sep" aria-hidden="true">
+                        /
+                      </span>
+                    </>
+                  )}
+                </li>
+              );
+            })}
+          </ol>
+        </nav>
+      </div>
       <ClientsHero
         heroImage="/clients/banner.jpg"
         heroImageAlt="Business partners shaking hands"

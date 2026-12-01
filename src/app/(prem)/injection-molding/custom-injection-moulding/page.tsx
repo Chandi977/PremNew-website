@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { BusinessDetailPage } from "@/components/products/BusinessDetailPage";
+import { ProductDetailView } from "@/components/products/ProductDetailPage";
 import { infoPageMetadata } from "@/lib/info-pages";
 
 export const metadata: Metadata = infoPageMetadata(
@@ -9,7 +9,7 @@ export const metadata: Metadata = infoPageMetadata(
 
 export default function CustomInjectionMouldingPage() {
   return (
-    <BusinessDetailPage
+    <ProductDetailView
       title="Custom Injection Moulding"
       image="/injectionmolding/machine.png"
       imageAlt="Custom injection moulding at Prem Industries India Limited"
@@ -17,7 +17,10 @@ export default function CustomInjectionMouldingPage() {
         { label: "Home", href: "/" },
         { label: "Businesses", href: "/products" },
         { label: "Injection Moulding", href: "/injection-molding" },
-        { label: "Custom Injection Moulding", href: "/injection-molding/custom-injection-moulding" },
+        {
+          label: "Custom Injection Moulding",
+          href: "/injection-molding/custom-injection-moulding",
+        },
       ]}
       paragraphs={[
         "Prem Industries supports custom injection moulding programmes from concept to production. Our engineering team works with customers to develop moulds that meet dimensional, functional and manufacturability requirements.",
@@ -37,6 +40,7 @@ export default function CustomInjectionMouldingPage() {
         href: "/contact",
         linkLabel: "Contact Us",
       }}
+      relatedHeading="More in Injection Moulding"
       related={[
         {
           label: "Consumer Durable Components",

@@ -337,7 +337,6 @@ export default function HeroTwo() {
           --sm-card: #ffffff;
           --sm-sky: #d9e8fb;
           position: relative;
-          padding-bottom: 80px;
           background: linear-gradient(
             180deg,
             rgba(217, 232, 251, 0.9) 0%,
@@ -393,7 +392,7 @@ export default function HeroTwo() {
           display: flex;
           flex-direction: column;
           gap: 12px;
-          font-family: "Exo 2", sans-serif;
+          font-family: var(--font-sans);
         }
         .hero-eyebrow {
           font-size: 12px;
@@ -406,7 +405,7 @@ export default function HeroTwo() {
 
         .hero-text h1 {
           font-size: clamp(34px, 4.2vw, 58px);
-          font-family: var(--font-condensed);
+          font-family: var(--font-display);
           text-transform: uppercase;
           margin: 0;
           line-height: 1.05;
@@ -493,7 +492,7 @@ export default function HeroTwo() {
           margin: 0;
           color: var(--sm-ink);
           font-weight: 700;
-          font-family: "Exo 2", sans-serif;
+          font-family: var(--font-sans);
           padding: 0 20px;
         }
 
@@ -578,7 +577,7 @@ export default function HeroTwo() {
           font-size: clamp(22px, 3vw, 34px);
           margin: 0 0 12px;
           color: var(--sm-ink);
-          font-family: var(--font-condensed);
+          font-family: var(--font-display);
           text-transform: uppercase;
         }
 
@@ -665,7 +664,7 @@ export default function HeroTwo() {
           margin: 0;
           font-size: 16px;
           color: var(--sm-ink);
-          font-family: "Exo 2", sans-serif;
+          font-family: var(--font-sans);
           font-weight: 700;
         }
 
@@ -710,7 +709,7 @@ export default function HeroTwo() {
         .coverage-text h2 {
           font-size: clamp(26px, 3.5vw, 40px);
           margin: 0 0 16px;
-          font-family: var(--font-condensed);
+          font-family: var(--font-display);
           text-transform: uppercase;
         }
 

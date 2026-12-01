@@ -20,13 +20,24 @@ const indexNavItem = (item: NavItem): SiteSearchItem[] => {
 
   const children = item.children.flatMap<SiteSearchItem>((child) => {
     if (child.kind === "group") {
-      return child.links.map((entry) => ({
-        label: entry.label,
-        href: entry.href,
-        external: entry.external,
-        category: child.heading,
-        keywords: `${child.heading} ${entry.label}`,
-      }));
+      return child.links.map((entry) => {
+        if (entry.kind === "text") {
+          return {
+            label: entry.label,
+            href: entry.label,
+            external: false,
+            category: child.heading,
+            keywords: `${child.heading} ${entry.label}`,
+          };
+        }
+        return {
+          label: entry.label,
+          href: entry.href,
+          external: entry.external,
+          category: child.heading,
+          keywords: `${child.heading} ${entry.label}`,
+        };
+      });
     }
 
     return [

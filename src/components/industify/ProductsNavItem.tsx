@@ -117,17 +117,57 @@ export function ProductsNavItem({ item }: { item: NavItem }) {
 
         {groups.map((group, index) => (
           <li className="product-group" key={`group-${group.heading}-${index}`}>
-            <NavAnchor
-              item={{ label: group.heading, href: group.href }}
-              className="menu-heading"
-            />
-            <ul>
-              {group.links.map((link, linkIndex) => (
-                <li key={`grouplink-${link.label}-${link.href}-${linkIndex}`}>
-                  <NavAnchor item={link} />
-                </li>
-              ))}
-            </ul>
+            {group.textOnly ? (
+              <span className="menu-heading menu-heading--text">{group.heading}</span>
+            ) : (
+              <NavAnchor
+                item={{ label: group.heading, href: group.href }}
+                className="menu-heading"
+              />
+            )}
+            {Array.isArray(group.subGroups) && group.subGroups.length > 0 ? (
+              <>
+                <ul className="sub-group-list">
+                  {group.subGroups.map((subGroup, subIndex) => (
+                    <li key={`subgroup-${subGroup.heading}-${subIndex}`}>
+                      {subGroup.textOnly ? (
+                        <span className="sub-menu-heading sub-menu-heading--text">
+                          {subGroup.heading}
+                        </span>
+                      ) : (
+                        <NavAnchor
+                          item={{ label: subGroup.heading, href: subGroup.href }}
+                          className="sub-menu-heading"
+                        />
+                      )}
+                      <ul>
+                        {subGroup.links.map((link, linkIndex) => (
+                          <li key={`subgrouplink-${link.label}-${linkIndex}`}>
+                            {link.kind === "text" ? (
+                              <span className="sub-group-text">{link.label}</span>
+                            ) : (
+                              <NavAnchor item={link} />
+                            )}
+                          </li>
+                        ))}
+                      </ul>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ) : (
+              <ul>
+                {group.links.map((link, linkIndex) => (
+                  <li key={`grouplink-${link.label}-${linkIndex}`}>
+                    {link.kind === "text" ? (
+                      <span className="sub-group-text">{link.label}</span>
+                    ) : (
+                      <NavAnchor item={link} />
+                    )}
+                  </li>
+                ))}
+              </ul>
+            )}
             {group.readMore && (
               <div className="product-group-readmore">
                 {group.readMore.startsWith("http") ? (

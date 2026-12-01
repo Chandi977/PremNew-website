@@ -2,8 +2,15 @@
   overflow-x: clip;
   background: #ffffff;
   color: var(--color-brand-navy);
-  --font-display: var(--font-loc-display, var(--font-display));
-  --font-sans: var(--font-loc-sans, var(--font-sans));
+  --color-brand-navy: #14254c;
+  --color-brand-navy-deep: #001041;
+  --color-brand-red: #d4141a;
+  --color-brand-slate: #53545a;
+  --color-brand-surface: #f6f8fc;
+  --color-brand-border: #d9e1f0;
+  --color-brand-white: #ffffff;
+  --font-display: var(--font-loc-display, "Rubik", Arial, sans-serif);
+  --font-sans: var(--font-loc-sans, "Open Sans", Arial, sans-serif);
   font-family: var(--font-sans);
 }
 
@@ -49,7 +56,7 @@
 
 /* ===== Breadcrumb ===== */
 .locations-breadcrumb {
-  padding-block: 20px 0;
+  padding-block: 20px 16px;
 }
 
 .locations-breadcrumb ol {
@@ -104,7 +111,9 @@
 .locations-hero {
   position: relative;
   isolation: isolate;
-  min-height: clamp(500px, 48vw, 640px);
+  min-height: clamp(460px, 44vw, 580px);
+  display: flex;
+  align-items: center;
   overflow: hidden;
   background: var(--color-brand-navy-deep);
   color: var(--color-brand-white);
@@ -122,46 +131,46 @@
   z-index: 1;
   background: linear-gradient(
     90deg,
-    rgba(0, 16, 65, 0.85),
-    rgba(0, 16, 65, 0.52) 50%,
-    rgba(0, 16, 65, 0.15) 85%
+    rgba(0, 16, 65, 0.94) 0%,
+    rgba(0, 16, 65, 0.84) 48%,
+    rgba(0, 16, 65, 0.32) 100%
   );
 }
 
 .locations-hero__inner {
-  display: flex;
-  align-items: center;
-  min-height: inherit;
-  padding-block: clamp(40px, 5vw, 80px);
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding-block: clamp(48px, 6vw, 84px);
 }
 
-.locations-hero__shell {
-  display: flex;
-  justify-content: flex-end;
+.locations-hero__content {
+  max-width: 680px;
 }
 
-.locations-hero__panel {
-  width: min(100%, 620px);
-  padding: clamp(32px, 4vw, 56px);
-  background: var(--color-brand-navy-deep);
-  clip-path: polygon(34px 0, 100% 0, 100% 100%, 0 100%);
+.locations-hero__rule {
+  display: inline-block;
+  width: 34px;
+  height: 4px;
+  background: var(--color-brand-red);
+  margin-bottom: 18px;
 }
 
 .locations-hero h1 {
   color: var(--color-brand-white);
-  font-size: clamp(2.5rem, 5vw, 3.8rem);
+  font-size: clamp(2.15rem, 3.8vw, 3.25rem);
   font-weight: 700;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.035em;
   line-height: 1.1;
   text-wrap: balance;
   margin-bottom: 18px;
 }
 
-.locations-hero__panel > p {
-  max-width: 32rem;
-  margin-top: 20px;
-  color: rgba(255, 255, 255, 0.92);
-  font-size: clamp(1rem, 1.1vw, 1.25rem);
+.locations-hero__content > p {
+  max-width: 58ch;
+  margin-top: 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: clamp(1rem, 1.15vw, 1.125rem);
   line-height: 1.72;
 }
 
@@ -172,19 +181,29 @@
   justify-content: center;
   gap: 10px;
   min-height: 48px;
-  padding: 13px 22px;
-  border: 1px solid var(--color-brand-navy);
+  padding: 13px 24px;
+  border: 1px solid var(--color-brand-red);
   border-radius: 2px;
   font-size: 14px;
   font-weight: 700;
   text-decoration: none;
-  background: var(--color-brand-navy);
+  background: var(--color-brand-red);
   color: #ffffff;
   font-family: var(--font-sans);
   margin-top: 28px;
+  transition: background-color 180ms ease, border-color 180ms ease;
 }
 
-.locations-hero__action:hover,
+.locations-hero__action:hover {
+  background: #b01015;
+  border-color: #b01015;
+}
+
+.locations-context__action {
+  background: var(--color-brand-navy);
+  border-color: var(--color-brand-navy);
+}
+
 .locations-context__action:hover {
   background: var(--color-brand-navy-deep);
   border-color: var(--color-brand-navy-deep);
@@ -222,6 +241,10 @@
   line-height: 1.72;
 }
 
+.locations-intro__copy p + p {
+  margin-top: 14px;
+}
+
 .locations-stats {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -233,11 +256,16 @@
   display: flex;
   flex-direction: column;
   min-width: 0;
-  padding: 28px 28px 0 0;
+  padding: 28px 28px 0;
   border-right: 1px solid var(--color-brand-border);
 }
 
+.locations-stats > div:first-child {
+  padding-left: 0;
+}
+
 .locations-stats > div:last-child {
+  padding-right: 0;
   border-right: 0;
 }
 
@@ -311,7 +339,8 @@
 
 .locations-unit__media {
   position: relative;
-  min-height: clamp(260px, 22vw, 340px);
+  width: 100%;
+  min-width: 0;
   aspect-ratio: 5 / 3;
   overflow: hidden;
   background: var(--color-brand-border);
@@ -401,16 +430,15 @@
   }
 
   .locations-hero {
-    min-height: 480px;
+    min-height: 420px;
+  }
+
+  .locations-hero__scrim {
+    background: rgba(0, 16, 65, 0.82);
   }
 
   .locations-hero__inner {
-    padding-block: 40px;
-  }
-
-  .locations-hero__panel {
-    padding: 30px 24px;
-    clip-path: none;
+    padding-block: 44px;
   }
 
   .locations-stats {
@@ -449,7 +477,7 @@
   display: grid;
   grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
   gap: clamp(40px, 6vw, 80px);
-  align-items: start;
+  align-items: center;
 }
 
 .locations-context h2 {
@@ -467,6 +495,7 @@
 
 .locations-context__action {
   justify-self: end;
+  margin-top: 0;
   border: 1px solid rgba(255, 255, 255, 0.64);
 }
 
