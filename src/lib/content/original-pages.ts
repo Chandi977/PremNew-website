@@ -8364,6 +8364,41 @@ export const originalPages: Record<string, OriginalPage> = {
     title: "Cooler Components | Prem Industries",
     description: "We manufacture cooler bodies, front grills, louvers, water tank housings, blower and fan assemblies, motor mounts, structural frames, plastic ducts, and assembly-ready sub-components.",
   },
+  "/products/industrial-plastic-pallets": {
+    html: "",
+    title: "Industrial Plastic Pallets | Prem Industries",
+    description: "Heavy-duty, hygienic, rackable, and nestable injection-moulded plastic pallets manufactured by Prem Industries for automated warehousing and export logistics.",
+  },
+  "/products/industrial-plastic-crates": {
+    html: "",
+    title: "Industrial Plastic Crates | Prem Industries",
+    description: "Solid-wall, perforated, Euro-standard, and collapsible industrial plastic crates engineered by Prem Industries for automotive, retail, FMCG, and cold-chain handling.",
+  },
+  "/products/modular-part-bins": {
+    html: "",
+    title: "Modular Part Bins | Prem Industries",
+    description: "Open-front stackable and louvre-mounted modular plastic part bins by Prem Industries for assembly lines, spare parts storage, and MRO inventory.",
+  },
+  "/products/attached-lid-tote-bins": {
+    html: "",
+    title: "Attached-Lid Tote Bins | Prem Industries",
+    description: "Tamper-evident stack-and-nest attached-lid plastic tote bins manufactured by Prem Industries for e-commerce fulfillment, pharma, and retail distribution.",
+  },
+  "/products/precision-plastic-spools": {
+    html: "",
+    title: "Precision Plastic Spools | Prem Industries",
+    description: "High-concentricity injection-moulded plastic spools, bobbins, and reels by Prem Industries for wire, cable, welding wire, optical fibre, and textile winding.",
+  },
+  "/products/colour-coated-steel-ppgi-ppgl": {
+    html: "",
+    title: "Colour-Coated Steel (PPGI / PPGL) | Prem Industries",
+    description: "Pre-painted galvanized (PPGI) and pre-painted galvalume (PPGL) steel coils and sheets supplied by Prem Industries for roofing, cladding, appliances, and enclosures.",
+  },
+  "/products/galvalume-stainless-steel": {
+    html: "",
+    title: "Galvalume & Stainless Steel | Prem Industries",
+    description: "Aluminium-zinc coated Galvalume and industrial stainless steel coils, sheets, and processed sections supplied by Prem Industries for corrosion-resistant fabrication.",
+  },
 };
 
 export function getOriginalPage(route: string): OriginalPage | undefined {

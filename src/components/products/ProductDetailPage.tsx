@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import catalog from "@/lib/content/product-catalog.json";
 import { pdfCopy } from "@/lib/pdf-copy";
 
+import { ProductMotionObserver } from "./ProductMotionObserver";
 import "./product-detail.css";
 
 function CheckIcon() {
@@ -31,7 +32,8 @@ function CheckIcon() {
 
 export interface ProductDetailViewProps {
   title: string;
-  image: string;
+  heroSummary?: string;
+  image?: string;
   imageAlt?: string;
   breadcrumbs: Array<{ label: string; href: string }>;
   paragraphs: string[];
@@ -48,8 +50,23 @@ export interface ProductDetailViewProps {
   isGraphicBanner?: boolean;
 }
 
+function getHeroSummary(heroSummary?: string, paragraphs: string[] = []): string {
+  const source = (heroSummary?.trim() || paragraphs[0]?.trim() || "").replace(/\s+/g, " ");
+  if (!source) return "";
+  if (source.length <= 220) return source;
+  const sentences = source.match(/[^.!?]+[.!?]+/g);
+  if (sentences && sentences[0]) {
+    const first = sentences[0].trim();
+    if (first.length <= 220) return first;
+  }
+  const clipped = source.slice(0, 217);
+  const lastSpace = clipped.lastIndexOf(" ");
+  return `${lastSpace > 120 ? clipped.slice(0, lastSpace) : clipped}...`;
+}
+
 export function ProductDetailView({
   title,
+  heroSummary,
   image,
   imageAlt,
   breadcrumbs,
@@ -66,6 +83,9 @@ export function ProductDetailView({
       paragraph.trim().length > 0 &&
       list.findIndex((item) => item.trim() === paragraph.trim()) === index,
   );
+  const summaryText = getHeroSummary(heroSummary, cleanParagraphs);
+  const divisionLabel =
+    breadcrumbs.length >= 3 ? breadcrumbs[breadcrumbs.length - 2]?.label : undefined;
 
   return (
     <div className="industify-next-body">
@@ -74,20 +94,22 @@ export function ProductDetailView({
           isGraphicBanner ? "pm-product-hero--banner" : "pm-product-hero--photo"
         }`}
       >
-        <div className="pm-product-hero-media">
-          <Image
-            src={image}
-            alt={imageAlt ?? title}
-            fill
-            priority
-            sizes="100vw"
-            className={`pm-product-hero-img ${
-              isGraphicBanner
-                ? "pm-product-hero-img--banner"
-                : "pm-product-hero-img--photo"
-            }`}
-          />
-        </div>
+        {image && (
+          <div className="pm-product-hero-media">
+            <Image
+              src={image}
+              alt={imageAlt ?? title}
+              fill
+              priority
+              sizes="100vw"
+              className={`pm-product-hero-img ${
+                isGraphicBanner
+                  ? "pm-product-hero-img--banner"
+                  : "pm-product-hero-img--photo"
+              }`}
+            />
+          </div>
+        )}
 
         <div className="container pm-product-hero-inner">
           <nav className="pm-product-breadcrumbs" aria-label="Breadcrumb">
@@ -121,17 +143,26 @@ export function ProductDetailView({
           </nav>
 
           <div className="pm-product-hero-title-wrap">
+            {divisionLabel && (
+              <span className="pm-product-hero-eyebrow">{divisionLabel}</span>
+            )}
             <h1 className="pm-product-hero-title">{title}</h1>
+            <span className="pm-product-hero-rule" aria-hidden="true" />
+            {summaryText && (
+              <p className="pm-product-hero-summary">{summaryText}</p>
+            )}
           </div>
         </div>
       </header>
+
+      <ProductMotionObserver />
 
       <div className="industify_fn_sidebarpage pm-product-sidebarpage">
         <div className="container">
           <div className="s_inner">
             <div className="industify_fn_leftsidebar">
               <div className="industify_fn_service_single">
-                <div className="desc_holder">
+                <div className="desc_holder pm-reveal">
                   {cleanParagraphs.map((paragraph, index) => (
                     <p
                       key={paragraph}
@@ -143,7 +174,7 @@ export function ProductDetailView({
                 </div>
 
                 {features.length > 0 && (
-                  <div className="fn_cs_check_list">
+                  <div className="fn_cs_check_list pm-reveal">
                     <h3>{featuresHeading}</h3>
                     <div className="list">
                       <ul>
@@ -160,7 +191,7 @@ export function ProductDetailView({
                   </div>
                 )}
 
-                <div className="fn_cs_call_to_action corner">
+                <div className="fn_cs_call_to_action corner pm-reveal">
                   <div className="container">
                     <div className="cta_holder">
                       <div className="title_holder">
@@ -183,7 +214,7 @@ export function ProductDetailView({
 
             <div className="industify_fn_rightsidebar">
               {related.length > 0 && (
-                <div className="service_list_as_function">
+                <div className="service_list_as_function pm-reveal">
                   <div className="title">
                     <h3>{relatedHeading}</h3>
                   </div>
@@ -199,7 +230,7 @@ export function ProductDetailView({
                 </div>
               )}
 
-              <div className="industify_fn_sidebar">
+              <div className="industify_fn_sidebar pm-reveal">
                 <div className="industify_fn_sidebar_in">
                   <div className="widget_block">
                     <div className="industify_fn_widget_estimate">
@@ -241,7 +272,7 @@ export function ProductDetailPage({ slug }: { slug: string }) {
     (entry) => entry.slug === product.category,
   );
   const categoryName = category?.name ?? "Products";
-  const isGraphicBanner = product.category === "prempackaging";
+  const isGraphicBanner = false;
 
   const related = catalog.products
     .filter(
@@ -257,6 +288,7 @@ export function ProductDetailPage({ slug }: { slug: string }) {
   return (
     <ProductDetailView
       title={product.name}
+      heroSummary={product.short}
       image={product.image}
       imageAlt={product.name}
       breadcrumbs={[

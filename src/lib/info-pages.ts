@@ -479,7 +479,7 @@ export const infoPages = {
       "construction steel supplier",
       "infrastructure steel Delhi NCR",
     ],
-    heroImage: "/home/sector-steelsector.jpg",
+    heroImage: "/Products/Navbar/Steel Profiles in a Polished Warehouse.png",
     heroImageAlt: "Structural steel products at Prem Industries India Limited",
     sections: [
       {
@@ -517,7 +517,7 @@ export const infoPages = {
       "engineering steel supplier",
       "MS bar trader Delhi NCR",
     ],
-    heroImage: "/home/sector-steelsector.jpg",
+    heroImage: "/Products/Navbar/Industrial Steel Bar Showcase.png",
     heroImageAlt: "Bars and flats steel products at Prem Industries India Limited",
     sections: [
       {
@@ -556,7 +556,7 @@ export const infoPages = {
       "steel sheets plates India",
       "appliance steel sheet supplier",
     ],
-    heroImage: "/home/sector-steelsector.jpg",
+    heroImage: "/Products/Navbar/Industrial Metal Sheets Display.png",
     heroImageAlt: "Plates and sheets steel products at Prem Industries India Limited",
     sections: [
       {
@@ -596,7 +596,7 @@ export const infoPages = {
       "mechanical steel tube supplier",
       "hollow section trader Delhi NCR",
     ],
-    heroImage: "/home/sector-steelsector.jpg",
+    heroImage: "/Products/Navbar/Industrial Steel Pipe Bundles.png",
     heroImageAlt: "Pipes and hollow sections steel products at Prem Industries India Limited",
     sections: [
       {
@@ -633,7 +633,7 @@ export const infoPages = {
       "slit coils supplier",
       "GP HR coil trader",
     ],
-    heroImage: "/sheetmetal/slitting-1.jpg",
+    heroImage: "/Products/Navbar/Industrial Steel Coils and Sheets Showcase.png",
     heroImageAlt: "Coil slitting line at Prem Industries India Limited",
     sections: [
       {
@@ -801,7 +801,7 @@ export const infoPages = {
       "sheet metal fabrication Dadri",
       "industrial sheet metal components",
     ],
-    heroImage: "/sheetmetal/press-new.jpg",
+    heroImage: "/Products/Navbar/Precision Sheet Metal Showcase.png",
     heroImageAlt: "Sheet metal fabrication press shop at Prem Industries India Limited",
     sections: [
       {

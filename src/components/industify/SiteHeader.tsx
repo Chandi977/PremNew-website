@@ -6,17 +6,11 @@ import { Suspense } from "react";
 import { pdfCopy } from "@/lib/pdf-copy";
 import { siteUiCopy } from "@/lib/site-ui-copy";
 
+import { DesktopNavList } from "./DesktopNavList";
 import {
   MobileHeaderMenu,
   MobileLogoBarPlaceholder,
 } from "./MobileHeaderMenu";
-import { NavAnchor } from "./NavAnchor";
-import { ProductsNavItem } from "./ProductsNavItem";
-import {
-  industifyNav,
-  type NavChild,
-  type NavItem,
-} from "@/lib/navigation";
 import { SiteSearch } from "./SiteSearch";
 
 function TopPanel() {
@@ -44,74 +38,6 @@ function TopPanel() {
         </div>
       </div>
     </div>
-  );
-}
-
-function NavChildren({ items }: { items: NavChild[] }) {
-  return (
-    <>
-      {items.map((item, index) => {
-        if (item.kind === "group") {
-          return (
-            <li key={`group-${item.heading}-${index}`} className="product-group">
-              <p className="menu-heading">{item.heading}</p>
-              <ul>
-                {item.links.map((entry, linkIndex) => {
-                  if (entry.kind === "text") {
-                    return (
-                      <li key={`text-${entry.label}-${linkIndex}`}>
-                        {entry.label}
-                      </li>
-                    );
-                  }
-                  return (
-                    <li key={`link-${entry.label}-${entry.href}-${linkIndex}`}>
-                      <NavAnchor item={entry} />
-                    </li>
-                  );
-                })}
-              </ul>
-            </li>
-          );
-        }
-
-        return (
-          <li key={`link-${item.label}-${item.href}-${index}`}>
-            <NavAnchor item={item} />
-          </li>
-        );
-      })}
-    </>
-  );
-}
-
-function NavList({ className }: { className: string }) {
-  return (
-    <ul className={className}>
-      {industifyNav.map((item) => {
-        const classes = [
-          item.children ? "menu-item-has-children" : "",
-          item.className ?? "",
-        ]
-          .filter(Boolean)
-          .join(" ");
-
-        if (item.className === "products-nav-item" && item.children) {
-          return <ProductsNavItem key={`${item.label}-${item.href}`} item={item} />;
-        }
-
-        return (
-          <li key={`${item.label}-${item.href}`} className={classes || undefined}>
-            <a href={item.href}>{item.label}</a>
-            {item.children && (
-              <ul className={item.subMenuClassName ?? "sub-menu"}>
-                <NavChildren items={item.children} />
-              </ul>
-            )}
-          </li>
-        );
-      })}
-    </ul>
   );
 }
 
@@ -162,7 +88,9 @@ export function IndustifyHeader() {
             </Link>
           </div>
           <div className="menu_nav">
-            <NavList className="industify_fn_main_nav vert_nav" />
+            <Suspense fallback={<div className="industify_fn_main_nav vert_nav" />}>
+              <DesktopNavList className="industify_fn_main_nav vert_nav" />
+            </Suspense>
           </div>
           <div className="pm-desktop-search">
             <SiteSearch variant="desktop" />

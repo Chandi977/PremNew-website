@@ -11,6 +11,7 @@ import {
 } from "@/lib/pages/home";
 
 import { ArrowRightIcon } from "./ArrowRightIcon";
+import { HomeColumnReveal } from "./ScrollMotion";
 
 const { whatsNew } = homePageData;
 const categories = whatsNew.categories;
@@ -142,8 +143,10 @@ export function WhatsNewSection() {
             <p className="pm-news-empty">{whatsNew.empty}</p>
           ) : (
             <div className="pm-news-grid">
-              {visibleItems.map((item) => (
-                <NewsCard key={item.id} item={item} />
+              {visibleItems.map((item, index) => (
+                <HomeColumnReveal key={item.id} delay={index * 0.06}>
+                  <NewsCard item={item} />
+                </HomeColumnReveal>
               ))}
             </div>
           )}

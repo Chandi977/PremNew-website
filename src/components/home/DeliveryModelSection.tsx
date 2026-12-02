@@ -2,6 +2,12 @@ import Image from "next/image";
 
 import { homePageData } from "@/lib/pages/home";
 
+import {
+  HomeColumnReveal,
+  HomeSubtitleReveal,
+  HomeTitleReveal,
+} from "./ScrollMotion";
+
 const { delivery } = homePageData;
 
 function CheckIcon() {
@@ -35,20 +41,25 @@ export function DeliveryModelSection() {
       <div className="pm-shell">
         <div className="pm-delivery-grid">
           <div className="pm-delivery-left">
-            <h2 id="delivery-model-title" className="pm-delivery-heading">
-              {delivery.heading}
-            </h2>
+            <HomeTitleReveal>
+              <h2 id="delivery-model-title" className="pm-delivery-heading">
+                {delivery.heading}
+              </h2>
+            </HomeTitleReveal>
 
-            <div className="pm-delivery-copy">
-              {delivery.paragraphs.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
-              ))}
-            </div>
+            <HomeSubtitleReveal delay={0.08}>
+              <div className="pm-delivery-copy">
+                {delivery.paragraphs.map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
+              </div>
+            </HomeSubtitleReveal>
 
-            <article
-              className="pm-requirement-study"
-              aria-labelledby="requirement-study-title"
-            >
+            <HomeColumnReveal delay={0.14}>
+              <article
+                className="pm-requirement-study"
+                aria-labelledby="requirement-study-title"
+              >
               <div className="pm-requirement-media">
                 <Image
                   src={delivery.requirementStudy.image.src}
@@ -66,9 +77,11 @@ export function DeliveryModelSection() {
                   {delivery.requirementStudy.description}
                 </p>
               </div>
-            </article>
+              </article>
+            </HomeColumnReveal>
 
-            <figure className="pm-delivery-figure">
+            <HomeColumnReveal delay={0.2}>
+              <figure className="pm-delivery-figure">
               <div className="pm-delivery-figure-inner">
                 <Image
                   src={delivery.figure.src}
@@ -80,11 +93,13 @@ export function DeliveryModelSection() {
               </div>
               <span className="pm-delivery-accent pm-delivery-accent--navy" />
               <span className="pm-delivery-accent pm-delivery-accent--orange" />
-            </figure>
+              </figure>
+            </HomeColumnReveal>
           </div>
 
           <div className="pm-delivery-right">
-            <div className="pm-delivery-panel">
+            <HomeColumnReveal delay={0.26} className="pm-delivery-right-reveal">
+              <div className="pm-delivery-panel">
               <div className="pm-planning-visual">
                 <div className="pm-planning-content">
                   {delivery.planning.steps.map((step) => (
@@ -124,6 +139,7 @@ export function DeliveryModelSection() {
                 ))}
               </ul>
             </div>
+            </HomeColumnReveal>
           </div>
         </div>
       </div>

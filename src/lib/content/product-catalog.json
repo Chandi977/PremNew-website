@@ -13,7 +13,12 @@
     {
       "slug": "injectionmoulding",
       "name": "Injection Moulding Products",
-      "description": "AC components, cooler parts, appliance housings, pallets, storage bins, totes and custom moulded components."
+      "description": "AC components, cooler parts, appliance housings, pallets, crates, modular part bins, tote bins, precision spools, and custom moulded components."
+    },
+    {
+      "slug": "sheetmetal",
+      "name": "Sheet Metal & Steel Products",
+      "description": "Precision sheet metal fabrication, colour-coated steel (PPGI / PPGL), Galvalume, stainless steel, structural steel, plates, bars, and hollow sections."
     }
   ],
   "products": [
@@ -91,7 +96,7 @@
       "slug": "corrugated-boxes",
       "name": "Corrugated Boxes",
       "category": "prempackaging",
-      "image": "/Website Img/corrugated-boxes-2.jpg",
+      "image": "/Products/Navbar/Corrugated Packaging Showcase in a Warehouse.png",
       "short": "We box the best so it unboxes the best. What makes a corrugated packaging the best? We believe its high grade material technology, quality, research and machinery. We are delivering packages of excellence in the form of 3/5/7 Ply Corrugated Box, Fruit Trays, Bins, Corrugated Pallets, Pizza Boxes/E Fluted Cartons, PDQ/Displays and more. The use of advanced machinery and well curated processes make our packaging stand out.",
       "paragraphs": [
         "We box the best so it unboxes the best. What makes a corrugated packaging the best? We believe its high grade material technology, quality, research and machinery. We are delivering packages of excellence in the form of 3/5/7 Ply Corrugated Box, Fruit Trays, Bins, Corrugated Pallets, Pizza Boxes/E Fluted Cartons, PDQ/Displays and more. The use of advanced machinery and well curated processes make our packaging stand out.",
@@ -118,7 +123,7 @@
       "slug": "offset-printed-cartons-folding-cartons",
       "name": "Offset Printed Cartons/Folding Cartons",
       "category": "prempackaging",
-      "image": "/Website Img/offset-printed-cartons.jpg",
+      "image": "/Products/Navbar/Colorful Packaging Showcase in Print Factory.png",
       "short": "We have the greatest workforce and equipment to create specialised folding cartons for a variety of product categories and marketplaces. We provide customised folding cartons with top-notch printing options.",
       "paragraphs": [
         "We have the greatest workforce and equipment to create specialised folding cartons for a variety of product categories and marketplaces. We provide customised folding cartons with top-notch printing options.",
@@ -147,7 +152,7 @@
       "slug": "flexible-laminates-pouches",
       "name": "Flexible Laminates & Pouches",
       "category": "prempackaging",
-      "image": "/Website Img/flexible-laminates.jpg",
+      "image": "/Products/Navbar/Flexible Packaging Showcase in Modern Factory.png",
       "short": "Flexible packaging means a reliable choice for your brand or goods. With custom flexible laminates and pouches, your company can go from average to spectacular. Our assortment of cutting-edge flexible laminates and pouches is composed of high-quality material, is thin, and lets you choose the best option to seal and safeguard your items.",
       "paragraphs": [
         "Flexible packaging means a reliable choice for your brand or goods. With custom flexible laminates and pouches, your company can go from average to spectacular. Our assortment of cutting-edge flexible laminates and pouches is composed of high-quality material, is thin, and lets you choose the best option to seal and safeguard your items.",
@@ -174,7 +179,7 @@
       "slug": "retort-packaging",
       "name": "Retort Packaging",
       "category": "prempackaging",
-      "image": "/Website Img/retort-packaging.jpg",
+      "image": "/Products/Navbar/Retort Food Pouches in a Modern Factory.png",
       "short": "Retort packaging is making life easier! Our pouches are heat-resistant laminated plastic, semi-rigid, flexible packages that are well-designed, resource-efficient and space-efficient. They are best suitable for keeping products like soups, pasta, rice, sauces, and cook-in-a-bag meals sealed and sterilized in these pouches with a maximum temperature of 121°C.",
       "paragraphs": [
         "Retort packaging is making life easier! Our pouches are heat-resistant laminated plastic, semi-rigid, flexible packages that are well-designed, resource-efficient and space-efficient. They are best suitable for keeping products like soups, pasta, rice, sauces, and cook-in-a-bag meals sealed and sterilized in these pouches with a maximum temperature of 121°C.",
@@ -203,7 +208,7 @@
       "slug": "rigid-boxes",
       "name": "Luxury Rigid Boxes",
       "category": "prempackaging",
-      "image": "/Website Img/rigid-boxes.jpg",
+      "image": "/Products/Navbar/Luxury Gift Box Collection.png",
       "short": "We are engaged in manufacturing and supplying stiff firm Luxury Rigid Boxes for decades. Carrying huge volumes of industrial expertise is desired nowadays and reflects in our boxes' eternal sheen and class attached to them.",
       "paragraphs": [
         "We are engaged in manufacturing and supplying stiff firm Luxury Rigid Boxes for decades. Carrying huge volumes of industrial expertise is desired nowadays and reflects in our boxes' eternal sheen and class attached to them.",
@@ -232,7 +237,7 @@
       "slug": "paper-mailer-bags",
       "name": "Paper Mailer Bags",
       "category": "prempackaging",
-      "image": "/Website Img/paper-mailer-bags.jpg",
+      "image": "/Products/Navbar/Kraft Mailers in a Modern Factory.png",
       "short": "Get an innovative mix of paper and the strength and flexibility of plastic in mailer bags. We manufacture different sizes of paper mailer bags that are used by courier, parcel & freight firms for online order delivery, secure mailing, storage of sensitive data and the secure movement of their client's documents and consignments.",
       "paragraphs": [
         "Get an innovative mix of paper and the strength and flexibility of plastic in mailer bags. We manufacture different sizes of paper mailer bags that are used by courier, parcel & freight firms for online order delivery, secure mailing, storage of sensitive data and the secure movement of their client's documents and consignments.",
@@ -261,7 +266,7 @@
       "slug": "2-ply-corrugated-mailer-bags",
       "name": "2 Ply Corrugated Mailer Bags",
       "category": "prempackaging",
-      "image": "/Website Img/2-ply-corrugated-mailer-bags.jpg",
+      "image": "/Products/Navbar/Kraft and White Mailer Display.png",
       "short": "We deliver high-quality corrugated mailer bags that are innovative, 100% recyclable, and a great alternative to polythene mailing bags. They are manufactured with advanced machinery and material technology.",
       "paragraphs": [
         "We deliver high-quality corrugated mailer bags that are innovative, 100% recyclable, and a great alternative to polythene mailing bags. They are manufactured with advanced machinery and material technology.",
@@ -290,7 +295,7 @@
       "slug": "packpro-tapes",
       "name": "BOPP and Paper Tapes",
       "category": "prempackaging",
-      "image": "/Website Img/packpro-tapes.jpg",
+      "image": "/Products/Navbar/Colorful Tape Roll Display in Factory.png",
       "short": "We present BOPP & paper tapes with high holding power and reliable case-sealing capabilities. Our tapes adhere well to fiberboard, paper, film, and a variety of other substrates by reflecting excellent grip.",
       "paragraphs": [
         "We present BOPP & paper tapes with high holding power and reliable case-sealing capabilities. Our tapes adhere well to fiberboard, paper, film, and a variety of other substrates by reflecting excellent grip.",
@@ -320,7 +325,7 @@
       "slug": "rollabel-labels",
       "name": "Label Stock",
       "category": "prempackaging",
-      "image": "/Website Img/rollabel-labels.jpg",
+      "image": "/Products/Navbar/Industrial Label Stock Showcase.png",
       "short": "Prem has always believed in bringing better ideas to the surface through technology. Introducing our new label stock line. Our label stock is an amalgamation of laminate & paper.",
       "paragraphs": [
         "Prem has always believed in bringing better ideas to the surface through technology. Introducing our new label stock line. Our label stock is an amalgamation of laminate & paper.",
@@ -382,7 +387,7 @@
       "category": "injectionmoulding",
       "slug": "custom-moulded-components",
       "name": "Custom Components",
-      "image": "/img/products/injection-machine.png",
+      "image": "/Products/Navbar/Precision Plastic Components on Factory Floor.png",
       "short": "Tailored moulding solutions engineered to meet product-specific industry requirements.",
       "paragraphs": [
         "Tailored moulding solutions engineered to meet product-specific industry requirements."
@@ -396,7 +401,7 @@
       "category": "injectionmoulding",
       "slug": "cooler-components",
       "name": "Cooler Components",
-      "image": "/whatsnew/coolers/cooler4.jpeg",
+      "image": "/Products/Navbar/Industrial Plastic Components Showcase.png",
       "short": "We manufacture cooler bodies, front grills, louvers, water tank housings, blower and fan assemblies, motor mounts, structural frames, plastic ducts, and assembly-ready sub-components.",
       "paragraphs": [
         "We manufacture cooler bodies, front grills, louvers, water tank housings, blower and fan assemblies, motor mounts, structural frames, plastic ducts, and assembly-ready sub-components."
@@ -409,6 +414,139 @@
         "Motor Mounts and Structural Frames",
         "Plastic Ducts and Internal Functional Parts",
         "Assembly-ready sub-components"
+      ]
+    },
+    {
+      "category": "injectionmoulding",
+      "slug": "industrial-plastic-pallets",
+      "name": "Industrial Plastic Pallets",
+      "image": "/Products/Navbar/Industrial Plastic Pallet Showcase.png",
+      "short": "Heavy-duty, hygienic, and rackable injection-moulded plastic pallets engineered for automated warehousing, export shipping, and high-load material handling.",
+      "paragraphs": [
+        "Prem Industries manufactures high-strength injection-moulded industrial plastic pallets built for repeatable dimensional accuracy, impact resistance, and long service life across demanding supply chains.",
+        "Available in rackable, nestable, heavy-duty export, and closed-deck hygienic configurations, our pallets support 4-way forklift and pallet-jack entry while eliminating moisture absorption, splinters, and nail hazards."
+      ],
+      "features": [
+        "Heavy-duty rackable, stackable, and nestable pallet designs",
+        "Closed-deck hygienic variants for pharmaceutical and food-grade facilities",
+        "4-way forklift and hand-pallet truck entry compatibility",
+        "Lightweight export pallets compliant with ISPM-15 exemption requirements",
+        "Anti-slip deck profiles and optional steel reinforcement channels",
+        "High resistance to moisture, chemicals, and repeated wash-down cycles"
+      ]
+    },
+    {
+      "category": "injectionmoulding",
+      "slug": "industrial-plastic-crates",
+      "name": "Industrial Plastic Crates",
+      "image": "/Products/Navbar/Industrial Crate Display in Factory.png",
+      "short": "Durable stackable, perforated, solid-wall, and collapsible industrial plastic crates for automotive, electronics, FMCG, and cold-chain logistics.",
+      "paragraphs": [
+        "Our industrial plastic crates are precision-moulded from virgin and high-impact polypropylene and HDPE grades to withstand continuous shop-floor and transit handling.",
+        "Offered across Euro-standard footprints, ventilated agricultural and cold-storage profiles, solid-wall heavy-parts crates, and space-saving foldable designs, these crates streamline automated and manual material flow."
+      ],
+      "features": [
+        "Solid-wall and perforated ventilated crate configurations",
+        "Euro-standard modular footprints for palletized unit loads",
+        "Collapsible / foldable crates for reduced return-logistics volume",
+        "Reinforced base ribs and ergonomic carry handles",
+        "Compatible with conveyorized sorting and automated storage systems",
+        "Applications across automotive components, retail, FMCG, and cold chain"
+      ]
+    },
+    {
+      "category": "injectionmoulding",
+      "slug": "modular-part-bins",
+      "name": "Modular Part Bins",
+      "image": "/Products/Navbar/Colorful Modular Storage Bin Display.png",
+      "short": "Open-front stackable and louvre-mounted modular part bins engineered for organized small-parts storage, assembly lines, and MRO inventory.",
+      "paragraphs": [
+        "Prem Industries produces modular plastic part bins designed to maximize vertical storage density and picking speed in manufacturing cells, service centres, and spare-parts warehouses.",
+        "With open-hopper fronts, rear hanging lips for louvre panels, interlocking side walls, and label slots, our bins keep fasteners, electrical sub-assemblies, and hardware cleanly segregated."
+      ],
+      "features": [
+        "Open-front hopper geometry for rapid component visibility and picking",
+        "Dual-mount compatibility: self-stacking or louvre-panel hanging",
+        "Integrated front label holders and optional internal dividers",
+        "Available in high-visibility colour coding for Kanban and 5S systems",
+        "High-impact copolymer construction resistant to oils and shop solvents",
+        "Ideal for automotive assembly lines, electronics kitting, and MRO stores"
+      ]
+    },
+    {
+      "category": "injectionmoulding",
+      "slug": "attached-lid-tote-bins",
+      "name": "Attached-Lid Tote Bins",
+      "image": "/Products/Navbar/Industrial Plastic Tote Display.png",
+      "short": "Hinged, tamper-evident attached-lid distribution tote bins engineered for secure order picking, closed-loop transit, and e-commerce fulfillment.",
+      "paragraphs": [
+        "Our attached-lid tote bins combine secure interlocking hinged covers with space-saving stack-and-nest geometry for high-turnover distribution networks.",
+        "When closed, totes stack securely to protect high-value merchandise from dust and pilferage; when empty, the split lids fold outward so bins nest efficiently for compact return transport."
+      ],
+      "features": [
+        "Reinforced hinged split lids with interlocking finger teeth",
+        "Security seal and zip-tie eyelets for tamper-evident transit",
+        "Stacks securely when closed; nests compactly when open",
+        "Textured bases for reliable roller-conveyor tracking",
+        "Ergonomic recessed handles and card/barcode label recesses",
+        "Built for e-commerce fulfillment, pharma distribution, and retail logistics"
+      ]
+    },
+    {
+      "category": "injectionmoulding",
+      "slug": "precision-plastic-spools",
+      "name": "Precision Plastic Spools",
+      "image": "/Products/Navbar/Colorful Plastic Spool Showcase.png",
+      "short": "High-balance engineering plastic spools, bobbins, and reels for wire, cable, welding wire, optical fibre, and technical filament winding.",
+      "paragraphs": [
+        "Prem Industries moulds precision-balanced plastic spools and process bobbins engineered for high-speed winding, payoff stability, and dimensional concentricity.",
+        "Manufactured in ABS, HIPS, and reinforced engineering polymers, our spools protect sensitive conductors and filaments from flange deflection and transit damage."
+      ],
+      "features": [
+        "High-concentricity flanges for vibration-free high-speed winding",
+        "Available in DIN-compatible and custom traverse/barrel dimensions",
+        "Smooth, burr-free winding surfaces to protect delicate wire and fibre",
+        "Impact-resistant engineering polymers for reusable or one-way shipping",
+        "Integrated drive-pin holes and start-wire anchor slots",
+        "Applications in copper/aluminium wire, welding wire, cables, and textiles"
+      ]
+    },
+    {
+      "category": "sheetmetal",
+      "slug": "colour-coated-steel-ppgi-ppgl",
+      "name": "Colour-Coated Steel (PPGI / PPGL)",
+      "image": "/Products/Navbar/Color-Coated Steel in Modern Factory.png",
+      "short": "Pre-painted galvanized (PPGI) and pre-painted galvalume (PPGL) steel coils and sheets for roofing, cladding, appliances, and industrial enclosures.",
+      "paragraphs": [
+        "Through Prem Industries' Sheet Metal & Steel division and group steel companies, we supply precision-processed colour-coated steel (PPGI and PPGL) coils and cut-to-length sheets engineered for durability and weather resistance.",
+        "With uniform coil-coating adhesion, formability, and corrosion protection over galvanized and aluminium-zinc substrates, these products serve pre-engineered buildings, HVAC ducting, white goods cabinets, and architectural profiling."
+      ],
+      "features": [
+        "Pre-painted galvanized iron (PPGI) and pre-painted galvalume (PPGL) grades",
+        "High-durability polyester, SMP, and PVDF coating systems",
+        "Available in slit coils, cut-to-length sheets, and profiled panels",
+        "Consistent colour uniformity and roll-forming workability",
+        "Superior UV, moisture, and atmospheric corrosion resistance",
+        "Applications in PEB roofing, insulated panels, appliances, and enclosures"
+      ]
+    },
+    {
+      "category": "sheetmetal",
+      "slug": "galvalume-stainless-steel",
+      "name": "Galvalume & Stainless Steel",
+      "image": "/Products/Navbar/Galvanized and Polished Metal Showcase.png",
+      "short": "Aluminium-zinc alloy coated Galvalume coils and sheets alongside industrial stainless steel flat and long products for high-corrosion environments.",
+      "paragraphs": [
+        "We supply Galvalume (Al-Zn alloy coated) steel and industrial stainless steel coils, sheets, and processed sections for demanding structural, appliance, and industrial fabrication requirements.",
+        "Galvalume delivers superior barrier and sacrificial corrosion protection along with high heat reflectivity, while our stainless steel portfolio supports hygienic, high-temperature, and chemical-resistant fabrication."
+      ],
+      "features": [
+        "Bare Galvalume (Al-Zn) coils and sheets with anti-finger-print options",
+        "Austenitic and ferritic stainless steel coils, sheets, and plates",
+        "Precision coil slitting, shearing, and cut-to-length processing",
+        "High thermal reflectivity and extended outdoor service life",
+        "Strict dimensional, surface finish, and metallurgical quality checks",
+        "Used in HVAC, solar mounting, kitchenware, automotive, and construction"
       ]
     }
   ]

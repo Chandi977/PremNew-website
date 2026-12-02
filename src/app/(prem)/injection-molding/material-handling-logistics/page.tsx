@@ -11,7 +11,7 @@ export default function MaterialHandlingLogisticsPage() {
   return (
     <ProductDetailView
       title="Material Handling & Logistics Components"
-      image="/injectionmolding/machine.png"
+      image="/Products/Navbar/Industrial Plastic Logistics Display.png"
       imageAlt="Material handling components at Prem Industries India Limited"
       breadcrumbs={[
         { label: "Home", href: "/" },

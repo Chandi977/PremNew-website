@@ -2196,3 +2196,73 @@
     font-size: 15px;
   }
 }
+
+/* ---------------------------------------------------------------
+   Homepage component & image transitions
+   Adds hover transitions to images and cards across all homepage
+   sections. Reduced motion safe; follows the standard easing
+   (0.22, 1, 0.36, 1) and duration tokens used elsewhere on the site.
+--------------------------------------------------------------- */
+
+/* Image hover scale — about, delivery, planning, requirement images */
+.industify-next-body .pm-about-image,
+.industify-next-body .pm-requirement-image,
+.industify-next-body .pm-delivery-figure-image,
+.industify-next-body .pm-planning-image {
+  transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.industify-next-body .pm-about-media:hover .pm-about-image,
+.industify-next-body .pm-requirement-media:hover .pm-requirement-image,
+.industify-next-body .pm-delivery-figure:hover .pm-delivery-figure-image,
+.industify-next-body .pm-planning-media:hover .pm-planning-image {
+  transform: scale(1.04);
+}
+
+/* About media container subtle hover lift */
+.industify-next-body .pm-about-media {
+  transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.industify-next-body .pm-about-media:hover {
+  transform: scale(1.015);
+}
+
+/* Division card hover lift */
+.industify-next-body .fn_cs_principles_modern.pm-principles .item {
+  transition: transform 450ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.industify-next-body .fn_cs_principles_modern.pm-principles .item:hover {
+  transform: translateY(-4px);
+}
+
+/* Division card arrow nudge on hover */
+.industify-next-body .fn_cs_principles_modern.pm-principles .item:hover .icon svg {
+  transform: translateX(3px);
+  transition: transform 180ms ease;
+}
+
+/* Reduced motion — disable hover transforms */
+@media (prefers-reduced-motion: reduce) {
+  .industify-next-body .pm-about-image,
+  .industify-next-body .pm-requirement-image,
+  .industify-next-body .pm-delivery-figure-image,
+  .industify-next-body .pm-planning-image {
+    transition: none;
+  }
+
+  .industify-next-body .pm-about-media:hover,
+  .industify-next-body .pm-about-media:hover .pm-about-image,
+  .industify-next-body .pm-requirement-media:hover .pm-requirement-image,
+  .industify-next-body .pm-delivery-figure:hover .pm-delivery-figure-image,
+  .industify-next-body .pm-planning-media:hover .pm-planning-image {
+    transform: none;
+  }
+
+  .industify-next-body .fn_cs_principles_modern.pm-principles .item:hover {
+    transform: none;
+  }
+
+  .industify-next-body .fn_cs_principles_modern.pm-principles .item:hover .icon svg {
+    transform: none;
+  }
+}

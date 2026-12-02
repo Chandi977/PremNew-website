@@ -4,9 +4,13 @@ import Link from "next/link";
 import { originalPages } from "@/lib/content/original-pages";
 import { homePageData } from "@/lib/pages/home";
 
-import { Reveal } from "../reveal";
 import { ArrowRightIcon } from "./ArrowRightIcon";
 import { DeliveryModelSection } from "./DeliveryModelSection";
+import {
+  HomeColumnReveal,
+  HomeSubtitleReveal,
+  HomeTitleReveal,
+} from "./ScrollMotion";
 import { WhatsNewSection } from "./WhatsNewSection";
 import "./home-sections.css";
 
@@ -64,40 +68,42 @@ function DivisionCardsSection() {
             <span className="shape2" />
           </div>
           <ul className="fn_cs_miniboxes">
-            {divisionCards.map((card) => (
+            {divisionCards.map((card, index) => (
               <li key={card.number}>
-                <div className="item">
-                  <div className="title_holder">
-                    {card.external ? (
-                      <a
-                        href={card.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="pm-principle-link"
-                        aria-label={card.title}
-                      >
-                        <h3>{card.title}</h3>
-                        <p>{card.description}</p>
-                        <span className="icon">
-                          <ArrowRightIcon />
-                        </span>
-                      </a>
-                    ) : (
-                      <Link
-                        href={card.href}
-                        className="pm-principle-link"
-                        aria-label={card.title}
-                      >
-                        <h3>{card.title}</h3>
-                        <p>{card.description}</p>
-                        <span className="icon">
-                          <ArrowRightIcon />
-                        </span>
-                      </Link>
-                    )}
+                <HomeColumnReveal delay={index * 0.14}>
+                  <div className="item">
+                    <div className="title_holder">
+                      {card.external ? (
+                        <a
+                          href={card.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="pm-principle-link"
+                          aria-label={card.title}
+                        >
+                          <h3>{card.title}</h3>
+                          <p>{card.description}</p>
+                          <span className="icon">
+                            <ArrowRightIcon />
+                          </span>
+                        </a>
+                      ) : (
+                        <Link
+                          href={card.href}
+                          className="pm-principle-link"
+                          aria-label={card.title}
+                        >
+                          <h3>{card.title}</h3>
+                          <p>{card.description}</p>
+                          <span className="icon">
+                            <ArrowRightIcon />
+                          </span>
+                        </Link>
+                      )}
+                    </div>
+                    <div className="number_holder">{card.number}</div>
                   </div>
-                  <div className="number_holder">{card.number}</div>
-                </div>
+                </HomeColumnReveal>
               </li>
             ))}
           </ul>
@@ -117,40 +123,48 @@ function AboutSection() {
       <div className="pm-shell">
         <div className="pm-about-grid">
           <div className="pm-about-content">
-            <h2 id="about-title" className="pm-about-heading">
-              {about.heading}
-            </h2>
+            <HomeTitleReveal>
+              <h2 id="about-title" className="pm-about-heading">
+                {about.heading}
+              </h2>
+            </HomeTitleReveal>
 
-            <div className="pm-about-copy">
-              {about.paragraphs.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
-              ))}
-            </div>
+            <HomeSubtitleReveal delay={0.08}>
+              <div className="pm-about-copy">
+                {about.paragraphs.map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
+              </div>
+            </HomeSubtitleReveal>
 
-            <div className="pm-stats" aria-label={about.ariaLabel}>
-              {about.stats.map((stat) => (
-                <div key={stat.label} className="pm-stat">
-                  <span className="pm-stat-value">{stat.value}</span>
-                  <span className="pm-stat-label">{stat.label}</span>
-                </div>
-              ))}
-            </div>
+            <HomeColumnReveal delay={0.14}>
+              <div className="pm-stats" aria-label={about.ariaLabel}>
+                {about.stats.map((stat) => (
+                  <div key={stat.label} className="pm-stat">
+                    <span className="pm-stat-value">{stat.value}</span>
+                    <span className="pm-stat-label">{stat.label}</span>
+                  </div>
+                ))}
+              </div>
+            </HomeColumnReveal>
 
-            <div className="pm-about-actions">
-              {about.actions.map((action) => (
-                <Link
-                  key={action.href}
-                  href={action.href}
-                  className={action.className}
-                >
-                  {action.label}
-                  <ArrowRightIcon />
-                </Link>
-              ))}
-            </div>
+            <HomeSubtitleReveal delay={0.18}>
+              <div className="pm-about-actions">
+                {about.actions.map((action) => (
+                  <Link
+                    key={action.href}
+                    href={action.href}
+                    className={action.className}
+                  >
+                    {action.label}
+                    <ArrowRightIcon />
+                  </Link>
+                ))}
+              </div>
+            </HomeSubtitleReveal>
           </div>
 
-          <div className="pm-about-media">
+          <HomeColumnReveal delay={0.18} className="pm-about-media">
             <div className="pm-about-media-inner">
               <Image
                 src={about.image.src}
@@ -161,7 +175,7 @@ function AboutSection() {
                 className="pm-about-image"
               />
             </div>
-          </div>
+          </HomeColumnReveal>
         </div>
       </div>
     </section>

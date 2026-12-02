@@ -11,7 +11,7 @@ export default function ConsumerDurableComponentsPage() {
   return (
     <ProductDetailView
       title="Consumer Durable Components"
-      image="/injectionmolding/machine.png"
+      image="/Products/Navbar/Industrial Plastic Components Display.png"
       imageAlt="Consumer durable components at Prem Industries India Limited"
       breadcrumbs={[
         { label: "Home", href: "/" },
