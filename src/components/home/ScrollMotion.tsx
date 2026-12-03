@@ -21,7 +21,7 @@ export function HomeTitleReveal({ children }: { children: ReactNode }) {
   if (reduced) return <>{children}</>;
 
   return (
-    <motion.div ref={ref} style={{ opacity }}>
+    <motion.div ref={ref} style={{ opacity, position: "relative" }}>
       {children}
     </motion.div>
   );

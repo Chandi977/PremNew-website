@@ -12,6 +12,7 @@ export default function QualityAssurancePage() {
 
   return (
     <ProductDetailView
+      heroVariant="capability"
       title={page.title}
       image={page.heroImage}
       imageAlt={page.heroImageAlt}

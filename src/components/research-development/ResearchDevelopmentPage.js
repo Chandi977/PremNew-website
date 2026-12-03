@@ -4,6 +4,7 @@ import Image from "next/image";
 
 import { Rubik, Open_Sans } from "next/font/google";
 
+import { CapabilityHero } from "@/components/capabilities/CapabilityHero";
 import { researchDevelopmentPageData } from "@/lib/pages/research-development";
 
 import "./research-development.css";
@@ -37,33 +38,21 @@ export default function ResearchDevelopmentPage({
   lede = hero.lede,
   heroImage = hero.image.src,
   heroImageAlt = hero.image.alt,
+  breadcrumbs = [
+    { label: "Home", href: "/" },
+    { label: "Capabilities", href: "/infrastructure" },
+    { label: "Research & Development", href: "/research-and-development" },
+  ],
 }) {
   return (
-    <article
-      className="rd-page"
-      style={{
-        "--font-rd-display": rubik.variable,
-        "--font-rd-sans": openSans.variable,
-      }}
-    >
-      <header className="rd-hero">
-        <Image
-          src={heroImage}
-          alt={heroImageAlt}
-          fill
-          priority
-          sizes="100vw"
-          className="rd-hero-image"
-        />
-        <div className="rd-hero-scrim" aria-hidden="true" />
-        <div className="rd-hero-shell">
-          <div className="rd-hero-content">
-            <span className="rd-hero-accent" aria-hidden="true" />
-            <h1>{title}</h1>
-            <p>{lede}</p>
-          </div>
-        </div>
-      </header>
+    <article className={`rd-page ${rubik.variable} ${openSans.variable}`}>
+      <CapabilityHero
+        title={title}
+        description={lede}
+        backgroundImage={heroImage}
+        backgroundImageAlt={heroImageAlt}
+        breadcrumbs={breadcrumbs}
+      />
 
       <section className="rd-section rd-overview" aria-labelledby="rd-overview-title">
         <div className="rd-container">

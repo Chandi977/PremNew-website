@@ -108,10 +108,12 @@
 }
 
 /* ===== Full-bleed photographic hero ===== */
-.locations-hero {
+.locations-page section.locations-hero {
   position: relative;
   isolation: isolate;
-  min-height: clamp(460px, 44vw, 580px);
+  padding-block: 0;
+  min-height: max(400px, calc(100vh - var(--pm-hero-offset, 198px)));
+  min-height: max(400px, calc(100dvh - var(--pm-hero-offset, 198px)));
   display: flex;
   align-items: center;
   overflow: hidden;
@@ -141,11 +143,29 @@
   position: relative;
   z-index: 2;
   width: 100%;
-  padding-block: clamp(48px, 6vw, 84px);
+  padding-block: clamp(32px, 4.5vw, 60px);
 }
 
 .locations-hero__content {
   max-width: 680px;
+  animation: locHeroEnter 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes locHeroEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .locations-hero__content {
+    animation: none;
+  }
 }
 
 .locations-hero__rule {
@@ -158,10 +178,10 @@
 
 .locations-hero h1 {
   color: var(--color-brand-white);
-  font-size: clamp(2.15rem, 3.8vw, 3.25rem);
+  font-size: clamp(2.35rem, 4.2vw, 3.5rem);
   font-weight: 700;
   letter-spacing: -0.035em;
-  line-height: 1.1;
+  line-height: 1.08;
   text-wrap: balance;
   margin-bottom: 18px;
 }
@@ -223,10 +243,10 @@
 
 .locations-page h2 {
   color: var(--color-brand-navy);
-  font-size: clamp(2.15rem, 3.65vw, 3.6rem);
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
   font-weight: 700;
-  letter-spacing: -0.035em;
-  line-height: 1.04;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
   margin-bottom: 0;
   max-width: 48ch;
 }
@@ -430,7 +450,7 @@
   }
 
   .locations-hero {
-    min-height: 420px;
+    min-height: max(400px, calc(100dvh - var(--pm-hero-offset, 198px)));
   }
 
   .locations-hero__scrim {

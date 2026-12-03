@@ -5,6 +5,11 @@ import Link from "next/link";
 
 import { Rubik, Open_Sans } from "next/font/google";
 
+import {
+  AboutSectionReveal,
+  FirstFoldHero,
+} from "@/components/about/AboutFirstFold";
+
 import "./growth-and-investment.css";
 
 const rubik = Rubik({
@@ -98,7 +103,18 @@ export default function GrowthAndInvestmentPage() {
         </nav>
       </div>
 
-      <header className="gi-hero">
+      <FirstFoldHero as="header" className="gi-hero" defaultOffset={198}>
+        <div className="gi-hero-visual" aria-hidden="true">
+          <Image
+            src="/sheetmetal/slitting-1.jpg"
+            alt="Steel coil processing equipment inside a Prem Industries manufacturing unit"
+            fill
+            priority
+            sizes="100vw"
+            className="gi-cover-image"
+          />
+          <div className="gi-hero-scrim" />
+        </div>
         <div className="gi-shell gi-hero-grid">
           <div className="gi-hero-copy">
             <h1>Growth &amp; Investment</h1>
@@ -113,19 +129,8 @@ export default function GrowthAndInvestmentPage() {
               evolving requirements of industrial and OEM customers.
             </p>
           </div>
-
-          <div className="gi-hero-visual">
-            <Image
-              src="/sheetmetal/slitting-1.jpg"
-              alt="Steel coil processing equipment inside a Prem Industries manufacturing unit"
-              fill
-              priority
-              sizes="(max-width: 767px) 100vw, (max-width: 1250px) 58vw, 725px"
-              className="gi-cover-image"
-            />
-          </div>
         </div>
-      </header>
+      </FirstFoldHero>
 
       <main>
         <section
@@ -135,22 +140,25 @@ export default function GrowthAndInvestmentPage() {
           <div className="gi-shell">
             <h2 id="investment-highlights-title">Investment Highlights</h2>
             <span className="gi-heading-rule" aria-hidden="true" />
-            <div className="gi-metrics">
-              {investmentMetrics.map((metric) => (
-                <div className="gi-metric" key={metric.label}>
-                  <div>
-                    <strong className="gi-metric-value">{metric.value}</strong>
-                    <p className="gi-metric-label">{metric.label}</p>
+            <AboutSectionReveal>
+              <div className="gi-metrics">
+                {investmentMetrics.map((metric) => (
+                  <div className="gi-metric" key={metric.label}>
+                    <div>
+                      <strong className="gi-metric-value">{metric.value}</strong>
+                      <p className="gi-metric-label">{metric.label}</p>
+                    </div>
                   </div>
-                </div>
-              ))}
-            </div>
-
+                ))}
+              </div>
+            </AboutSectionReveal>
           </div>
         </section>
 
         <section className="gi-section gi-evidence" aria-label="Growth evidence">
-          <div className="gi-shell gi-evidence-grid">
+          <div className="gi-shell">
+            <AboutSectionReveal>
+              <div className="gi-evidence-grid">
             <div className="gi-turnover">
               <h2>Historical Turnover</h2>
               <span className="gi-heading-rule" aria-hidden="true" />
@@ -235,18 +243,24 @@ export default function GrowthAndInvestmentPage() {
                 />
               </div>
             </div>
+              </div>
+            </AboutSectionReveal>
           </div>
         </section>
 
         <section className="gi-priorities" aria-labelledby="priorities-title">
-          <div className="gi-shell gi-priority-grid">
-            <h2 id="priorities-title">Strategic Investment Priorities</h2>
-            {priorities.map((priority) => (
-              <div className="gi-priority" key={priority.title}>
-                <h3>{priority.title}</h3>
-                <p>{priority.body}</p>
+          <div className="gi-shell">
+            <AboutSectionReveal>
+              <div className="gi-priority-grid">
+                <h2 id="priorities-title">Strategic Investment Priorities</h2>
+                {priorities.map((priority) => (
+                  <div className="gi-priority" key={priority.title}>
+                    <h3>{priority.title}</h3>
+                    <p>{priority.body}</p>
+                  </div>
+                ))}
               </div>
-            ))}
+            </AboutSectionReveal>
           </div>
         </section>
 
@@ -257,15 +271,17 @@ export default function GrowthAndInvestmentPage() {
           <div className="gi-shell">
             <h2 id="roadmap-title">Long-Term Roadmap</h2>
             <span className="gi-heading-rule" aria-hidden="true" />
-            <ol className="gi-roadmap-list">
-              {roadmap.map((milestone) => (
-                <li key={milestone.year}>
-                  <time>{milestone.year}</time>
-                  <strong>{milestone.title}</strong>
-                  <small>Documented target</small>
-                </li>
-              ))}
-            </ol>
+            <AboutSectionReveal>
+              <ol className="gi-roadmap-list">
+                {roadmap.map((milestone) => (
+                  <li key={milestone.year}>
+                    <time>{milestone.year}</time>
+                    <strong>{milestone.title}</strong>
+                    <small>Documented target</small>
+                  </li>
+                ))}
+              </ol>
+            </AboutSectionReveal>
           </div>
         </section>
       </main>

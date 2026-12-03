@@ -1527,3 +1527,143 @@ body:has(.industify-next-body[data-nav-skin="transdark"]) .industify_fn_header {
   color: var(--pm-nav-ink);
   font-weight: 600;
 }
+
+/* =====================================================================
+   Global Mandatory Rule: Utility Bar + Navbar + Hero = 100dvh
+   ===================================================================== */
+.pm-global-first-fold {
+  position: relative;
+  height: calc(100vh - var(--pm-global-hero-offset, 140px)) !important;
+  height: calc(100dvh - var(--pm-global-hero-offset, 140px)) !important;
+  min-height: max(360px, calc(100vh - var(--pm-global-hero-offset, 140px))) !important;
+  min-height: max(360px, calc(100dvh - var(--pm-global-hero-offset, 140px))) !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+}
+
+/* One shared breadcrumb position for every internal hero. The source breadcrumb
+   remains React-owned; GlobalFirstFoldSync mirrors it here for safe route changes. */
+.pm-global-hero-breadcrumb-layer {
+  position: absolute;
+  z-index: 12;
+  left: 50%;
+  bottom: clamp(24px, 3.2vw, 42px);
+  width: 100%;
+  max-width: 1250px;
+  padding-inline: 40px;
+  box-sizing: border-box;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.pm-global-hero-breadcrumb-layer > [data-pm-global-breadcrumb-clone="true"] {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  animation: none !important;
+  visibility: visible !important;
+  pointer-events: auto;
+}
+
+.pm-global-hero-breadcrumb-layer ol,
+.pm-global-hero-breadcrumb-layer ul {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.pm-global-hero-breadcrumb-layer li,
+.pm-global-hero-breadcrumb-layer a,
+.pm-global-hero-breadcrumb-layer span {
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.pm-global-hero-breadcrumb-layer a,
+.pm-global-hero-breadcrumb-layer [aria-current="page"],
+.pm-global-hero-breadcrumb-layer .bread-current {
+  color: #ffffff !important;
+  text-shadow: 0 1px 3px rgba(0, 16, 65, 0.7);
+}
+
+.pm-global-hero-breadcrumb-layer a {
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.7);
+  text-underline-offset: 2px;
+}
+
+.pm-global-hero-breadcrumb-layer a:hover {
+  color: #ffffff !important;
+  text-decoration-color: #ffffff;
+}
+
+.pm-global-hero-breadcrumb-layer [class*="breadcrumb-sep"],
+.pm-global-hero-breadcrumb-layer .separator {
+  color: rgba(255, 255, 255, 0.72) !important;
+}
+
+.pm-global-hero-breadcrumb-layer .industify_fn_breadcrumbs .separator span::before,
+.pm-global-hero-breadcrumb-layer .industify_fn_breadcrumbs .separator span::after {
+  background-color: rgba(255, 255, 255, 0.72) !important;
+}
+
+.pm-product-hero--banner .pm-global-hero-breadcrumb-layer a,
+.pm-product-hero--banner .pm-global-hero-breadcrumb-layer [aria-current="page"],
+.pm-product-hero--banner .pm-global-hero-breadcrumb-layer .bread-current,
+.industify_fn_pagetitle .pm-global-hero-breadcrumb-layer a,
+.industify_fn_pagetitle .pm-global-hero-breadcrumb-layer [aria-current="page"],
+.industify_fn_pagetitle .pm-global-hero-breadcrumb-layer .bread-current {
+  color: #14254c !important;
+  text-shadow: none;
+}
+
+.pm-product-hero--banner .pm-global-hero-breadcrumb-layer [class*="breadcrumb-sep"],
+.pm-product-hero--banner .pm-global-hero-breadcrumb-layer .separator,
+.industify_fn_pagetitle .pm-global-hero-breadcrumb-layer [class*="breadcrumb-sep"],
+.industify_fn_pagetitle .pm-global-hero-breadcrumb-layer .separator {
+  color: #53545a !important;
+}
+
+.pm-product-hero--banner .pm-global-hero-breadcrumb-layer a,
+.industify_fn_pagetitle .pm-global-hero-breadcrumb-layer a {
+  text-decoration-color: rgba(20, 37, 76, 0.55);
+}
+
+.industify_slider_alpha.pm-global-first-fold .swiper-wrapper,
+.industify_slider_alpha.pm-global-first-fold .swiper-slide,
+.sus-banner.pm-global-first-fold .sus-banner-slider {
+  height: 100% !important;
+}
+
+.industify_fn_pagetitle.pm-global-first-fold {
+  display: flex !important;
+  align-items: center !important;
+}
+
+@media (max-width: 767px), (max-height: 540px) {
+  .pm-global-hero-breadcrumb-layer {
+    bottom: 18px;
+    padding-inline: 20px;
+  }
+
+  .pm-global-first-fold:not(.industify_slider_alpha):not(.sus-banner) {
+    height: auto !important;
+    min-height: max(360px, calc(100vh - var(--pm-global-hero-offset, 121px))) !important;
+    min-height: max(360px, calc(100dvh - var(--pm-global-hero-offset, 121px))) !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .pm-global-hero-breadcrumb-layer {
+    padding-inline: 10px;
+  }
+
+  .pm-global-hero-breadcrumb-layer li,
+  .pm-global-hero-breadcrumb-layer a,
+  .pm-global-hero-breadcrumb-layer span {
+    font-size: 12px;
+  }
+}

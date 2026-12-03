@@ -12,6 +12,13 @@ let L: any = null;
 async function loadLeaflet() {
   const module = await import("leaflet");
   L = module.default || module;
+  if (L?.Icon?.Default) {
+    L.Icon.Default.mergeOptions({
+      iconUrl: "/leaflet/marker-icon.png",
+      iconRetinaUrl: "/leaflet/marker-icon-2x.png",
+      shadowUrl: "/leaflet/marker-shadow.png",
+    });
+  }
 }
 
 export function ManufacturingLocations() {

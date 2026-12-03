@@ -71,7 +71,7 @@
 
 /* ===== Breadcrumb ===== */
 .oj-breadcrumb {
-  padding-block: 16px;
+  padding-block: 20px 16px;
 }
 
 .oj-breadcrumb ol {
@@ -111,9 +111,11 @@
 /* ===== Hero ===== */
 .oj-hero {
   position: relative;
-  min-height: clamp(400px, 36vw, 480px);
+  isolation: isolate;
+  min-height: max(400px, calc(100vh - var(--pm-hero-offset, 194px)));
+  min-height: max(400px, calc(100dvh - var(--pm-hero-offset, 194px)));
   display: flex;
-  justify-content: flex-end;
+  align-items: center;
   overflow: hidden;
   background: var(--color-brand-navy-deep);
 }
@@ -121,7 +123,21 @@
 .oj-hero-media {
   position: absolute;
   inset: 0;
-  width: 62%;
+  width: 100%;
+  z-index: 0;
+}
+
+.oj-hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 16, 65, 0.92) 0%,
+    rgba(0, 16, 65, 0.78) 50%,
+    rgba(0, 16, 65, 0.36) 100%
+  );
 }
 
 .oj-hero-img {
@@ -132,33 +148,44 @@
 .oj-hero-panel {
   position: relative;
   z-index: 2;
-  width: 56%;
-  min-height: inherit;
+  width: 100%;
+  max-width: 1250px;
+  margin-inline: auto;
   display: flex;
   align-items: center;
-  padding: clamp(40px, 5vw, 68px) clamp(32px, 5vw, 72px) clamp(40px, 5vw, 68px) clamp(72px, 9vw, 140px);
-  background: var(--color-brand-navy-deep);
-  clip-path: polygon(16% 0, 100% 0, 100% 100%, 0 100%);
+  padding: clamp(32px, 4.5vw, 60px) 40px;
 }
 
-/* Brand-red diagonal accent edge along left cut of hero panel */
 .oj-hero-panel::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: var(--color-brand-red);
-  clip-path: polygon(16% 0, calc(16% + 5px) 0, 5px 100%, 0 100%);
-  pointer-events: none;
+  display: none;
 }
 
 .oj-hero-panel-inner {
-  max-width: 480px;
+  max-width: 620px;
+  animation: ojHeroEnter 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes ojHeroEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .oj-hero-panel-inner {
+    animation: none;
+  }
 }
 
 .oj-hero-heading {
   color: var(--color-brand-white);
   font-family: var(--font-display);
-  font-size: clamp(2.25rem, 4vw, 3.4rem);
+  font-size: clamp(2.5rem, 4.5vw, 3.6rem);
   font-weight: 700;
   letter-spacing: -0.035em;
   line-height: 1.08;
@@ -222,7 +249,7 @@
 @media (max-width: 980px) {
   .oj-hero {
     flex-direction: column;
-    min-height: auto;
+    min-height: max(400px, calc(100dvh - var(--pm-hero-offset, 194px)));
   }
 
   .oj-hero-media {

@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 import { siteConfig } from "@/lib/site";
 
 import { getInfoPage, infoPageMetadata } from "@/lib/info-pages";
@@ -28,31 +26,14 @@ export default function QualityPageRoute() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(page.navLabel) }}
       />
-      <nav aria-label="Breadcrumb" className="quality-breadcrumb">
-        <ol>
-          {breadcrumbItems.map((item, index) => {
-            const isLast = index === breadcrumbItems.length - 1;
-            return (
-              <li key={item.name} className="quality-breadcrumb-item">
-                {isLast ? (
-                  <span aria-current="page">{item.name}</span>
-                ) : (
-                  <>
-                    <Link href={toPathname(item.item)}>{item.name}</Link>
-                    <span className="quality-breadcrumb-sep" aria-hidden="true">
-                      /
-                    </span>
-                  </>
-                )}
-              </li>
-            );
-          })}
-        </ol>
-      </nav>
       <QualityPage
         title={page.title}
         heroImage={page.heroImage}
         heroImageAlt={page.heroImageAlt}
+        breadcrumbs={breadcrumbItems.map((item) => ({
+          label: item.name,
+          href: toPathname(item.item),
+        }))}
       />
     </>
   );

@@ -31,7 +31,8 @@
 .sus-banner {
   position: relative;
   width: 100%;
-  height: calc(100vh - 118px);
+  min-height: max(540px, calc(100dvh - var(--pm-hero-offset, 118px)));
+  height: calc(100dvh - var(--pm-hero-offset, 118px));
   min-height: 540px;
   overflow: hidden;
   background: #0a111f;
@@ -39,7 +40,8 @@
 
 @media (max-width: 1040px) {
   .sus-banner {
-    height: calc(100vh - 104px);
+    min-height: max(480px, calc(100dvh - var(--pm-hero-offset, 104px)));
+    height: calc(100dvh - var(--pm-hero-offset, 104px));
     min-height: 480px;
   }
 }

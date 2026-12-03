@@ -5,6 +5,7 @@ import { useEffect, useLayoutEffect, useState } from "react";
 
 import { siteConfig } from "@/lib/site";
 
+import { GlobalFirstFoldSync } from "./GlobalFirstFoldSync";
 import { IndustifyFooter } from "./SiteFooter";
 import { IndustifyHeader } from "./SiteHeader";
 
@@ -155,6 +156,7 @@ export default function IndustifySiteShell({
       {/* Legacy scripts are injected sequentially above (jquery → plugins → swiper → init).
           Once they have finished loading the legacy markup is safe to hydrate. */}
       <div className="industify_fn_wrapper_all">
+        <GlobalFirstFoldSync />
         <IndustifyHeader />
         <div className="industify_fn_wrapper">
           <div className="industify-next-body" data-nav-skin="transdark">

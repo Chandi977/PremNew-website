@@ -15,6 +15,11 @@ const nextConfig: NextConfig = {
         destination,
         permanent: true,
       })),
+      {
+        source: "/about/our-principles",
+        destination: "/about/growth-and-investment",
+        permanent: true,
+      },
     ];
   },
   images: {

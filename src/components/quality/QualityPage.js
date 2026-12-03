@@ -3,9 +3,12 @@
 import Image from "next/image";
 import Link from "next/link";
 
+import { CapabilityHero } from "@/components/capabilities/CapabilityHero";
 import { qualityPageData } from "@/lib/pages/quality";
 
 import { Rubik, Open_Sans } from "next/font/google";
+
+import "./quality-page.css";
 
 const rubik = Rubik({
   subsets: ["latin"],
@@ -34,33 +37,27 @@ const {
   relatedAriaLabel,
 } = qualityPageData;
 
-export default function QualityPage({ title, heroImage, heroImageAlt }) {
+export default function QualityPage({
+  title,
+  heroImage,
+  heroImageAlt,
+  breadcrumbs = [
+    { label: "Home", href: "/" },
+    { label: "Capabilities", href: "/infrastructure" },
+    { label: "Quality & Compliance", href: "/quality" },
+  ],
+}) {
   return (
     <article
-      className="quality-page"
-      style={{
-        "--font-q-display": rubik.variable,
-        "--font-q-sans": openSans.variable,
-      }}
+      className={`quality-page ${rubik.variable} ${openSans.variable}`}
     >
-      <header className="quality-hero">
-        <Image
-          src={heroImage}
-          alt={heroImageAlt}
-          fill
-          priority
-          sizes="100vw"
-          className="quality-hero-image"
-          formats={["image/avif", "image/webp"]}
-        />
-        <div className="quality-hero-shell">
-          <div className="quality-hero-panel">
-            <span className="quality-hero-accent" aria-hidden="true" />
-            <h1>{title}</h1>
-            <p>{heroCopy}</p>
-          </div>
-        </div>
-      </header>
+      <CapabilityHero
+        title={title}
+        description={heroCopy}
+        backgroundImage={heroImage}
+        backgroundImageAlt={heroImageAlt}
+        breadcrumbs={breadcrumbs}
+      />
 
       <section
         className="quality-section quality-process"
@@ -126,7 +123,6 @@ export default function QualityPage({ title, heroImage, heroImageAlt }) {
                     fill
                     sizes="(max-width: 720px) 100vw, (max-width: 1100px) 50vw, 25vw"
                     className="quality-image"
-                    formats={["image/avif", "image/webp"]}
                   />
                 </div>
                 <div className="quality-control-content">

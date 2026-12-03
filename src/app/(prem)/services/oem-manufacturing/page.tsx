@@ -12,6 +12,7 @@ export default function OEMManufacturingPage() {
 
   return (
     <ProductDetailView
+      heroVariant="capability"
       title={page.navLabel}
       image={page.heroImage}
       imageAlt={page.heroImageAlt}

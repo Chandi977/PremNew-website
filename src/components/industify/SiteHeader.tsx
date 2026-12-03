@@ -77,6 +77,8 @@ export function IndustifyHeader() {
                 alt={siteUiCopy.common.logoAlt}
                 width={200}
                 height={147}
+                loading="eager"
+                priority
               />
               <Image
                 className="desktop_logo_dark"
@@ -84,6 +86,7 @@ export function IndustifyHeader() {
                 alt={siteUiCopy.common.logoAlt}
                 width={200}
                 height={147}
+                loading="eager"
               />
             </Link>
           </div>

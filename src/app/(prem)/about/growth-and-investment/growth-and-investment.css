@@ -99,10 +99,10 @@
 .growth-page h1 {
   color: var(--color-brand-navy);
   font-family: var(--font-display);
-  font-size: clamp(2.5rem, 5vw, 3.8rem);
+  font-size: clamp(2.5rem, 4.5vw, 3.6rem);
   font-weight: 700;
-  letter-spacing: -0.04em;
-  line-height: 1.1;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
   margin-bottom: 0;
   max-width: 64ch;
 }
@@ -110,10 +110,10 @@
 .growth-page h2 {
   color: var(--color-brand-navy);
   font-family: var(--font-display);
-  font-size: clamp(2.15rem, 3.65vw, 3.6rem);
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
   font-weight: 700;
-  letter-spacing: -0.035em;
-  line-height: 1.04;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
   margin-bottom: 0;
 }
 
@@ -178,34 +178,75 @@
 
 /* ===== Hero ===== */
 .gi-hero {
-  background: #ffffff;
-}
-
-.gi-hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 44%) minmax(0, 56%);
-  min-height: 354px;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--color-brand-navy-deep);
+  min-height: max(400px, calc(100vh - var(--pm-hero-offset, 198px)));
+  min-height: max(400px, calc(100dvh - var(--pm-hero-offset, 198px)));
+  display: flex;
   align-items: center;
 }
 
-.gi-hero-copy {
-  align-self: center;
-  padding-right: 44px;
-}
-
-.gi-hero-body {
-  max-width: 620px;
-  color: var(--color-brand-slate);
-  font-size: 0.98rem;
-  line-height: 1.72;
-  margin-top: 22px;
-}
-
 .gi-hero-visual {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.gi-hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 16, 65, 0.94) 0%,
+    rgba(0, 16, 65, 0.8) 52%,
+    rgba(0, 16, 65, 0.36) 100%
+  );
+}
+
+.gi-hero-grid {
   position: relative;
-  min-height: 354px;
-  overflow: hidden;
-  clip-path: polygon(14% 0, 100% 0, 100% 100%, 0 100%);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding-block: clamp(32px, 4.5vw, 60px);
+}
+
+.gi-hero-copy {
+  max-width: 660px;
+  animation: giHeroEnter 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.gi-hero-copy h1 {
+  color: var(--color-brand-white);
+}
+
+@keyframes giHeroEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gi-hero-copy {
+    animation: none;
+  }
+}
+
+.growth-page .gi-hero-body {
+  max-width: 60ch;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 1rem;
+  line-height: 1.72;
+  margin-top: 20px;
 }
 
 .gi-cover-image {

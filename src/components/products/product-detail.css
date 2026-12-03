@@ -14,17 +14,16 @@
 }
 
 .pm-product-hero--photo {
-  height: calc(100vh - var(--fn-nav-height, 72px) - 68px);
-  height: calc(100dvh - var(--fn-nav-height, 72px) - 68px);
+  min-height: max(400px, calc(100dvh - var(--pm-hero-offset, 140px)));
+  height: calc(100dvh - var(--pm-hero-offset, 140px));
   min-height: 460px;
   background-color: #0d1527;
 }
 
 @media (max-width: 1040px) {
   .pm-product-hero--photo {
-    height: calc(100vh - 76px);
-    height: calc(100dvh - 76px);
-    min-height: 420px;
+    min-height: max(400px, calc(100dvh - var(--pm-hero-offset, 76px)));
+    height: calc(100dvh - var(--pm-hero-offset, 76px));
   }
 }
 

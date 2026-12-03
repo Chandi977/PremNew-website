@@ -12,6 +12,7 @@ export default function PressShopPage() {
 
   return (
     <ProductDetailView
+      heroVariant="capability"
       title={page.title}
       image={page.heroImage}
       imageAlt={page.heroImageAlt}

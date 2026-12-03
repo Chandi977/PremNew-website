@@ -2,8 +2,8 @@
   overflow-x: clip;
   background: var(--color-brand-white);
   color: var(--color-brand-navy);
-  --font-display: var(--font-pdf-display, var(--font-display));
-  --font-sans: var(--font-pdf-sans, var(--font-sans));
+  --font-display: var(--font-pdf-display, "Rubik", Arial, sans-serif);
+  --font-sans: var(--font-pdf-sans, "Open Sans", Arial, sans-serif);
   font-family: var(--font-sans);
 }
 

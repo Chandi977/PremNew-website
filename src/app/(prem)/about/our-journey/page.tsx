@@ -3,6 +3,10 @@ import Link from "next/link";
 
 import { Rubik, Open_Sans } from "next/font/google";
 
+import {
+  AboutSectionReveal,
+  FirstFoldHero,
+} from "@/components/about/AboutFirstFold";
 import { pdfCopy } from "@/lib/pdf-copy";
 
 import "./our-journey.css";
@@ -132,7 +136,7 @@ export default function OurJourneyPage() {
       </div>
 
       {/* Hero: Full-width facility image with angled deep-navy content panel */}
-      <header className="oj-hero">
+      <FirstFoldHero as="header" className="oj-hero" defaultOffset={194}>
         <div className="oj-hero-media">
           <Image
             src="/img/products/home-hero-packaging.jpg"
@@ -167,47 +171,51 @@ export default function OurJourneyPage() {
             </div>
           </div>
         </div>
-      </header>
+      </FirstFoldHero>
 
       {/* A Legacy of Growth */}
       <section className="oj-legacy" aria-labelledby="oj-legacy-title">
         <div className="oj-shell">
-          <div className="oj-legacy-grid">
-            <div className="oj-legacy-copy">
-              <h2 id="oj-legacy-title" className="oj-section-heading">
-                A Legacy of Growth
-              </h2>
-              <span className="oj-heading-rule" aria-hidden="true" />
-              <p>
-                Prem Industries India Limited has evolved from a single
-                corrugation setup into a diversified manufacturing group with
-                capabilities across packaging and sheet metal. Over the decades,
-                we have consistently invested in technology, expanded our
-                infrastructure and built long-term partnerships with leading
-                brands, driven by a commitment to quality, reliability and
-                customer success.
-              </p>
-            </div>
-            <div className="oj-legacy-media">
-              <Image
-                src="/sheetmetal/best.jpg"
-                alt="Aerial view of Prem Industries manufacturing unit"
-                fill
-                sizes="(max-width: 980px) 100vw, 48vw"
-                className="oj-cover-img"
-              />
-            </div>
-          </div>
-
-          <dl className="oj-stats-bar" aria-label="Company scale highlights">
-            {legacyStats.map((stat) => (
-              <div key={stat.value} className="oj-stat-card">
-                <dt className="oj-stat-label">{stat.label}</dt>
-                <dd className="oj-stat-value">{stat.value}</dd>
-                <span className="oj-stat-rule" aria-hidden="true" />
+          <AboutSectionReveal>
+            <div className="oj-legacy-grid">
+              <div className="oj-legacy-copy">
+                <h2 id="oj-legacy-title" className="oj-section-heading">
+                  A Legacy of Growth
+                </h2>
+                <span className="oj-heading-rule" aria-hidden="true" />
+                <p>
+                  Prem Industries India Limited has evolved from a single
+                  corrugation setup into a diversified manufacturing group with
+                  capabilities across packaging and sheet metal. Over the decades,
+                  we have consistently invested in technology, expanded our
+                  infrastructure and built long-term partnerships with leading
+                  brands, driven by a commitment to quality, reliability and
+                  customer success.
+                </p>
               </div>
-            ))}
-          </dl>
+              <div className="oj-legacy-media">
+                <Image
+                  src="/sheetmetal/best.jpg"
+                  alt="Aerial view of Prem Industries manufacturing unit"
+                  fill
+                  sizes="(max-width: 980px) 100vw, 48vw"
+                  className="oj-cover-img"
+                />
+              </div>
+            </div>
+          </AboutSectionReveal>
+
+          <AboutSectionReveal delay={0.08}>
+            <dl className="oj-stats-bar" aria-label="Company scale highlights">
+              {legacyStats.map((stat) => (
+                <div key={stat.value} className="oj-stat-card">
+                  <dt className="oj-stat-label">{stat.label}</dt>
+                  <dd className="oj-stat-value">{stat.value}</dd>
+                  <span className="oj-stat-rule" aria-hidden="true" />
+                </div>
+              ))}
+            </dl>
+          </AboutSectionReveal>
         </div>
       </section>
 

@@ -12,6 +12,7 @@ export default function MouldDesignPage() {
 
   return (
     <ProductDetailView
+      heroVariant="capability"
       title={page.title}
       image={page.heroImage}
       imageAlt={page.heroImageAlt}

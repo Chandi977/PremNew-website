@@ -7,6 +7,11 @@ import { getInfoPage } from "@/lib/info-pages";
 
 import { Rubik, Open_Sans } from "next/font/google";
 
+import {
+  AboutSectionReveal,
+  FirstFoldHero,
+} from "@/components/about/AboutFirstFold";
+
 import "./locations.css";
 
 const rubik = Rubik({
@@ -31,6 +36,74 @@ const breadcrumbItems = [
   { label: "About Us", href: "/about" },
   { label: "Our Units", href: "/locations" },
 ];
+
+const unitImageMap: Record<string, { src: string; alt: string }> = {
+  "Unit 1 - Corporate Office": {
+    src: "/unit/Unit1.png",
+    alt: "Prem Industries Unit 1 corporate office in Ghaziabad",
+  },
+  "Unit 2": {
+    src: "/unit/Unit-2.jpg.jpeg",
+    alt: "Prem Industries Unit 2 facility in Ghaziabad",
+  },
+  "Unit 3": {
+    src: "/unit/Unit3.png",
+    alt: "Prem Industries Unit 3 facility in Greater Noida",
+  },
+  "Unit 4": {
+    src: "/unit/Unit4.png",
+    alt: "Prem Industries Unit 4 facility in Dadri",
+  },
+};
+
+function FacilityUnitRow({
+  unitName,
+  unitAddress,
+  index,
+}: {
+  unitName: string;
+  unitAddress: string;
+  index: number;
+}) {
+  const numberMatch = unitName.match(/Unit\s*(\d+)/i);
+  const unitNumber = numberMatch ? numberMatch[1] : String(index + 1);
+  const unitImage = unitImageMap[unitName] || {
+    src: "/unit/Unit1.png",
+    alt: "Prem Industries facility",
+  };
+
+  return (
+    <AboutSectionReveal>
+      <article
+        className={`locations-unit${index % 2 === 1 ? " locations-unit--reverse" : ""}`}
+      >
+        <div className="locations-unit__media">
+          <Image
+            src={unitImage.src}
+            alt={unitImage.alt}
+            fill
+            sizes="(max-width: 980px) 100vw, 46vw"
+          />
+        </div>
+        <div className="locations-unit__content">
+          <span className="locations-unit__number">{unitNumber}</span>
+          <h3>{unitName}</h3>
+          <p className="locations-unit__address">{unitAddress}</p>
+          <a
+            className="locations-unit__map"
+            href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(unitAddress)}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Open ${unitName} in maps`}
+          >
+            Open in maps
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+    </AboutSectionReveal>
+  );
+}
 
 export default function LocationsPageView() {
   const overviewSection = page.sections[0];
@@ -70,9 +143,11 @@ export default function LocationsPageView() {
         </nav>
       </div>
 
-      <section
+      <FirstFoldHero
+        as="section"
         className="locations-hero"
         aria-labelledby="locations-title"
+        defaultOffset={198}
       >
         <Image
           src={page.heroImage}
@@ -96,35 +171,39 @@ export default function LocationsPageView() {
             </div>
           </div>
         </div>
-      </section>
+      </FirstFoldHero>
 
       <section
         className="locations-intro"
         aria-labelledby="locations-footprint-title"
       >
-        <div className="locations-shell locations-intro__grid">
-          <h2 id="locations-footprint-title">{overviewTitle}</h2>
-          <div className="locations-intro__copy">
-            {overviewParagraphs.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
-            ))}
-          </div>
-        </div>
         <div className="locations-shell">
-          <dl className="locations-stats" aria-label="Manufacturing footprint summary">
-            <div>
-              <dt>Specialised Units in Uttar Pradesh</dt>
-              <dd>4</dd>
+          <AboutSectionReveal>
+            <div className="locations-intro__grid">
+              <h2 id="locations-footprint-title">{overviewTitle}</h2>
+              <div className="locations-intro__copy">
+                {overviewParagraphs.map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
+              </div>
             </div>
-            <div>
-              <dt>Industrial Hubs (Ghaziabad, Greater Noida, Dadri)</dt>
-              <dd>3</dd>
-            </div>
-            <div>
-              <dt>Established Manufacturing Legacy</dt>
-              <dd>1966</dd>
-            </div>
-          </dl>
+          </AboutSectionReveal>
+          <AboutSectionReveal delay={0.08}>
+            <dl className="locations-stats" aria-label="Manufacturing footprint summary">
+              <div>
+                <dt>Specialised Units in Uttar Pradesh</dt>
+                <dd>4</dd>
+              </div>
+              <div>
+                <dt>Industrial Hubs (Ghaziabad, Greater Noida, Dadri)</dt>
+                <dd>3</dd>
+              </div>
+              <div>
+                <dt>Established Manufacturing Legacy</dt>
+                <dd>1966</dd>
+              </div>
+            </dl>
+          </AboutSectionReveal>
         </div>
       </section>
 
@@ -136,70 +215,14 @@ export default function LocationsPageView() {
           </div>
 
           <div className="locations-unit-list">
-            {unitsItems.map((unit, index) => {
-              const unitName = unit.label;
-              const unitAddress = unit.detail ?? "";
-
-              const numberMatch = unitName.match(/Unit\s*(\d+)/i);
-              const unitNumber = numberMatch ? numberMatch[1] : String(index + 1);
-
-              const unitImageMap: Record<string, { src: string; alt: string }> = {
-                "Unit 1 - Corporate Office": {
-                  src: "/unit/Unit1.png",
-                  alt: "Prem Industries Unit 1 corporate office in Ghaziabad",
-                },
-                "Unit 2": {
-                  src: "/unit/Unit-2.jpg.jpeg",
-                  alt: "Prem Industries Unit 2 facility in Ghaziabad",
-                },
-                "Unit 3": {
-                  src: "/unit/Unit3.png",
-                  alt: "Prem Industries Unit 3 facility in Greater Noida",
-                },
-                "Unit 4": {
-                  src: "/unit/Unit4.png",
-                  alt: "Prem Industries Unit 4 facility in Dadri",
-                },
-              };
-
-              const unitImage = unitImageMap[unitName] || {
-                src: "/unit/Unit1.png",
-                alt: "Prem Industries facility",
-              };
-
-              return (
-                <article
-                  key={unitName}
-                  className={`locations-unit${index % 2 === 1 ? " locations-unit--reverse" : ""}`}
-                >
-                  <div className="locations-unit__media">
-                    <Image
-                      src={unitImage.src}
-                      alt={unitImage.alt}
-                      fill
-                      sizes="(max-width: 980px) 100vw, 46vw"
-                    />
-                  </div>
-                  <div className="locations-unit__content">
-                    <span className="locations-unit__number">
-                      {unitNumber}
-                    </span>
-                    <h3>{unitName}</h3>
-                    <p className="locations-unit__address">{unitAddress}</p>
-                    <a
-                      className="locations-unit__map"
-                      href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(unitAddress)}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`Open ${unitName} in maps`}
-                    >
-                      Open in maps
-                      <span aria-hidden="true">↗</span>
-                    </a>
-                  </div>
-                </article>
-              );
-            })}
+            {unitsItems.map((unit, index) => (
+              <FacilityUnitRow
+                key={unit.label}
+                unitName={unit.label}
+                unitAddress={unit.detail ?? ""}
+                index={index}
+              />
+            ))}
           </div>
         </div>
       </section>

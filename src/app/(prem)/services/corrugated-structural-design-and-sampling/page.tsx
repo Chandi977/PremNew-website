@@ -17,6 +17,12 @@ export default function CorrugatedDesignPage() {
         heroImage={page.heroImage}
         heroImageAlt={page.heroImageAlt}
         sections={page.sections}
+        heroVariant="capability"
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "Capabilities", href: "/infrastructure" },
+          { label: "Packaging & Printing", href: route },
+        ]}
       />
     </>
   );

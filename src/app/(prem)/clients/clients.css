@@ -103,48 +103,82 @@
   font-weight: 600;
 }
 
-/* ===== Hero — premium split layout, navy content + industrial photography ===== */
+/* ===== Hero — full-bleed industrial photography + navy scrim ===== */
 .clients-hero {
   position: relative;
+  isolation: isolate;
   display: flex;
-  height: clamp(420px, 38vw, 520px);
-  min-height: clamp(420px, 38vw, 520px);
+  align-items: center;
+  min-height: max(400px, calc(100vh - var(--pm-hero-offset, 198px)));
+  min-height: max(400px, calc(100dvh - var(--pm-hero-offset, 198px)));
   overflow: hidden;
   background: var(--color-brand-navy-deep);
 }
 
-.clients-hero-diagonal {
-  position: absolute;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  width: 60%;
-  clip-path: polygon(0 0, 100% 0, 70% 100%, 0 100%);
-  background: url("/clients/banner.jpg") center center / cover no-repeat;
+.clients-hero-image {
+  display: block;
+  z-index: 0;
+  object-fit: cover;
+  object-position: center;
 }
 
-.clients-hero-image {
-  display: none;
+.clients-hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 16, 65, 0.94) 0%,
+    rgba(0, 16, 65, 0.78) 52%,
+    rgba(0, 16, 65, 0.36) 100%
+  );
+}
+
+.clients-hero-inner {
+  position: relative;
+  z-index: 2;
+  padding-block: clamp(32px, 4.5vw, 60px);
 }
 
 .clients-hero-content {
-  position: relative;
-  z-index: 2;
-  width: 40%;
-  padding: clamp(40px, 5vw, 80px);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  max-width: 640px;
   color: #ffffff;
   text-align: left;
+  animation: clientsHeroEnter 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.clients-hero-rule {
+  display: inline-block;
+  width: 34px;
+  height: 4px;
+  background: var(--color-brand-red);
+  margin-top: 14px;
+  margin-bottom: 18px;
+}
+
+@keyframes clientsHeroEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clients-hero-content {
+    animation: none;
+  }
 }
 
 .clients-hero-heading {
   font-family: var(--font-display);
-  font-size: clamp(1.75rem, 2.5vw, 2.25rem);
+  font-size: clamp(2.5rem, 4.5vw, 3.6rem);
   font-weight: 700;
-  letter-spacing: -0.025em;
-  line-height: 1.18;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
   margin: 0;
   color: #ffffff;
   max-width: 48ch;
@@ -165,8 +199,9 @@
 
 @media (max-width: 1024px) {
   .clients-hero {
-    height: clamp(420px, 38vw, 520px);
-    min-height: clamp(420px, 38vw, 520px);
+    height: calc(100vh - var(--pm-hero-offset, 179px));
+    height: calc(100dvh - var(--pm-hero-offset, 179px));
+    min-height: max(380px, calc(100dvh - var(--pm-hero-offset, 179px)));
   }
 
   .clients-hero-content {
@@ -176,8 +211,9 @@
 
 @media (max-width: 767px) {
   .clients-hero {
-    height: clamp(400px, 60vw, 520px);
-    min-height: clamp(400px, 60vw, 520px);
+    height: auto;
+    min-height: max(360px, calc(100vh - var(--pm-hero-offset, 179px)));
+    min-height: max(360px, calc(100dvh - var(--pm-hero-offset, 179px)));
   }
 
   .clients-hero::after {
@@ -292,10 +328,10 @@
 
 .clients-showcase-heading {
   font-family: var(--font-display);
-  font-size: clamp(2.15rem, 3.65vw, 3.6rem);
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
   font-weight: 700;
-  letter-spacing: -0.035em;
-  line-height: 1.04;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
   color: var(--color-brand-navy);
   margin-bottom: 14px;
 }

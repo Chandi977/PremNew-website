@@ -2,10 +2,17 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
+import { CapabilityHero } from "@/components/capabilities/CapabilityHero";
 import catalog from "@/lib/content/product-catalog.json";
 import { pdfCopy } from "@/lib/pdf-copy";
+import {
+  buildProductGuideFromProps,
+  productGuides,
+  type ProductGuideContent,
+} from "@/lib/product-guides";
 
 import { ProductMotionObserver } from "./ProductMotionObserver";
+import { ProductGuide } from "./ProductGuide";
 import "./product-detail.css";
 
 function CheckIcon() {
@@ -48,6 +55,8 @@ export interface ProductDetailViewProps {
   related: Array<{ label: string; href: string }>;
   relatedHeading: string;
   isGraphicBanner?: boolean;
+  heroVariant?: "product" | "capability";
+  guide?: ProductGuideContent;
 }
 
 function getHeroSummary(heroSummary?: string, paragraphs: string[] = []): string {
@@ -77,6 +86,8 @@ export function ProductDetailView({
   related,
   relatedHeading,
   isGraphicBanner = false,
+  heroVariant = "product",
+  guide,
 }: ProductDetailViewProps) {
   const cleanParagraphs = paragraphs.filter(
     (paragraph, index, list) =>
@@ -86,78 +97,119 @@ export function ProductDetailView({
   const summaryText = getHeroSummary(heroSummary, cleanParagraphs);
   const divisionLabel =
     breadcrumbs.length >= 3 ? breadcrumbs[breadcrumbs.length - 2]?.label : undefined;
+  const resolvedGuide =
+    heroVariant === "product"
+      ? (guide ??
+        buildProductGuideFromProps({
+          title,
+          divisionLabel,
+          image,
+          imageAlt,
+          paragraphs: cleanParagraphs,
+          features,
+          cta,
+          related,
+        }))
+      : guide;
 
   return (
     <div className="industify-next-body">
-      <header
-        className={`pm-product-hero ${
-          isGraphicBanner ? "pm-product-hero--banner" : "pm-product-hero--photo"
-        }`}
-      >
-        {image && (
-          <div className="pm-product-hero-media">
-            <Image
-              src={image}
-              alt={imageAlt ?? title}
-              fill
-              priority
-              sizes="100vw"
-              className={`pm-product-hero-img ${
-                isGraphicBanner
-                  ? "pm-product-hero-img--banner"
-                  : "pm-product-hero-img--photo"
-              }`}
-            />
-          </div>
-        )}
+      {heroVariant === "capability" ? (
+        <CapabilityHero
+          title={title}
+          description={summaryText}
+          backgroundImage={image ?? "/home/Innovation.jpg"}
+          backgroundImageAlt={imageAlt ?? title}
+          breadcrumbs={breadcrumbs}
+        />
+      ) : (
+        <header
+          className={`pm-product-hero ${
+            isGraphicBanner ? "pm-product-hero--banner" : "pm-product-hero--photo"
+          }`}
+        >
+          {image && (
+            <div className="pm-product-hero-media">
+              <Image
+                src={image}
+                alt={imageAlt ?? title}
+                fill
+                priority
+                sizes={guide ? "(max-width: 640px) 1300px, 100vw" : "100vw"}
+                className={`pm-product-hero-img ${
+                  isGraphicBanner
+                    ? "pm-product-hero-img--banner"
+                    : "pm-product-hero-img--photo"
+                }`}
+              />
+            </div>
+          )}
 
-        <div className="container pm-product-hero-inner">
-          <nav className="pm-product-breadcrumbs" aria-label="Breadcrumb">
-            <ol>
-              {breadcrumbs.map((crumb, index) => {
-                const isLast = index === breadcrumbs.length - 1;
-                return (
-                  <li key={`${crumb.label}-${crumb.href}`}>
-                    {isLast ? (
-                      <span
-                        className="pm-product-breadcrumbs-current"
-                        aria-current="page"
-                      >
-                        {crumb.label}
-                      </span>
-                    ) : (
-                      <>
-                        <Link href={crumb.href}>{crumb.label}</Link>
+          <div className="container pm-product-hero-inner">
+            <nav className="pm-product-breadcrumbs" aria-label="Breadcrumb">
+              <ol>
+                {breadcrumbs.map((crumb, index) => {
+                  const isLast = index === breadcrumbs.length - 1;
+                  return (
+                    <li key={`${crumb.label}-${crumb.href}`}>
+                      {isLast ? (
                         <span
-                          className="pm-product-breadcrumbs-sep"
-                          aria-hidden="true"
+                          className="pm-product-breadcrumbs-current"
+                          aria-current="page"
                         >
-                          /
+                          {crumb.label}
                         </span>
-                      </>
-                    )}
-                  </li>
-                );
-              })}
-            </ol>
-          </nav>
+                      ) : (
+                        <>
+                          <Link href={crumb.href}>{crumb.label}</Link>
+                          <span
+                            className="pm-product-breadcrumbs-sep"
+                            aria-hidden="true"
+                          >
+                            /
+                          </span>
+                        </>
+                      )}
+                    </li>
+                  );
+                })}
+              </ol>
+            </nav>
 
-          <div className="pm-product-hero-title-wrap">
-            {divisionLabel && (
-              <span className="pm-product-hero-eyebrow">{divisionLabel}</span>
-            )}
-            <h1 className="pm-product-hero-title">{title}</h1>
-            <span className="pm-product-hero-rule" aria-hidden="true" />
-            {summaryText && (
-              <p className="pm-product-hero-summary">{summaryText}</p>
-            )}
+            <div className="pm-product-hero-title-wrap">
+              {divisionLabel && (
+                <span className="pm-product-hero-eyebrow">{divisionLabel}</span>
+              )}
+              <h1 className="pm-product-hero-title">{title}</h1>
+              <span className="pm-product-hero-rule" aria-hidden="true" />
+              {summaryText && (
+                <p className="pm-product-hero-summary">{summaryText}</p>
+              )}
+            </div>
           </div>
-        </div>
-      </header>
+        </header>
+      )}
 
       <ProductMotionObserver />
 
-      <div className="industify_fn_sidebarpage pm-product-sidebarpage">
+      {resolvedGuide ? (
+        <ProductGuide
+          guide={resolvedGuide}
+          related={related}
+          relatedHeading={relatedHeading}
+          badgeSub={
+            divisionLabel?.toLowerCase().includes("packag")
+              ? "PACK"
+              : divisionLabel?.toLowerCase().includes("steel") ||
+                  divisionLabel?.toLowerCase().includes("metal")
+                ? "STEEL"
+                : divisionLabel?.toLowerCase().includes("inject")
+                  ? "MOULD"
+                  : "PREM"
+          }
+        />
+      ) : (
+        <div className="industify_fn_sidebarpage pm-product-sidebarpage">
         <div className="container">
           <div className="s_inner">
             <div className="industify_fn_leftsidebar">
@@ -259,7 +311,8 @@ export function ProductDetailView({
             </div>
           </div>
         </div>
-      </div>
+        </div>
+      )}
     </div>
   );
 }
@@ -302,6 +355,7 @@ export function ProductDetailPage({ slug }: { slug: string }) {
       relatedHeading={`More in ${categoryName}`}
       related={related}
       isGraphicBanner={isGraphicBanner}
+      guide={productGuides[slug]}
     />
   );
 }

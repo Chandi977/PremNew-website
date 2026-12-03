@@ -1,6 +1,9 @@
 import Image from "next/image";
+import Link from "next/link";
 
 import { Rubik, Open_Sans } from "next/font/google";
+
+import { CapabilityHero } from "@/components/capabilities/CapabilityHero";
 
 import "./pdf-info-page.css";
 
@@ -146,39 +149,84 @@ function Section({ section, index }) {
   return <ProseSection section={section} index={index} />;
 }
 
+/**
+ * @param {object} props
+ * @param {string} props.title
+ * @param {string} props.lede
+ * @param {string} props.heroImage
+ * @param {string} props.heroImageAlt
+ * @param {Array<any>} props.sections
+ * @param {Array<{ label: string; href: string }>} [props.breadcrumbs]
+ * @param {"default" | "capability"} [props.heroVariant]
+ */
 export default function PdfInfoPage({
   title,
   lede,
   heroImage,
   heroImageAlt,
   sections,
+  breadcrumbs = [],
+  heroVariant = "default",
 }) {
   return (
     <article
-      className="pdf-info"
-      style={{
-        "--font-display": rubik.variable,
-        "--font-sans": openSans.variable,
-      }}
+      className={`pdf-info ${rubik.variable} ${openSans.variable}`}
     >
-      <header className="pdf-info-hero">
-        <Image
-          src={heroImage}
-          alt={heroImageAlt}
-          fill
-          priority
-          sizes="100vw"
-          className="pdf-info-hero-image"
+      {heroVariant === "capability" ? (
+        <CapabilityHero
+          title={title}
+          description={lede}
+          backgroundImage={heroImage}
+          backgroundImageAlt={heroImageAlt}
+          breadcrumbs={breadcrumbs}
         />
-        <div className="pdf-info-hero-inner">
-          <div className="site-shell-tight pdf-info-shell pdf-info-hero-shell">
-            <div className="pdf-info-hero-panel">
-              <h1>{title}</h1>
-              <p>{lede}</p>
+      ) : (
+        <>
+          {Array.isArray(breadcrumbs) && breadcrumbs.length > 0 && (
+            <div className="site-shell-tight pdf-info-shell">
+              <nav aria-label="Breadcrumb" className="pdf-info-breadcrumb">
+                <ol>
+                  {breadcrumbs.map((crumb, index) => {
+                    const isLast = index === breadcrumbs.length - 1;
+                    return (
+                      <li key={crumb.label} className="pdf-info-breadcrumb-item">
+                        {isLast ? (
+                          <span aria-current="page">{crumb.label}</span>
+                        ) : (
+                          <>
+                            <Link href={crumb.href}>{crumb.label}</Link>
+                            <span className="pdf-info-breadcrumb-sep" aria-hidden="true">
+                              /
+                            </span>
+                          </>
+                        )}
+                      </li>
+                    );
+                  })}
+                </ol>
+              </nav>
             </div>
-          </div>
-        </div>
-      </header>
+          )}
+          <header className="pdf-info-hero">
+            <Image
+              src={heroImage}
+              alt={heroImageAlt}
+              fill
+              priority
+              sizes="100vw"
+              className="pdf-info-hero-image"
+            />
+            <div className="pdf-info-hero-inner">
+              <div className="site-shell-tight pdf-info-shell pdf-info-hero-shell">
+                <div className="pdf-info-hero-panel">
+                  <h1>{title}</h1>
+                  <p>{lede}</p>
+                </div>
+              </div>
+            </div>
+          </header>
+        </>
+      )}
 
       {sections.map((section, index) => (
         <Section key={section.id} section={section} index={index} />
