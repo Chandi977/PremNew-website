@@ -1564,6 +1564,11 @@ body:has(.industify-next-body[data-nav-skin="transdark"]) .industify_fn_header {
   padding: 0 !important;
   animation: none !important;
   visibility: visible !important;
+  pointer-events: none;
+}
+
+.pm-global-hero-breadcrumb-layer a,
+.pm-global-hero-breadcrumb-layer button {
   pointer-events: auto;
 }
 

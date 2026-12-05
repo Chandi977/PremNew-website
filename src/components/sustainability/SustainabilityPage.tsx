@@ -164,6 +164,15 @@ export function SustainabilityView({ title }: SustainabilityPageProps) {
   const bannerRef = useRef<HTMLElement>(null);
   const thumbRefs = useRef<Record<number, HTMLButtonElement | null>>({});
   const elapsedRef = useRef(0);
+  const navLockTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (navLockTimerRef.current !== null) {
+        window.clearTimeout(navLockTimerRef.current);
+      }
+    };
+  }, []);
 
   const goToSlide = useCallback(
     (targetIndex: number) => {
@@ -190,8 +199,17 @@ export function SustainabilityView({ title }: SustainabilityPageProps) {
       elapsedRef.current = 0;
       setProgressPct(0);
       setThumbHidden(false);
-      setIsNavLocked(true);
-      window.setTimeout(() => setIsNavLocked(false), 1400);
+
+      if (!reduced) {
+        setIsNavLocked(true);
+        if (navLockTimerRef.current !== null) {
+          window.clearTimeout(navLockTimerRef.current);
+        }
+        navLockTimerRef.current = window.setTimeout(() => {
+          setIsNavLocked(false);
+          navLockTimerRef.current = null;
+        }, 900);
+      }
     },
     [activeSlide, isNavLocked, reduced],
   );

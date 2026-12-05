@@ -6,6 +6,7 @@ import { useEffect, useLayoutEffect, useState } from "react";
 import { siteConfig } from "@/lib/site";
 
 import { GlobalFirstFoldSync } from "./GlobalFirstFoldSync";
+import { GlobalTechnologySection } from "./GlobalTechnologySection";
 import { IndustifyFooter } from "./SiteFooter";
 import { IndustifyHeader } from "./SiteHeader";
 
@@ -163,6 +164,7 @@ export default function IndustifySiteShell({
             {children}
           </div>
         </div>
+        <GlobalTechnologySection />
         <IndustifyFooter />
       </div>
     </>

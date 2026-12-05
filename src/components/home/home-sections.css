@@ -41,7 +41,7 @@
   font-weight: 700;
   letter-spacing: -0.04em;
   line-height: 1.1;
-  color: var(--accent, #b33f12);
+  color: var(--accent, #d4141a);
   margin-bottom: clamp(16px, 2vw, 24px);
 }
 
@@ -58,7 +58,7 @@
   align-items: center;
   gap: 8px;
   padding: 12px 24px;
-  background: var(--accent, #b33f12);
+  background: var(--accent, #d4141a);
   color: #ffffff;
   font-family: "Open Sans", Arial, sans-serif;
   font-size: 14px;
@@ -84,7 +84,7 @@
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: var(--accent, #b33f12);
+  background: var(--accent, #d4141a);
   opacity: 0.06;
   transform: rotate(45deg);
 }
@@ -106,9 +106,9 @@
 .hero-slider__nav-next {
   width: 44px;
   height: 44px;
-  border: 2px solid var(--accent, #b33f12);
+  border: 2px solid var(--accent, #d4141a);
   background: transparent;
-  color: var(--accent, #b33f12);
+  color: var(--accent, #d4141a);
   border-radius: 50%;
   cursor: pointer;
   display: flex;
@@ -119,13 +119,13 @@
 
 .hero-slider__nav-prev:hover,
 .hero-slider__nav-next:hover {
-  background: var(--accent, #b33f12);
+  background: var(--accent, #d4141a);
   color: #ffffff;
 }
 
 .hero-slider__nav-prev:focus-visible,
 .hero-slider__nav-next:focus-visible {
-  outline: 2px solid var(--accent, #b33f12);
+  outline: 2px solid var(--accent, #d4141a);
   outline-offset: 2px;
 }
 
@@ -144,7 +144,7 @@
 .hero-dot {
   width: 12px;
   height: 12px;
-  border: 2px solid var(--accent, #b33f12);
+  border: 2px solid var(--accent, #d4141a);
   background: transparent;
   border-radius: 50%;
   cursor: pointer;
@@ -152,11 +152,11 @@
 }
 
 .hero-dot:hover {
-  background: var(--accent, #b33f12);
+  background: var(--accent, #d4141a);
 }
 
 .hero-dot--active {
-  background: var(--accent, #b33f12);
+  background: var(--accent, #d4141a);
 }
 
 /* Progress indicator */
@@ -166,7 +166,7 @@
   left: 0;
   width: 0%;
   height: 2px;
-  background: var(--accent, #b33f12);
+  background: var(--accent, #d4141a);
   transition: width 7000ms linear;
   pointer-events: none;
 }
@@ -182,13 +182,13 @@
   top: 12px;
   left: 12px;
   background: rgba(179, 63, 18, 0.15);
-  border: 1px solid var(--accent, #b33f12);
+  border: 1px solid var(--accent, #d4141a);
   border-radius: 4px;
   padding: 4px 8px;
   font-family: "Rubik", Arial, sans-serif;
   font-size: 11px;
   font-weight: 700;
-  color: var(--accent, #b33f12);
+  color: var(--accent, #d4141a);
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -205,9 +205,9 @@
 .hero-slider__btn {
   width: 32px;
   height: 32px;
-  border: 2px solid var(--accent, #b33f12);
+  border: 2px solid var(--accent, #d4141a);
   background: transparent;
-  color: var(--accent, #b33f12);
+  color: var(--accent, #d4141a);
   border-radius: 50%;
   cursor: pointer;
   display: flex;
@@ -217,7 +217,7 @@
 }
 
 .hero-slider__btn:hover {
-  background: var(--accent, #b33f12);
+  background: var(--accent, #d4141a);
   color: #ffffff;
 }
 
@@ -253,7 +253,7 @@
   --gutter: 20px;
   --navy: #14254c;
   --navy-deep: #0f1c3a;
-  --orange: #b33f12;
+  --orange: #d4141a;
   --muted: #5b6472;
   --line: #dce2ea;
   box-sizing: border-box;
@@ -828,7 +828,7 @@
 }
 
 .industify-next-body .pm-news-card-link:focus-visible {
-  outline: 3px solid var(--color-accent, #b33f12);
+  outline: 3px solid var(--color-accent, #d4141a);
   outline-offset: 3px;
 }
 
@@ -879,7 +879,7 @@
   padding: 4px 10px;
   border-radius: 4px;
   background: rgba(179, 63, 18, 0.10);
-  color: var(--color-accent, #b33f12);
+  color: var(--color-accent, #d4141a);
   font-family: "Open Sans", Arial, sans-serif;
   font-size: 11px;
   font-weight: 800;
@@ -960,7 +960,7 @@
 }
 
 .industify-next-body .pm-news-cta:focus-visible {
-  outline: 3px solid var(--color-accent, #b33f12);
+  outline: 3px solid var(--color-accent, #d4141a);
   outline-offset: 2px;
 }
 
@@ -1677,7 +1677,7 @@
   }
 
   .industify-next-body .industify_slider_alpha .swiper-pagination-progressbar-fill {
-    background: #b33f12;
+    background: #d4141a;
   }
 
   .industify-next-body .fn_cs_principles_modern.pm-principles ul.fn_cs_miniboxes {

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { FirstFoldHero } from "@/components/about/AboutFirstFold";
 
 export interface BreadcrumbItem {
   label: string;
@@ -74,6 +75,87 @@ export function ConsistencyHero({
         </div>
       </div>
     </header>
+  );
+}
+
+interface AboutHeroProps extends HeroProps {
+  breadcrumbs: BreadcrumbItem[];
+  primaryHref?: string;
+  primaryLabel?: string;
+  secondaryHref?: string;
+  secondaryLabel?: string;
+}
+
+export function ConsistencyAboutHero({
+  alt,
+  breadcrumbs,
+  className = "",
+  image,
+  lede,
+  primaryHref = "#overview",
+  primaryLabel = "ESTABLISHED IN 1966",
+  secondaryHref = "/about",
+  secondaryLabel = "ABOUT",
+  title,
+}: AboutHeroProps) {
+  return (
+    <FirstFoldHero as="header" className={`pc-about-hero-fold ${className}`} defaultOffset={121}>
+      <div className="pc-about-hero-header">
+        <nav aria-label="Breadcrumb" className="pc-about-hero-breadcrumb">
+          <ol>
+            {breadcrumbs.map((item, index) => {
+              const isLast = index === breadcrumbs.length - 1;
+              return (
+                <li key={item.href} className="pc-about-hero-breadcrumb-item">
+                  {isLast ? (
+                    <span aria-current="page">{item.label}</span>
+                  ) : (
+                    <>
+                      <Link href={item.href}>{item.label}</Link>
+                      <span className="pc-about-hero-breadcrumb-sep" aria-hidden="true">
+                        /
+                      </span>
+                    </>
+                  )}
+                </li>
+              );
+            })}
+          </ol>
+        </nav>
+
+        <div className="pc-about-hero-container">
+          <div className="pc-about-hero-content">
+            <div className="pc-about-hero-title">
+              <h1>{title}</h1>
+              <p>{lede}</p>
+            </div>
+            <div className="pc-about-hero-actions">
+              <a className="pc-about-hero-discover" href={primaryHref}>
+                {primaryLabel}
+              </a>
+              <Link className="pc-about-hero-secondary" href={secondaryHref}>
+                <span className="pc-about-hero-secondary-icon" aria-hidden="true">
+                  ▶
+                </span>
+                <span>{secondaryLabel}</span>
+              </Link>
+            </div>
+          </div>
+        </div>
+
+        <div className="pc-about-hero-bg" aria-hidden="true">
+          <Image
+            src={image}
+            alt={alt}
+            fill
+            priority
+            sizes="100vw"
+            className="pc-about-hero-bg-img"
+          />
+          <div className="pc-about-hero-bg-scrim" />
+        </div>
+      </div>
+    </FirstFoldHero>
   );
 }
 

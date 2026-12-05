@@ -1,11 +1,11 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Open_Sans, Rubik } from "next/font/google";
 
+import { FirstFoldHero } from "@/components/about/AboutFirstFold";
 import {
   ConsistencyArrow,
-  ConsistencyBreadcrumb,
   ConsistencyFigure,
-  ConsistencyHero,
 } from "@/components/prem-consistency/ConsistencyPrimitives";
 
 import "@/styles/prem-consistency-v2.css";
@@ -93,23 +93,69 @@ function Milestones({ items }: { items: Array<{ year: string; title: string; des
 export default function OurJourneyPage() {
   return (
     <article className={`prem-consistency-page our-journey-page ${rubik.variable} ${openSans.variable}`}>
-      <ConsistencyBreadcrumb
-        items={[
-          { label: "Home", href: "/" },
-          { label: "About Us", href: "/about" },
-          { label: "Our Journey", href: "/about/our-journey" },
-        ]}
-      />
+      <FirstFoldHero as="header" className="oj-hero-fold" defaultOffset={121}>
+        <div className="oj-hero-header">
+          <nav
+            aria-label="Our Journey breadcrumb"
+            className="oj-hero-breadcrumb"
+          >
+            <ol>
+              <li className="oj-hero-breadcrumb-item">
+                <Link href="/">Home</Link>
+                <span className="oj-hero-breadcrumb-sep" aria-hidden="true">
+                  /
+                </span>
+              </li>
+              <li className="oj-hero-breadcrumb-item">
+                <Link href="/about">About Us</Link>
+                <span className="oj-hero-breadcrumb-sep" aria-hidden="true">
+                  /
+                </span>
+              </li>
+              <li className="oj-hero-breadcrumb-item">
+                <span aria-current="page">Our Journey</span>
+              </li>
+            </ol>
+          </nav>
 
-      <ConsistencyHero
-        className="oj-hero"
-        image="/img/consistency-v2/journey-01-greater-noida-manufacturing-facility-from-company-catalogue.jpg"
-        alt="Greater Noida manufacturing facility from company catalogue"
-        title="Our Journey"
-        lede="From packaging beginnings to diversified manufacturing, our journey has been shaped by innovation and investment."
-      />
+          <div className="oj-hero-container">
+            <div className="oj-hero-content">
+              <div className="oj-hero-title">
+                <h1>Our Journey</h1>
+                <p>
+                  From packaging beginnings to diversified manufacturing, our
+                  journey has been shaped by innovation and investment.
+                </p>
+              </div>
+              <div className="oj-hero-actions">
+                <a className="oj-hero-discover" href="#origin">
+                  ESTABLISHED IN 1966
+                </a>
+                <Link className="oj-hero-secondary" href="/about">
+                  <span className="oj-hero-secondary-icon" aria-hidden="true">
+                    ▶
+                  </span>
+                  <span className="oj-hero-secondary-text">ABOUT</span>
+                </Link>
+              </div>
+            </div>
+          </div>
 
-      <section className="pc-shell pc-section pc-origin">
+          <div className="oj-hero-bg" aria-hidden="true">
+            <Image
+              src="/img/consistency-v2/journey-01-greater-noida-manufacturing-facility-from-company-catalogue.jpg"
+              alt="Greater Noida manufacturing facility from company catalogue"
+              fill
+              priority
+              sizes="100vw"
+              className="oj-hero-bg-img"
+            />
+            <div className="oj-hero-bg-scrim" />
+          </div>
+        </div>
+      </FirstFoldHero>
+
+      <section id="origin" className="pc-shell pc-section pc-origin">
         <div className="pc-year-big">1966<span>Established</span></div>
         <div>
           <h2>A legacy built through innovation.</h2>

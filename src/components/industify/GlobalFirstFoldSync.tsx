@@ -23,6 +23,7 @@ const HERO_SELECTORS = [
   ".industries-hero",
   ".pdf-info-hero",
   ".contact-hero",
+  ".sheetmetal-landing .hero",
   ".fn_cs_hero_header",
   ".industify_fn_pagetitle",
 ];

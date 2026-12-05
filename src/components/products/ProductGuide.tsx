@@ -152,12 +152,16 @@ export function ProductGuide({
         </div>
 
         <div className="ind-rating-strip" aria-hidden="true">
-          <div className="ind-strip-top">
+          <div className="ind-strip-ribbon">
             <strong>{guide.splitBanner.stripValue}</strong>
             <span>{guide.splitBanner.stripLabel}</span>
           </div>
           <div className="ind-strip-line" />
-          <div className="ind-strip-vertical">{guide.splitBanner.stripVertical}</div>
+          {guide.splitBanner.stripVertical ? (
+            <div className="ind-strip-vertical">
+              {guide.splitBanner.stripVertical}
+            </div>
+          ) : null}
         </div>
 
         <div
@@ -200,42 +204,47 @@ export function ProductGuide({
         </AboutSectionReveal>
       </section>
 
-      {/* 5. Sticky Red Card + Stacked Visual Showcase (index-2 fn_cs_project_sticky_modern) */}
+      {/* 5. Sticky White Column + Dark Horizontal Split Showcase (fn_cs_project_sticky_full) */}
       <section className="ind-sticky-section" id="applications">
-        <div className="ind-shell ind-sticky-grid">
+        <div className="ind-sticky-grid">
           <aside className="ind-sticky-left">
-            <div className="ind-sticky-red-box">
+            <div className="ind-sticky-intro">
               <h2>{guide.showcase.cardHeading}</h2>
+              <span className="ind-sticky-rule" aria-hidden="true" />
               <p>{guide.showcase.cardDescription}</p>
               <div className="ind-sticky-actions">
-                <Link className="ind-white-btn" href={guide.showcase.ctaHref}>
+                <Link className="ind-sticky-cta" href={guide.showcase.ctaHref}>
                   {guide.showcase.ctaLabel}
                 </Link>
-                <a
-                  className="ind-outline-link"
-                  href={guide.showcase.secondaryHref}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  {guide.showcase.secondaryLabel}
-                </a>
+                {guide.showcase.secondaryHref && guide.showcase.secondaryLabel ? (
+                  <a
+                    className="ind-sticky-secondary"
+                    href={guide.showcase.secondaryHref}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    {guide.showcase.secondaryLabel} ↗
+                  </a>
+                ) : null}
               </div>
             </div>
           </aside>
 
           <div className="ind-sticky-right">
-            <article className="ind-showcase-card">
+            <article className="ind-showcase-row">
               <div className="ind-showcase-media">
                 <Image
                   src={guide.showcase.facilityImage}
                   alt={guide.showcase.facilityAlt}
                   fill
-                  sizes="(max-width: 980px) 100vw, 60vw"
+                  sizes="(max-width: 980px) 100vw, 42vw"
                 />
               </div>
-              <div className="ind-showcase-foot">
+              <div className="ind-showcase-body">
                 <h3>{guide.showcase.facilityTitle}</h3>
-                <Link className="ind-more-link" href="/infrastructure">
+                <p>{guide.showcase.facilityAlt}</p>
+                <span className="ind-showcase-divider" aria-hidden="true" />
+                <Link className="ind-showcase-link" href="/infrastructure">
                   <span>View Infrastructure</span>
                   <ArrowRightIcon />
                 </Link>
@@ -243,18 +252,20 @@ export function ProductGuide({
             </article>
 
             {guide.showcase.lineImage && guide.showcase.lineTitle && (
-              <article className="ind-showcase-card">
+              <article className="ind-showcase-row">
                 <div className="ind-showcase-media">
                   <Image
                     src={guide.showcase.lineImage}
                     alt={guide.showcase.lineAlt ?? guide.showcase.lineTitle}
                     fill
-                    sizes="(max-width: 980px) 100vw, 60vw"
+                    sizes="(max-width: 980px) 100vw, 42vw"
                   />
                 </div>
-                <div className="ind-showcase-foot">
+                <div className="ind-showcase-body">
                   <h3>{guide.showcase.lineTitle}</h3>
-                  <Link className="ind-more-link" href="/quality">
+                  <p>{guide.showcase.lineAlt ?? guide.showcase.lineTitle}</p>
+                  <span className="ind-showcase-divider" aria-hidden="true" />
+                  <Link className="ind-showcase-link" href="/quality">
                     <span>Quality &amp; Testing</span>
                     <ArrowRightIcon />
                   </Link>
@@ -324,6 +335,7 @@ export function ProductGuide({
 
       {/* 6. 3-Column Related Products (index-2 fn_cs_triple_blog_modern) */}
       <section className="ind-related-section" id="related">
+        <div className="ind-related-overlay" aria-hidden="true" />
         <div className="ind-shell">
           <AboutSectionReveal>
             <div className="ind-main-title">

@@ -1,0 +1,221 @@
+.pm-global-tech-section {
+  position: relative;
+  isolation: isolate;
+  float: left;
+  clear: both;
+  width: 100%;
+  overflow: hidden;
+  background: #f6f8fc;
+  color: #14254c;
+  font-family: "Open Sans", Arial, sans-serif;
+  padding-block: clamp(80px, 7.5vw, 104px);
+}
+
+.pm-global-tech-map {
+  position: absolute;
+  z-index: -1;
+  inset: 4% 0 auto;
+  height: min(82%, 720px);
+  background: url("/img/blog/map.png") center / min(1180px, 92vw) auto no-repeat;
+  opacity: 0.06;
+  pointer-events: none;
+}
+
+.pm-global-tech-shell {
+  width: 100%;
+  max-width: 1250px;
+  margin-inline: auto;
+  padding-inline: 40px;
+  box-sizing: border-box;
+}
+
+.pm-global-tech-heading-row {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(320px, 0.65fr);
+  gap: clamp(32px, 6vw, 84px);
+  align-items: end;
+  margin-bottom: clamp(36px, 4.5vw, 56px);
+}
+
+.pm-global-tech-heading {
+  max-width: 12ch;
+  margin: 0;
+  color: #14254c;
+  font-family: "Rubik", Arial, sans-serif;
+  font-size: clamp(2.15rem, 3.65vw, 3.6rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.04;
+}
+
+.pm-global-tech-heading::after {
+  display: block;
+  width: 48px;
+  height: 4px;
+  margin-top: 18px;
+  background: #d4141a;
+  content: "";
+}
+
+.pm-global-tech-intro {
+  max-width: 54ch;
+  margin: 0;
+  color: #53545a;
+  font-size: 1rem;
+  line-height: 1.72;
+}
+
+.pm-global-tech-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 36px);
+}
+
+.pm-global-tech-card {
+  min-width: 0;
+  background: #ffffff;
+  border-top: 4px solid #d4141a;
+}
+
+.pm-global-tech-media-link {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #d9e1f0;
+}
+
+.pm-global-tech-image {
+  object-fit: cover;
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pm-global-tech-media-link:hover .pm-global-tech-image,
+.pm-global-tech-media-link:focus-visible .pm-global-tech-image {
+  transform: scale(1.025);
+}
+
+.pm-global-tech-copy {
+  padding: 24px 24px 28px;
+}
+
+.pm-global-tech-copy h3 {
+  margin: 0;
+  color: #14254c;
+  font-family: "Rubik", Arial, sans-serif;
+  font-size: clamp(1.12rem, 1.55vw, 1.35rem);
+  font-weight: 700;
+  letter-spacing: -0.018em;
+  line-height: 1.25;
+}
+
+.pm-global-tech-copy p {
+  margin: 12px 0 20px;
+  color: #53545a;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.pm-global-tech-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 18px;
+  background: #d4141a;
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
+  transition:
+    background-color 180ms ease,
+    transform 180ms ease;
+}
+
+.pm-global-tech-link:hover {
+  background: #14254c;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.pm-global-tech-media-link:focus-visible,
+.pm-global-tech-link:focus-visible {
+  outline: 3px solid #d4141a;
+  outline-offset: 3px;
+}
+
+@media (max-width: 1040px) {
+  .pm-global-tech-shell {
+    padding-inline: 20px;
+  }
+
+  .pm-global-tech-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pm-global-tech-card:last-child {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    border-top: 0;
+    border-left: 4px solid #d4141a;
+  }
+
+  .pm-global-tech-card:last-child .pm-global-tech-media-link {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (max-width: 767px) {
+  .pm-global-tech-section {
+    padding-block: 56px;
+  }
+
+  .pm-global-tech-heading-row,
+  .pm-global-tech-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pm-global-tech-heading-row {
+    gap: 22px;
+    align-items: start;
+  }
+
+  .pm-global-tech-heading {
+    max-width: 11ch;
+    font-size: clamp(2rem, 10.5vw, 2.75rem);
+  }
+
+  .pm-global-tech-card:last-child {
+    grid-column: auto;
+    display: block;
+    border-top: 4px solid #d4141a;
+    border-left: 0;
+  }
+
+  .pm-global-tech-card:last-child .pm-global-tech-media-link {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+@media (max-width: 480px) {
+  .pm-global-tech-shell {
+    padding-inline: 10px;
+  }
+
+  .pm-global-tech-copy {
+    padding: 22px 18px 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pm-global-tech-image {
+    transition: none;
+  }
+
+  .pm-global-tech-media-link:hover .pm-global-tech-image,
+  .pm-global-tech-media-link:focus-visible .pm-global-tech-image {
+    transform: none;
+  }
+}

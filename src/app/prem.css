@@ -11,7 +11,7 @@
   --font-roboto: var(--font-roboto-ui, "Roboto"), sans-serif;
 
   --color-brand-navy: #14254c;
-  --color-brand-navy-deep: #001041;
+  --color-brand-navy-deep: #081225;
   --color-brand-red: #d4141a;
   --color-brand-slate: #53545a;
   --color-brand-surface: #f6f8fc;
@@ -27,7 +27,7 @@
   --color-ink-invert: #f4f1eb;
   --color-line: #dedad2;
   --color-line-dark: #2b2b36;
-  --color-accent: #b33f12;
+  --color-accent: #d4141a;
   --color-accent-dark: #8f320e;
 
   --shadow-panel: 0 16px 32px rgba(15, 23, 42, 0.12);
@@ -165,7 +165,7 @@
   left: 0;
   width: 0;
   height: 2px;
-  background: var(--color-accent, #b33f12);
+  background: var(--color-accent, #d4141a);
   transition: width 250ms var(--standard-ease, cubic-bezier(0.22, 1, 0.36, 1));
 }
 
@@ -270,13 +270,13 @@
 /* Navbar link focus-visible state */
 .main-nav a:focus-visible,
 .pm-products-trigger:focus-visible {
-  outline: 2px solid var(--color-accent, #b33f12);
+  outline: 2px solid var(--color-accent, #d4141a);
   outline-offset: 2px;
 }
 
 /* Mobile nav item active state */
 .pm-mobile-item.is-active a {
-  color: var(--color-accent, #b33f12);
+  color: var(--color-accent, #d4141a);
 }
 
 /* Products nav item underline */
@@ -285,7 +285,7 @@
 }
 
 .products-nav-item.pm-products-trigger.is-open {
-  color: var(--color-accent, #b33f12);
+  color: var(--color-accent, #d4141a);
 }
 
 /* Reduced motion adjustments */
@@ -652,7 +652,7 @@
 /* Remove legacy preloader/stuck body overflow that can shift content */
 body.premloader_loaded,
 body.preloader_loaded {
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* Ensure all page content areas use consistent max-width */
@@ -999,7 +999,7 @@ body.preloader_loaded {
 .contact_left textarea:focus,
 .contact_left input[type="text"]:focus,
 .contact_left input[type="email"]:focus {
-  border-color: #b33f12 !important;
+  border-color: #d4141a !important;
 }
 
 /* Send Message button — keep brand red but ensure contrast on light bg */
@@ -1066,7 +1066,7 @@ body.preloader_loaded {
 
 @layer components {
   .prem-footer {
-    background-color: var(--color-brand-navy-deep, #001041);
+    background-color: var(--color-brand-navy-deep, #081225);
     color: var(--color-brand-white, #ffffff);
     position: relative;
   }

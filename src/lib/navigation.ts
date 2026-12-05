@@ -90,7 +90,6 @@ export const premIndustriesNav: NavItem[] = [
       internalLink("Company Overview", "/about"),
       internalLink("Our Journey", "/about/our-journey"),
       internalLink("Our Principles", "/about/growth-and-investment"),
-      internalLink("Our Units", "/locations"),
       internalLink("Our Clients", "/clients"),
     ],
   },
@@ -122,7 +121,7 @@ export const premIndustriesNav: NavItem[] = [
         internalLink("Material Handling & Logistics", "/injection-molding/material-handling-logistics"),
         internalLink("Cooler Components", "/products/cooler-components"),
         internalLink("Custom Moulded Components", "/products/custom-moulded-components"),
-      ]),
+      ], undefined, "/injection-molding"),
       group("Sheet Metal & Steel", "/sheet-metal-components", [
         internalLink("Sheet Metal Fabrication", "/sheet-metal-components/sheet-metal-fabrication"),
         internalLink("Coils / Processed Steel", "/steel-trading/coils-processed-steel"),
@@ -132,7 +131,7 @@ export const premIndustriesNav: NavItem[] = [
         internalLink("Structural Steel", "/steel-trading/structural-steel"),
         internalLink("Bars & Flats", "/steel-trading/bars-flats"),
         internalLink("Pipes & Hollow Sections", "/steel-trading/pipes-hollow-sections"),
-      ]),
+      ], undefined, "/sheet-metal-components"),
       group("Other Group Businesses", "/sectors", [], [
         group("Steel Trading Businesses", "/steel-trading/steel-trading-businesses", [
           textItem("Mangaldeep Steels"),

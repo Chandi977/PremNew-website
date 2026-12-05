@@ -45,9 +45,10 @@ export function staticRouteParams() {
       (route) =>
         route !== "/" &&
         route !== "/404-page" &&
-        // /about and /clients are served by dedicated React routes.
+        // /about, /clients, and /career are served by dedicated React routes.
         route !== "/about" &&
         route !== "/clients" &&
+        route !== "/career" &&
         !route.startsWith("/products"),
     )
     .map((route) => ({ slug: route.slice(1).split("/") }));

@@ -10,6 +10,8 @@ import { aboutPageData } from "@/lib/pages/about";
 import { AboutSectionReveal, FirstFoldHero } from "./AboutFirstFold";
 import "./about-page.css";
 
+import { useEffect } from "react";
+
 const rubik = Rubik({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
@@ -59,6 +61,10 @@ const legacyBefore = aboutMarkup
   );
 const legacyAfter = aboutMarkup
   .slice(aboutEndIndex + legacy.endMarker.length)
+  .replace(
+    /<!-- Blog Section -->[\s\S]*?<!-- \/Blog Section -->/,
+    "",
+  )
   .replaceAll(legacy.imageReplacement.from, legacy.imageReplacement.to);
 
 export function AboutOverviewSection() {
@@ -118,6 +124,42 @@ export function AboutOverviewSection() {
 }
 
 export function AboutPageSections() {
+  useEffect(() => {
+    let retries = 0;
+    const maxRetries = 100;
+
+    const tryInit = () => {
+      const $ = (window as unknown as Record<string, unknown>).jQuery;
+      if (typeof $ === "function" && ($ as any).fn?.lightGallery) {
+        ($ as any)(".fn_cs_lightgallery").each((_index: number, element: HTMLElement) => {
+          const $el = $(element);
+          if ($el.data("lightGallery")) {
+            $el.data("lightGallery").destroy(true);
+          }
+          $el.lightGallery({
+            selector: ".lightbox",
+            thumbnail: 1,
+            loadYoutubeThumbnail: false,
+            loadVimeoThumbnail: false,
+            showThumbByDefault: false,
+            mode: "lg-fade",
+            download: false,
+            getCaptionFromTitleOrAlt: false,
+          });
+        });
+      } else if (retries < maxRetries) {
+        retries++;
+        setTimeout(tryInit, 100);
+      }
+    };
+
+    tryInit();
+
+    return () => {
+      retries = maxRetries;
+    };
+  }, []);
+
   return (
     <div
       className={`industify-next-body about-page-wrapper ${rubik.variable} ${openSans.variable}`}

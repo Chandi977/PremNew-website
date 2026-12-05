@@ -830,9 +830,9 @@ export const originalPages: Record<string, OriginalPage> = {
 				 	</div>
 				 	<div class="btn_holder fn_cs_lightgallery">
 				 		<a class="discover" href="/services">Established in 1966</a>
-				 		<span class="video lightbox" data-src="https://youtu.be/3j3SQEUfREs">
+				 		<span class="video lightbox" data-src="/sheetmetal/Comp%201_1.mp4">
 				 			<span class="icon"></span>
-				 			<span class="text">About</span>
+				 			<span class="text">Corporate video</span>
 				 		</span>
 				 	</div>
 			  	</div>
@@ -935,7 +935,7 @@ export const originalPages: Record<string, OriginalPage> = {
 					   <p class="l_desc">To pioneer innovative, eco-conscious packaging solutions, fostering enduring partnerships and enhancing brand value.</p>
 					</div>
 					<div class="l_video fn_cs_lightgallery">
-					   	<span class="lightbox" data-src="https://youtu.be/3j3SQEUfREs">
+					   	<span class="lightbox" data-src="/sheetmetal/Comp%201_1.mp4">
 						  	<span class="icon">
 								<img class="fn__svg" src="/svg/play-video.svg" alt="svg" />
 						  	</span>
@@ -1443,7 +1443,7 @@ export const originalPages: Record<string, OriginalPage> = {
 							<p class="l_desc">Our manufacturing services are designed to support recurring orders, changing schedules, and continuous supply expectations.</p>
 						</div>
 						<div class="l_video fn_cs_lightgallery">
-							<span class="lightbox" data-src="https://youtu.be/3j3SQEUfREs">
+							<span class="lightbox" data-src="/sheetmetal/Comp%201_1.mp4">
 								<span class="icon">
 									<img class="fn__svg" src="/svg/play-video.svg" alt="svg" />
 								</span>
