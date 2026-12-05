@@ -2536,7 +2536,7 @@ export const originalPages: Record<string, OriginalPage> = {
 			<div class="swiper-wrapper">
 				<div class="swiper-slide">
 					<div class="item">
-						<div class="img_holder has-slider-video" data-bg-img="/home/hero-construction.jpg" style="background-image:url('/home/hero-construction.jpg')"><video class="slider-media" autoplay muted loop playsinline preload="metadata" poster="/home/hero-construction.jpg" aria-hidden="true"><source src="/home/PremHero.mp4" type="video/mp4" /><img src="/home/hero-construction.jpg" alt="" /></video></div>
+						<div class="img_holder has-slider-video"><video class="slider-media" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="/home/PremHero.mp4" type="video/mp4" /></video></div>
 						<div class="title_holder">
 							<div class="inner">
 								<div class="in">
@@ -2551,7 +2551,7 @@ export const originalPages: Record<string, OriginalPage> = {
 
 				<div class="swiper-slide">
 					<div class="item">
-						<div class="img_holder has-slider-video" data-bg-img="/home/hero-packaging.jpg" style="background-image:url('/home/hero-packaging.jpg')"><video class="slider-media" autoplay muted loop playsinline preload="metadata" poster="/home/hero-packaging.jpg" aria-hidden="true"><source src="/home/Ecom.webm" type="video/webm" /><img src="/home/hero-packaging.jpg" alt="" /></video></div>
+						<div class="img_holder has-slider-video"><video class="slider-media" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="/home/Ecom.webm" type="video/webm" /></video></div>
 						<div class="title_holder">
 							<div class="inner">
 								<div class="in">
@@ -2566,7 +2566,7 @@ export const originalPages: Record<string, OriginalPage> = {
 
 				<div class="swiper-slide">
 					<div class="item">
-						<div class="img_holder has-slider-video" data-bg-img="/home/hero-steel.jpg" style="background-image:url('/home/hero-steel.jpg')"><video class="slider-media" autoplay muted loop playsinline preload="metadata" poster="/home/hero-steel.jpg" aria-hidden="true"><source src="/sheetmetal/Comp%201_1.mp4" type="video/mp4" /><img src="/home/hero-steel.jpg" alt="" /></video></div>
+						<div class="img_holder has-slider-video"><video class="slider-media" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="/sheetmetal/Comp%201_1.mp4" type="video/mp4" /></video></div>
 						<div class="title_holder">
 							<div class="inner">
 								<div class="in">
@@ -2581,7 +2581,7 @@ export const originalPages: Record<string, OriginalPage> = {
 
 				<div class="swiper-slide">
 					<div class="item">
-						<div class="img_holder has-slider-video" data-bg-img="/injectionmolding/injection.webp" style="background-image:url('/injectionmolding/injection.webp')"><video class="slider-media" autoplay muted loop playsinline preload="metadata" poster="/injectionmolding/injection.webp" aria-hidden="true"><source src="/injectionmolding/hero.webm" type="video/webm" /><img src="/injectionmolding/injection.webp" alt="" /></video></div>
+						<div class="img_holder has-slider-video"><video class="slider-media" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="/injectionmolding/hero.webm" type="video/webm" /></video></div>
 						<div class="title_holder">
 							<div class="inner">
 								<div class="in">
