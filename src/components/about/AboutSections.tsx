@@ -4,7 +4,6 @@ import Image from "next/image";
 
 import { Rubik, Open_Sans } from "next/font/google";
 
-import { originalPages } from "@/lib/content/original-pages";
 import { aboutPageData } from "@/lib/pages/about";
 
 import { AboutSectionReveal, FirstFoldHero } from "./AboutFirstFold";
@@ -27,13 +26,6 @@ const openSans = Open_Sans({
 });
 
 const { legacy, overview } = aboutPageData;
-const aboutMarkup = originalPages["/about"].html;
-const aboutStartIndex = aboutMarkup.indexOf(legacy.startMarker);
-const aboutEndIndex = aboutMarkup.indexOf(legacy.endMarker, aboutStartIndex);
-
-if (aboutStartIndex === -1 || aboutEndIndex === -1) {
-  throw new Error("The about page legacy section markers were not found.");
-}
 
 const heroBreadcrumbMarkup = `
   <nav aria-label="About page breadcrumb" class="about-page-breadcrumb about-page-breadcrumb--hero">
@@ -48,24 +40,38 @@ const heroBreadcrumbMarkup = `
     </ol>
   </nav>`;
 
-const legacyBefore = aboutMarkup
-  .slice(0, aboutStartIndex)
-  .replace(
-    '<div class="fn_cs_hero_header">',
-    `<div class="fn_cs_hero_header">${heroBreadcrumbMarkup}`,
-  )
-  .replace("<h3>About Us<span>About</span></h3>", "<h1>About Us</h1>")
-  .replace(
-    'style="background-size:cover;background-position:center;background-repeat:no-repeat" style="background-image:url(\'/img/hero.jpg\')"',
-    'style="background-image:url(\'/about/vision.jpg\');background-size:cover;background-position:center;background-repeat:no-repeat"',
+function splitAboutMarkup(aboutMarkup: string) {
+  const aboutStartIndex = aboutMarkup.indexOf(legacy.startMarker);
+  const aboutEndIndex = aboutMarkup.indexOf(
+    legacy.endMarker,
+    aboutStartIndex,
   );
-const legacyAfter = aboutMarkup
-  .slice(aboutEndIndex + legacy.endMarker.length)
-  .replace(
-    /<!-- Blog Section -->[\s\S]*?<!-- \/Blog Section -->/,
-    "",
-  )
-  .replaceAll(legacy.imageReplacement.from, legacy.imageReplacement.to);
+
+  if (aboutStartIndex === -1 || aboutEndIndex === -1) {
+    throw new Error("The about page legacy section markers were not found.");
+  }
+
+  return {
+    legacyBefore: aboutMarkup
+      .slice(0, aboutStartIndex)
+      .replace(
+        '<div class="fn_cs_hero_header">',
+        `<div class="fn_cs_hero_header">${heroBreadcrumbMarkup}`,
+      )
+      .replace("<h3>About Us<span>About</span></h3>", "<h1>About Us</h1>")
+      .replace(
+        'style="background-size:cover;background-position:center;background-repeat:no-repeat" style="background-image:url(\'/img/hero.jpg\')"',
+        'style="background-image:url(\'/about/vision.jpg\');background-size:cover;background-position:center;background-repeat:no-repeat"',
+      ),
+    legacyAfter: aboutMarkup
+      .slice(aboutEndIndex + legacy.endMarker.length)
+      .replace(
+        /<!-- Blog Section -->[\s\S]*?<!-- \/Blog Section -->/,
+        "",
+      )
+      .replaceAll(legacy.imageReplacement.from, legacy.imageReplacement.to),
+  };
+}
 
 export function AboutOverviewSection() {
   return (
@@ -123,7 +129,9 @@ export function AboutOverviewSection() {
   );
 }
 
-export function AboutPageSections() {
+export function AboutPageSections({ aboutMarkup }: { aboutMarkup: string }) {
+  const { legacyBefore, legacyAfter } = splitAboutMarkup(aboutMarkup);
+
   useEffect(() => {
     let retries = 0;
     const maxRetries = 100;

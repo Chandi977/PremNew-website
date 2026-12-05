@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { originalPages } from "@/lib/content/original-pages";
 import { homePageData } from "@/lib/pages/home";
 
 import { ArrowRightIcon } from "./ArrowRightIcon";
@@ -24,39 +23,45 @@ const {
   deliveryEndMarker,
 } = legacy;
 
-const homeMarkup = originalPages["/"].html;
-const principlesStartIndex = homeMarkup.indexOf(principlesStartMarker);
-const principlesEndIndex = homeMarkup.indexOf(
-  principlesEndMarker,
-  principlesStartIndex,
-);
-const startIndex = homeMarkup.indexOf(removedStartMarker);
-const endMarkerIndex = homeMarkup.indexOf(removedEndMarker, startIndex);
+function splitHomeMarkup(homeMarkup: string) {
+  const principlesStartIndex = homeMarkup.indexOf(principlesStartMarker);
+  const principlesEndIndex = homeMarkup.indexOf(
+    principlesEndMarker,
+    principlesStartIndex,
+  );
+  const startIndex = homeMarkup.indexOf(removedStartMarker);
+  const endMarkerIndex = homeMarkup.indexOf(removedEndMarker, startIndex);
 
-if (
-  principlesStartIndex === -1 ||
-  principlesEndIndex === -1 ||
-  startIndex === -1 ||
-  endMarkerIndex === -1
-) {
-  throw new Error("The home page legacy replacement markers were not found.");
+  if (
+    principlesStartIndex === -1 ||
+    principlesEndIndex === -1 ||
+    startIndex === -1 ||
+    endMarkerIndex === -1
+  ) {
+    throw new Error("The home page legacy replacement markers were not found.");
+  }
+
+  const legacyBefore = homeMarkup.slice(0, principlesStartIndex);
+  const middleMarkup = homeMarkup.slice(
+    endMarkerIndex + removedEndMarker.length,
+  );
+  const deliveryStartIndex = middleMarkup.indexOf(deliveryStartMarker);
+  const deliveryEndIndex = middleMarkup.indexOf(
+    deliveryEndMarker,
+    deliveryStartIndex,
+  );
+
+  if (deliveryStartIndex === -1 || deliveryEndIndex === -1) {
+    throw new Error("The home page delivery model markers were not found.");
+  }
+
+  return {
+    legacyBefore,
+    legacyAfter: middleMarkup.slice(
+      deliveryEndIndex + deliveryEndMarker.length,
+    ),
+  };
 }
-
-const legacyBefore = homeMarkup.slice(0, principlesStartIndex);
-const middleMarkup = homeMarkup.slice(endMarkerIndex + removedEndMarker.length);
-const deliveryStartIndex = middleMarkup.indexOf(deliveryStartMarker);
-const deliveryEndIndex = middleMarkup.indexOf(
-  deliveryEndMarker,
-  deliveryStartIndex,
-);
-
-if (deliveryStartIndex === -1 || deliveryEndIndex === -1) {
-  throw new Error("The home page delivery model markers were not found.");
-}
-
-const legacyAfter = middleMarkup.slice(
-  deliveryEndIndex + deliveryEndMarker.length,
-);
 
 function DivisionCardsSection() {
   return (
@@ -182,7 +187,9 @@ function AboutSection() {
   );
 }
 
-export function HomePageSections() {
+export function HomePageSections({ homeMarkup }: { homeMarkup: string }) {
+  const { legacyBefore, legacyAfter } = splitHomeMarkup(homeMarkup);
+
   return (
     <div className="industify-next-body" suppressHydrationWarning>
       <div

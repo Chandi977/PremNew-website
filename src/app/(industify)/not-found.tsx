@@ -1,5 +1,5 @@
-import { OriginalPage } from "@/components/OriginalPage";
+import Page404 from "@/components/errors/Page404";
 
 export default function NotFound() {
-  return <OriginalPage route="/404-page" />;
+  return <Page404 />;
 }
