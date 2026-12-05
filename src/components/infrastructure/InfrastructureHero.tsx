@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 import {
   CapabilityHero,
   type CapabilityBreadcrumbItem,
@@ -24,11 +26,17 @@ export function InfrastructureHero({
   return (
     <CapabilityHero
       title={title}
-      subtitle="Built for Scale. Engineered for Excellence."
+      subtitle="Industrial Manufacturing"
       description={lede}
       backgroundImage={heroImage}
       backgroundImageAlt={heroImageAlt}
       breadcrumbs={breadcrumbs}
+      existingActions={
+        <Link className="ind3-hero-cta" href="#infra-facilities">
+          <span>Explore Our Capabilities</span>
+          <span aria-hidden="true">→</span>
+        </Link>
+      }
     />
   );
 }

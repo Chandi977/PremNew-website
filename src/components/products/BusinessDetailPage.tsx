@@ -5,6 +5,8 @@ import Link from "next/link";
 
 import { Rubik, Open_Sans } from "next/font/google";
 
+import { AboutSectionReveal } from "@/components/about/AboutFirstFold";
+
 import "./business-detail.css";
 
 const rubik = Rubik({
@@ -111,80 +113,87 @@ export function BusinessDetailPage({
           <div className="bd-inner">
             <div className="bd-main">
               <div className="bd-content">
-                {paragraphs.map((paragraph, index) => (
-                  <p
-                    key={paragraph}
-                    className={index === 0 ? "bd-lede" : undefined}
-                  >
-                    {paragraph}
-                  </p>
-                ))}
+                <AboutSectionReveal>
+                  {paragraphs.map((paragraph, index) => (
+                    <p
+                      key={paragraph}
+                      className={index === 0 ? "bd-lede" : undefined}
+                    >
+                      {paragraph}
+                    </p>
+                  ))}
+                </AboutSectionReveal>
 
                 {features.length > 0 && (
-                  <div className="bd-features">
-                    <h3 className="bd-features-heading">{featuresHeading}</h3>
-                    <ul className="bd-feature-list">
-                      {features.map((feature) => (
-                        <li key={feature} className="bd-feature-item">
-                          {feature}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
+                  <AboutSectionReveal delay={0.08}>
+                    <div className="bd-features">
+                      <h3 className="bd-features-heading">{featuresHeading}</h3>
+                      <ul className="bd-feature-list">
+                        {features.map((feature) => (
+                          <li key={feature} className="bd-feature-item">
+                            {feature}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  </AboutSectionReveal>
                 )}
 
                 {mediaBlocks.length > 0 && (
                   <div className="bd-media-blocks">
                     {mediaBlocks.map((block, index) => (
-                      <div
-                        key={index}
-                        className="bd-media-block"
-                      >
-                        {block.heading && (
-                          <h3 className="bd-media-heading">
-                            {block.heading}
-                          </h3>
-                        )}
-                        <Image
-                          src={block.image}
-                          alt={block.imageAlt}
-                          fill
-                          sizes="(max-width: 768px) 100vw, (max-width: 1250px) 48vw, 600px"
-                          className="bd-media-img"
-                          style={{ aspectRatio: "16 / 10" }}
-                        />
-                      </div>
+                      <AboutSectionReveal key={index} delay={index * 0.06}>
+                        <div className="bd-media-block">
+                          {block.heading && (
+                            <h3 className="bd-media-heading">
+                              {block.heading}
+                            </h3>
+                          )}
+                          <Image
+                            src={block.image}
+                            alt={block.imageAlt}
+                            fill
+                            sizes="(max-width: 768px) 100vw, (max-width: 1250px) 48vw, 600px"
+                            className="bd-media-img"
+                            style={{ aspectRatio: "16 / 10" }}
+                          />
+                        </div>
+                      </AboutSectionReveal>
                     ))}
                   </div>
                 )}
 
-                <div className="bd-cta">
-                  <h3 className="bd-cta-title">{cta.title}</h3>
-                  <p>{cta.text}</p>
-                  <Link
-                    href={cta.href}
-                    className="bd-cta-link"
-                  >
-                    {cta.linkLabel ?? "Contact Us"}
-                  </Link>
-                </div>
+                <AboutSectionReveal delay={0.1}>
+                  <div className="bd-cta">
+                    <h3 className="bd-cta-title">{cta.title}</h3>
+                    <p>{cta.text}</p>
+                    <Link
+                      href={cta.href}
+                      className="bd-cta-link"
+                    >
+                      {cta.linkLabel ?? "Contact Us"}
+                    </Link>
+                  </div>
+                </AboutSectionReveal>
               </div>
             </div>
 
             <aside className="bd-sidebar">
               {related.length > 0 && (
-                <div className="bd-related">
-                  <h3 className="bd-related-heading">
-                    {relatedHeading}
-                  </h3>
-                  <ul className="bd-related-list">
-                    {related.map((item) => (
-                      <li key={item.href} className="bd-related-item">
-                        <Link href={item.href}>{item.label}</Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+                <AboutSectionReveal delay={0.1}>
+                  <div className="bd-related">
+                    <h3 className="bd-related-heading">
+                      {relatedHeading}
+                    </h3>
+                    <ul className="bd-related-list">
+                      {related.map((item) => (
+                        <li key={item.href} className="bd-related-item">
+                          <Link href={item.href}>{item.label}</Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </AboutSectionReveal>
               )}
             </aside>
           </div>

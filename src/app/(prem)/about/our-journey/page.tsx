@@ -1,14 +1,14 @@
-import Image from "next/image";
 import Link from "next/link";
-
-import { Rubik, Open_Sans } from "next/font/google";
+import { Open_Sans, Rubik } from "next/font/google";
 
 import {
-  AboutSectionReveal,
-  FirstFoldHero,
-} from "@/components/about/AboutFirstFold";
-import { pdfCopy } from "@/lib/pdf-copy";
+  ConsistencyArrow,
+  ConsistencyBreadcrumb,
+  ConsistencyFigure,
+  ConsistencyHero,
+} from "@/components/prem-consistency/ConsistencyPrimitives";
 
+import "@/styles/prem-consistency-v2.css";
 import "./our-journey.css";
 
 const rubik = Rubik({
@@ -25,293 +25,217 @@ const openSans = Open_Sans({
   display: "swap",
 });
 
-const timeline = pdfCopy.timeline as Array<{ year: string; event: string }>;
-
-const milestoneImages: Record<string, { src: string; alt: string }> = {
-  "1966": {
-    src: "/about/about.jpg",
-    alt: "Prem Industries India Limited manufacturing roots since 1966",
-  },
-  "1977": {
-    src: "/img/products/home-hero-packaging.jpg",
-    alt: "First corrugation machine installation and early operations",
-  },
-  "2005": {
-    src: "/img/products/offset-printed-cartons-folding-cartons.jpg",
-    alt: "Offset printing setup at Prem Industries",
-  },
-  "2006": {
-    src: "/img/products/corrugated-boxes.jpg",
-    alt: "Automated corrugation line production",
-  },
-  "2006-2012": {
-    src: "/sheetmetal/press-new.jpg",
-    alt: "Phase of expansion and new manufacturing technologies",
-  },
-  "2013": {
-    src: "/sheetmetal/about.jpg",
-    alt: "Greater Noida manufacturing facility spread over 2 lac sq. ft.",
-  },
-  "2017": {
-    src: "/img/products/flexible-laminates-pouches.jpg",
-    alt: "Tailor-made flexible packaging solutions",
-  },
-  "2019": {
-    src: "/img/products/rollabel-labels.jpg",
-    alt: "Paper coating division for label stocks and specialty tapes",
-  },
-  "April 2022": {
-    src: "/sheetmetal/best.jpg",
-    alt: "Prem Industries became a Limited Company in April 2022",
-  },
-  "June 2022": {
-    src: "/img/portfolio/single/2/1.jpg",
-    alt: "Rigid box manufacturing division introduced in June 2022",
-  },
-};
-
-const legacyStats = [
-  { value: "50+ Years", label: "of Manufacturing Experience" },
-  { value: "4", label: "Manufacturing Units" },
-  { value: "3", label: "Industrial Locations" },
-  { value: "Integrated", label: "Packaging & Sheet Metal" },
-];
-
-const evolutionPillars = [
+const foundationMilestones = [
   {
-    title: "Foundation",
+    year: "1977",
+    title: "The first corrugation machine",
     description:
-      "Established our base in corrugation and built strong, long-term customer relationships.",
-    image: "/img/products/corrugated-boxes.jpg",
-    alt: "Corrugated packaging foundation at Prem Industries",
+      "Installation of the first foot-operated corrugation machine; our first client, Dabur India, came on board in 1978. The catalogue describes this as a long-standing relationship.",
   },
+  { year: "2005", title: "Offset printing", description: "Installation of an offset printing setup." },
+  { year: "2006", title: "Automated corrugation", description: "The automated corrugation line began." },
   {
-    title: "Expansion",
+    year: "2006–12",
+    title: "Technology and expansion",
     description:
-      "Scaled capacity, added new technologies and strengthened our manufacturing footprint across locations.",
-    image: "/img/products/home-hero-packaging.jpg",
-    alt: "Automated packaging production line at Prem Industries",
-  },
-  {
-    title: "Diversification",
-    description:
-      "Broadened into rigid boxes, flexible packaging and paper coating, creating a more integrated and resilient business.",
-    image: "/img/portfolio/single/2/1.jpg",
-    alt: "Diversified rigid boxes and packaging solutions",
+      "Phase of expansion, exploring new technologies and manufacturing advancements for the company.",
   },
 ];
 
-const breadcrumbItems = [
-  { label: "Home", href: "/" },
-  { label: "About Us", href: "/about" },
-  { label: "Our Journey", href: "/about/our-journey" },
+const corporateMilestones = [
+  { year: "April 2022", title: "A limited company", description: "Prem Industries became a limited company." },
+  {
+    year: "June 2022",
+    title: "Paper coating division",
+    description:
+      "The paper coating division started, involving the production of label stocks and specialty tapes.",
+  },
+  {
+    year: "Further expansion",
+    title: "Sheet metal components",
+    description:
+      "Sheet metal component manufacturing expanded in Dadri, Greater Noida. The Unit 4 corporate profile describes a greenfield project to support further expansion when the previous setup had insufficient space.",
+  },
 ];
+
+const turnover = [
+  { year: "2018–19", value: 150, label: "₹150 cr" },
+  { year: "2019–20", value: 200, label: "₹200 cr" },
+  { year: "2020–21", value: 250, label: "₹250 cr" },
+  { year: "2021–22", value: 330, label: "₹330 cr" },
+  { year: "2022–23", value: 430, label: "₹430 cr" },
+];
+
+const values = [
+  ["People", "We value, challenge and reward our people."],
+  ["Customers", "We put our customers at the centre of what we do."],
+  ["Financial performance", "We drive excellent sustainable financial performance."],
+  ["Sustainability", "We are committed to leadership in sustainability."],
+  ["Family business foundation", "We build our future on a family business foundation."],
+];
+
+function Milestones({ items }: { items: Array<{ year: string; title: string; description: string }> }) {
+  return (
+    <div>
+      {items.map((item) => (
+        <article className="pc-milestone" key={item.year}>
+          <time>{item.year}</time>
+          <div>
+            <h3>{item.title}</h3>
+            <p>{item.description}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  );
+}
 
 export default function OurJourneyPage() {
   return (
-    <article className={`our-journey-page ${rubik.variable} ${openSans.variable}`}>
-      {/* Breadcrumb */}
-      <div className="oj-shell">
-        <nav aria-label="Breadcrumb" className="oj-breadcrumb">
-          <ol>
-            {breadcrumbItems.map((crumb, index) => {
-              const isLast = index === breadcrumbItems.length - 1;
-              return (
-                <li key={crumb.label} className="oj-breadcrumb-item">
-                  {isLast ? (
-                    <span aria-current="page">{crumb.label}</span>
-                  ) : (
-                    <>
-                      <Link href={crumb.href}>{crumb.label}</Link>
-                      <span className="oj-breadcrumb-sep" aria-hidden="true">
-                        /
-                      </span>
-                    </>
-                  )}
-                </li>
-              );
-            })}
-          </ol>
-        </nav>
-      </div>
+    <article className={`prem-consistency-page our-journey-page ${rubik.variable} ${openSans.variable}`}>
+      <ConsistencyBreadcrumb
+        items={[
+          { label: "Home", href: "/" },
+          { label: "About Us", href: "/about" },
+          { label: "Our Journey", href: "/about/our-journey" },
+        ]}
+      />
 
-      {/* Hero: Full-width facility image with angled deep-navy content panel */}
-      <FirstFoldHero as="header" className="oj-hero" defaultOffset={194}>
-        <div className="oj-hero-media">
-          <Image
-            src="/img/products/home-hero-packaging.jpg"
-            alt="Prem Industries manufacturing floor and corrugation production line"
-            fill
-            priority
-            sizes="100vw"
-            className="oj-hero-img"
-          />
-        </div>
-        <div className="oj-hero-panel">
-          <div className="oj-hero-panel-inner">
-            <h1 className="oj-hero-heading">Our Journey</h1>
-            <span className="oj-hero-rule" aria-hidden="true" />
-            <p className="oj-hero-subtitle">
-              From a pioneering corrugation setup to a diversified manufacturing
-              group, Prem Industries has grown through innovation, quality and
-              long-term partnerships since 1966.
-            </p>
-            <div className="oj-hero-facts">
-              <div className="oj-hero-fact">
-                <span className="oj-hero-fact-kicker">Established</span>
-                <strong className="oj-hero-fact-value">1966</strong>
-              </div>
-              <div className="oj-hero-fact">
-                <span className="oj-hero-fact-copy">
-                  50+ years of
-                  <br />
-                  manufacturing excellence
-                </span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </FirstFoldHero>
+      <ConsistencyHero
+        className="oj-hero"
+        image="/img/consistency-v2/journey-01-greater-noida-manufacturing-facility-from-company-catalogue.jpg"
+        alt="Greater Noida manufacturing facility from company catalogue"
+        title="Our Journey"
+        lede="From packaging beginnings to diversified manufacturing, our journey has been shaped by innovation and investment."
+      />
 
-      {/* A Legacy of Growth */}
-      <section className="oj-legacy" aria-labelledby="oj-legacy-title">
-        <div className="oj-shell">
-          <AboutSectionReveal>
-            <div className="oj-legacy-grid">
-              <div className="oj-legacy-copy">
-                <h2 id="oj-legacy-title" className="oj-section-heading">
-                  A Legacy of Growth
-                </h2>
-                <span className="oj-heading-rule" aria-hidden="true" />
-                <p>
-                  Prem Industries India Limited has evolved from a single
-                  corrugation setup into a diversified manufacturing group with
-                  capabilities across packaging and sheet metal. Over the decades,
-                  we have consistently invested in technology, expanded our
-                  infrastructure and built long-term partnerships with leading
-                  brands, driven by a commitment to quality, reliability and
-                  customer success.
-                </p>
-              </div>
-              <div className="oj-legacy-media">
-                <Image
-                  src="/sheetmetal/best.jpg"
-                  alt="Aerial view of Prem Industries manufacturing unit"
-                  fill
-                  sizes="(max-width: 980px) 100vw, 48vw"
-                  className="oj-cover-img"
-                />
-              </div>
-            </div>
-          </AboutSectionReveal>
-
-          <AboutSectionReveal delay={0.08}>
-            <dl className="oj-stats-bar" aria-label="Company scale highlights">
-              {legacyStats.map((stat) => (
-                <div key={stat.value} className="oj-stat-card">
-                  <dt className="oj-stat-label">{stat.label}</dt>
-                  <dd className="oj-stat-value">{stat.value}</dd>
-                  <span className="oj-stat-rule" aria-hidden="true" />
-                </div>
-              ))}
-            </dl>
-          </AboutSectionReveal>
+      <section className="pc-shell pc-section pc-origin">
+        <div className="pc-year-big">1966<span>Established</span></div>
+        <div>
+          <h2>A legacy built through innovation.</h2>
+          <p>Prem Industries India Limited began its journey in 1966. Successive investments in printing, automated corrugation and advanced manufacturing expanded the scope of our business.</p>
+          <p>Established with a focus on product packaging, the company has broadened its capabilities across corrugated and rigid boxes, duplex boxes, flexible pouches, mailer bags, labels and tapes, and precision-engineered steel fabrication.</p>
         </div>
       </section>
 
-      {/* Milestones That Shaped Us */}
-      <section className="oj-milestones" aria-labelledby="oj-milestones-title">
-        <div className="oj-shell">
-          <div className="oj-section-head">
-            <h2 id="oj-milestones-title" className="oj-section-heading">
-              Milestones That Shaped Us
-            </h2>
-            <span className="oj-heading-rule" aria-hidden="true" />
+      <section className="pc-pale">
+        <div className="pc-shell pc-section pc-history">
+          <div>
+            <h2>From foundations to automation.</h2>
+            <ConsistencyFigure
+              className="pc-cut"
+              src="/img/consistency-v2/journey-02-automated-corrugated-board-production-line.jpg"
+              alt="Automated corrugated board production line"
+              caption="Packaging production line supporting corrugated and industrial operations. Company catalogue photograph; not an archival image."
+            />
           </div>
-
-          <ol className="oj-milestone-list">
-            {timeline.map((item, index) => {
-              const isReversed = index % 2 === 1;
-              const media = milestoneImages[item.year] ?? {
-                src: "/about/about.jpg",
-                alt: item.event,
-              };
-              return (
-                <li
-                  key={item.year}
-                  className={`oj-milestone-row${isReversed ? " oj-milestone-row--reverse" : ""}`}
-                >
-                  <div className="oj-milestone-media">
-                    <Image
-                      src={media.src}
-                      alt={media.alt}
-                      fill
-                      sizes="(max-width: 900px) 100vw, 50vw"
-                      className="oj-cover-img"
-                    />
-                  </div>
-                  <div className="oj-milestone-copy">
-                    <time className="oj-milestone-year">{item.year}</time>
-                    <p className="oj-milestone-event">{item.event}</p>
-                  </div>
-                </li>
-              );
-            })}
-          </ol>
+          <Milestones items={foundationMilestones} />
         </div>
       </section>
 
-      {/* How We Evolved */}
-      <section className="oj-evolved" aria-labelledby="oj-evolved-title">
-        <div className="oj-shell">
-          <div className="oj-section-head">
-            <h2 id="oj-evolved-title" className="oj-section-heading">
-              How We Evolved
-            </h2>
-            <span className="oj-heading-rule" aria-hidden="true" />
-          </div>
+      <section className="pc-feature pc-dark">
+        <ConsistencyFigure
+          src="/img/consistency-v2/journey-01-greater-noida-manufacturing-facility-from-company-catalogue.jpg"
+          alt="Greater Noida corrugation facility"
+          caption="Company catalogue photograph."
+          sizes="(max-width: 650px) 100vw, 53vw"
+        />
+        <div className="pc-feature-copy">
+          <span className="pc-year-white">2013</span>
+          <h2>Expanding our manufacturing footprint.</h2>
+          <p>A new manufacturing facility launched in Greater Noida, Uttar Pradesh, bringing state-of-the-art corrugated box setup and machines from industry-leading innovators together. Technologies were assembled from across the globe.</p>
+          <div className="pc-metric">2,00,000 <small>sq. ft.</small></div>
+          <p className="pc-small">Facility size at launch</p>
+        </div>
+      </section>
 
-          <div className="oj-evolved-grid">
-            {evolutionPillars.map((pillar) => (
-              <article key={pillar.title} className="oj-evolved-card">
-                <div className="oj-evolved-media">
-                  <Image
-                    src={pillar.image}
-                    alt={pillar.alt}
-                    fill
-                    sizes="(max-width: 900px) 100vw, 33vw"
-                    className="oj-cover-img"
-                  />
-                </div>
-                <div className="oj-evolved-body">
-                  <h3>{pillar.title}</h3>
-                  <p>{pillar.description}</p>
-                  <span className="oj-evolved-rule" aria-hidden="true" />
-                </div>
-              </article>
+      <section className="pc-shell pc-section">
+        <div className="pc-section-head">
+          <h2>Broadening our packaging expertise.</h2>
+          <p>From conventional corrugation to specialised packaging.</p>
+        </div>
+        <div className="pc-two-tiles">
+          <article className="pc-unit">
+            <ConsistencyFigure src="/img/consistency-v2/journey-04-rigid-box-manufacturing.jpg" alt="Rigid box manufacturing" sizes="(max-width: 650px) 100vw, 46vw" />
+            <div className="pc-unit-copy">
+              <time className="pc-year-label">2017</time>
+              <h3>Rigid box manufacturing</h3>
+              <p>Introduction of rigid box manufacturing. Rigid boxes retain their three-dimensional shape and are used for electronics, accessories and luxury products. Different paper textures and finishes support varied customer requirements.</p>
+              <Link className="pc-text-link" href="/products">Explore rigid boxes <ConsistencyArrow diagonal /></Link>
+            </div>
+          </article>
+          <article className="pc-unit">
+            <ConsistencyFigure src="/img/consistency-v2/journey-05-flexible-packaging.jpg" alt="Flexible packaging" sizes="(max-width: 650px) 100vw, 46vw" />
+            <div className="pc-unit-copy">
+              <time className="pc-year-label">2019</time>
+              <h3>Flexible packaging</h3>
+              <p>Started producing tailor-made flexible packaging solutions. The range includes pre-made bags, stand-up pouches and high-performance courier bags for food, pharmacy, home, courier and personal-care applications.</p>
+              <Link className="pc-text-link" href="/products/flexible-laminates-pouches">Explore flexible packaging <ConsistencyArrow diagonal /></Link>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section className="pc-pale">
+        <div className="pc-shell pc-section pc-history">
+          <div>
+            <h2>A new corporate chapter.</h2>
+            <ConsistencyFigure
+              className="pc-cut"
+              src="/img/consistency-v2/journey-06-sheet-metal-manufacturing-photograph.jpg"
+              alt="Sheet metal manufacturing photograph"
+              caption="Sheet metal press-shop and component manufacturing operations."
+            />
+          </div>
+          <Milestones items={corporateMilestones} />
+        </div>
+      </section>
+
+      <section className="pc-shell pc-section oj-growth">
+        <div>
+          <h2>Growth in numbers.</h2>
+          <p>The corporate profile records growth in turnover between financial years 2018–19 and 2022–23, alongside expansion into new manufacturing capabilities.</p>
+          <div className="pc-metric">₹430 <small>crore</small></div>
+          <p className="pc-small">Turnover in FY 2022–23, as reported in the Unit 4 corporate profile. Historical figure, not current revenue.</p>
+          <Link className="pc-text-link" href="/about/growth-and-investment">Growth &amp; investment <ConsistencyArrow diagonal /></Link>
+        </div>
+        <figure className="oj-chart" aria-label="Historical turnover in crore rupees">
+          <div className="oj-chart-axis" aria-hidden="true"><span>450</span><span>300</span><span>150</span><span>0</span></div>
+          <div className="oj-bars">
+            {turnover.map((item) => (
+              <div className="oj-bar-column" key={item.year}>
+                <strong>{item.label}</strong>
+                <div className="oj-bar-track"><div style={{ height: `${(item.value / 450) * 100}%` }} /></div>
+                <span>{item.year}</span>
+              </div>
             ))}
           </div>
+          <figcaption>FY 2018–19 to FY 2022–23 · Unit 4 Profile, p. 7</figcaption>
+        </figure>
+      </section>
+
+      <section className="pc-pale">
+        <div className="pc-shell pc-section">
+          <div className="pc-section-head">
+            <h2>What continues to drive us.</h2>
+            <p>Our values, as described in the company catalogue and corporate profile.</p>
+          </div>
+          <div className="pc-values-layout">
+            <ConsistencyFigure className="pc-cut" src="/img/consistency-v2/journey-07-collaborative-design-team-from-prem-catalogue.jpg" alt="Collaborative design team from Prem catalogue" caption="Company catalogue imagery." />
+            <div className="pc-value-list">
+              {values.map(([title, description]) => (
+                <article key={title}><h3>{title}</h3><p>{description}</p></article>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
-      {/* Explore Our Manufacturing Footprint CTA */}
-      <section className="oj-cta" aria-labelledby="oj-cta-title">
-        <div className="oj-shell oj-cta-inner">
-          <div className="oj-cta-copy">
-            <h2 id="oj-cta-title">
-              Explore Our
-              <br />
-              Manufacturing Footprint
-            </h2>
-            <p>
-              Our facilities across Ghaziabad, Greater Noida and Dadri are
-              equipped with advanced technology to deliver quality at scale.
-            </p>
-          </div>
-          <Link href="/locations" className="oj-cta-button">
-            View Our Units
-            <span aria-hidden="true">→</span>
-          </Link>
+      <section className="pc-shell pc-section pc-conclusion">
+        <h2>Innovation in action.</h2>
+        <div>
+          <p>Our vision is to be a trendsetter in the Indian packaging and manufacturing industry, offering class-leading services and innovative products. Our mission is to pioneer innovative, eco-conscious packaging solutions, fostering enduring partnerships and enhancing brand value.</p>
+          <Link className="pc-button" href="/infrastructure">Explore manufacturing infrastructure <ConsistencyArrow /></Link>
         </div>
       </section>
     </article>

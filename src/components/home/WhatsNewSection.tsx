@@ -1,5 +1,6 @@
 "use client";
 
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import { useId, useRef, useState, type KeyboardEvent } from "react";
@@ -11,7 +12,11 @@ import {
 } from "@/lib/pages/home";
 
 import { ArrowRightIcon } from "./ArrowRightIcon";
-import { HomeColumnReveal } from "./ScrollMotion";
+import {
+  HomeColumnReveal,
+  HomeSubtitleReveal,
+  HomeTitleReveal,
+} from "./ScrollMotion";
 
 const { whatsNew } = homePageData;
 const categories = whatsNew.categories;
@@ -51,6 +56,7 @@ export function WhatsNewSection() {
   const [activeCategory, setActiveCategory] = useState<NewsCategoryId>("all");
   const baseId = useId();
   const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
+  const reduced = useReducedMotion();
 
   const visibleItems =
     activeCategory === "all"
@@ -89,18 +95,23 @@ export function WhatsNewSection() {
       <div className="pm-shell">
         <div className="pm-section-head">
           <div>
-            <h2 id="whats-new-title" className="pm-heading">
-              {whatsNew.title}
-            </h2>
+            <HomeTitleReveal>
+              <h2 id="whats-new-title" className="pm-heading">
+                {whatsNew.title}
+              </h2>
+            </HomeTitleReveal>
           </div>
-          <p className="pm-intro">{whatsNew.intro}</p>
+          <HomeSubtitleReveal delay={0.08}>
+            <p className="pm-intro">{whatsNew.intro}</p>
+          </HomeSubtitleReveal>
         </div>
 
-        <div
-          className="pm-news-tabs"
-          role="tablist"
-          aria-label={whatsNew.filterLabel}
-        >
+        <HomeSubtitleReveal delay={0.12}>
+          <div
+            className="pm-news-tabs"
+            role="tablist"
+            aria-label={whatsNew.filterLabel}
+          >
           {categories.map((category, index) => {
             const isActive = category.id === activeCategory;
 
@@ -124,7 +135,8 @@ export function WhatsNewSection() {
               </button>
             );
           })}
-        </div>
+          </div>
+        </HomeSubtitleReveal>
 
         <p className="pm-visually-hidden" aria-live="polite">
           {whatsNew.showing}
@@ -141,14 +153,29 @@ export function WhatsNewSection() {
         >
           {visibleItems.length === 0 ? (
             <p className="pm-news-empty">{whatsNew.empty}</p>
-          ) : (
+          ) : reduced ? (
             <div className="pm-news-grid">
-              {visibleItems.map((item, index) => (
-                <HomeColumnReveal key={item.id} delay={index * 0.06}>
-                  <NewsCard item={item} />
-                </HomeColumnReveal>
+              {visibleItems.map((item) => (
+                <NewsCard key={item.id} item={item} />
               ))}
             </div>
+          ) : (
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={activeCategory}
+                className="pm-news-grid"
+                initial={{ opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -8 }}
+                transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
+              >
+                {visibleItems.map((item, index) => (
+                  <HomeColumnReveal key={item.id} delay={index * 0.06}>
+                    <NewsCard item={item} />
+                  </HomeColumnReveal>
+                ))}
+              </motion.div>
+            </AnimatePresence>
           )}
         </div>
       </div>

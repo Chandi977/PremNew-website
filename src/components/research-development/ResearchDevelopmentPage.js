@@ -1,214 +1,45 @@
-"use client";
-
-import Image from "next/image";
-
-import { Rubik, Open_Sans } from "next/font/google";
-
-import { CapabilityHero } from "@/components/capabilities/CapabilityHero";
-import { researchDevelopmentPageData } from "@/lib/pages/research-development";
-
+import Link from "next/link";
+import { Open_Sans, Rubik } from "next/font/google";
+import { ConsistencyArrow, ConsistencyBreadcrumb, ConsistencyFigure, ConsistencyHero } from "@/components/prem-consistency/ConsistencyPrimitives";
+import "@/styles/prem-consistency-v2.css";
 import "./research-development.css";
 
-const rubik = Rubik({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-rd-display",
-  display: "swap",
-});
+const rubik = Rubik({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-rd-display", display: "swap" });
+const openSans = Open_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-rd-sans", display: "swap" });
+const root = "/img/consistency-v2";
 
-const openSans = Open_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-rd-sans",
-  display: "swap",
-});
+const focusAreas = [
+  ["Material expertise", "High-quality material selection, knowledge of raw materials and the technical aspects of packaging."],
+  ["Packaging design", "Structural design, graphic solutions, product-specific shapes, finishes and printed packaging."],
+  ["Production and automation", "Machinery and automation managed with a digital approach; in-house printing, extrusion lamination, slitting and converting."],
+  ["Sustainable solutions", "The catalogue describes continued development of environmentally responsible packaging, recycled materials and renewable or recyclable resources."],
+];
+const applications = [
+  { title: "Flexible packaging", description: "Tailor-made products for food, pharmacy, home, courier and personal care; in-house extrusion lamination, printing, slitting and converting.", href: "/products/flexible-laminates-pouches", src: `${root}/journey-05-flexible-packaging.jpg`, alt: "Flexible packaging" },
+  { title: "Offset printing", description: "Folding cartons, multi-packs, paperboard and labels, with a focus on process improvement and print quality.", href: "/products/offset-printed-cartons-folding-cartons", src: `${root}/infrastructure-04-offset-printing-facility.jpg`, alt: "Offset printing" },
+  { title: "Corrugation and rigid boxes", description: "Vertically integrated corrugated materials, structural packaging, rigid boxes and product-specific design.", href: "/products/corrugated-boxes", src: `${root}/journey-04-rigid-box-manufacturing.jpg`, alt: "Corrugation and rigid boxes" },
+  { title: "Sheet metal components", description: "Metal prototypes, fabrication, raw-material expertise and tool-room support.", href: "/sheet-metal-components", src: `${root}/journey-06-sheet-metal-manufacturing-photograph.jpg`, alt: "Sheet metal components" },
+];
 
-const {
-  hero,
-  overview,
-  focusAreas,
-  infrastructure,
-  process,
-  businesses,
-  closing,
-} = researchDevelopmentPageData;
+export default function ResearchDevelopmentPage() {
+  return <article className={`prem-consistency-page rd-page ${rubik.variable} ${openSans.variable}`}>
+    <ConsistencyBreadcrumb items={[{ label: "Home", href: "/" }, { label: "Research and Development", href: "/research-and-development" }]} />
+    <ConsistencyHero className="rd-hero" title="Research and Development" lede="Innovating materials, designs and processes to create sustainable, efficient and high-performance manufacturing solutions." image={`${root}/journey-07-collaborative-design-team-from-prem-catalogue.jpg`} alt="Collaborative design team imagery from the company catalogue" />
 
-export default function ResearchDevelopmentPage({
-  title = hero.title,
-  lede = hero.lede,
-  heroImage = hero.image.src,
-  heroImageAlt = hero.image.alt,
-  breadcrumbs = [
-    { label: "Home", href: "/" },
-    { label: "Capabilities", href: "/infrastructure" },
-    { label: "Research & Development", href: "/research-and-development" },
-  ],
-}) {
-  return (
-    <article className={`rd-page ${rubik.variable} ${openSans.variable}`}>
-      <CapabilityHero
-        title={title}
-        description={lede}
-        backgroundImage={heroImage}
-        backgroundImageAlt={heroImageAlt}
-        breadcrumbs={breadcrumbs}
-      />
+    <section className="pc-shell pc-section pc-split"><div className="pc-copy"><h2>Better solutions begin with better ideas.</h2><p>Our in-house research and development team brings together expertise from corrugated, flexible, printing and rigid box packaging. Working across disciplines helps improve existing packaging and develop new solutions.</p><p>The packaging catalogue describes a team that combines high-quality materials, packaging designs and technical expertise, managing machinery and automation with a digital approach. Experts from corrugated, flexible, e-commerce, printing and rigid boxes bring new ideas together to add value to existing and new packaging solutions.</p></div><ConsistencyFigure className="pc-cut" src={`${root}/journey-04-rigid-box-manufacturing.jpg`} alt="Packaging products from company catalogue" /></section>
 
-      <section className="rd-section rd-overview" aria-labelledby="rd-overview-title">
-        <div className="rd-container">
-          <div className="rd-editorial-grid">
-            <div className="rd-copy">
-              <h2 id="rd-overview-title">{overview.heading}</h2>
-              <span className="rd-heading-rule" aria-hidden="true" />
-              <p>{overview.copy}</p>
-            </div>
-            <div className="rd-media">
-              <Image
-                src={overview.image.src}
-                alt={overview.image.alt}
-                fill
-                sizes="(max-width: 900px) 100vw, 48vw"
-                className="rd-image"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
+    <section className="pc-pale"><div className="pc-shell pc-section"><div className="pc-section-head"><h2>From concept to manufacturing</h2><p>Collaborative design, material expertise and production capabilities.</p></div><div className="rd-focus"><article><ConsistencyFigure className="pc-cut" src={`${root}/journey-07-collaborative-design-team-from-prem-catalogue.jpg`} alt="Packaging design and engineering collaboration" caption="Company catalogue imagery." /><h3>Packaging innovation</h3><p>In-house teams develop new packaging and discover ways to improve existing packaging. The focus spans product protection, design, material selection and production performance.</p></article><article><ConsistencyFigure className="pc-cut" src={`${root}/research-04-tool-room-machining-equipment.jpg`} alt="Tool-room machining equipment" caption="Sheet metal division brochure imagery." /><h3>Tooling and engineering</h3><p>In-house tool-room support for preventive and immediate maintenance of moulds and tools. Precision manufacturing and the availability of technical expertise support practical solutions for customer requirements.</p></article></div></div></section>
 
-      <section className="rd-section rd-focus" aria-labelledby="rd-focus-title">
-        <div className="rd-container">
-          <h2 id="rd-focus-title">Key focus areas</h2>
-          <span className="rd-heading-rule" aria-hidden="true" />
-          <div className="rd-focus-grid">
-            {focusAreas.map((area) => (
-              <div key={area.title} className="rd-focus-item">
-                <Image
-                  src={area.icon}
-                  alt=""
-                  width={600}
-                  height={400}
-                  className="rd-focus-image"
-                />
-                <h3>{area.title}</h3>
-                <p>{area.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+    <section className="pc-shell pc-section"><div className="pc-section-head"><h2>Research focus areas</h2><p>Connecting design expertise to manufacturing requirements.</p></div><div className="pc-focus-layout"><ConsistencyFigure className="pc-cut" src={`${root}/research-05-prem-quality-testing-laboratory.jpg`} alt="Prem quality testing laboratory" caption="Quality-control laboratory from the packaging catalogue." /><div className="pc-value-list">{focusAreas.map(([title, description]) => <article key={title}><h3>{title}</h3><p>{description}</p></article>)}</div></div></section>
 
-      <section
-        className="rd-section rd-infrastructure"
-        aria-labelledby="rd-infrastructure-title"
-      >
-        <div className="rd-container">
-          <div className="rd-editorial-grid rd-editorial-grid--image-first">
-            <div className="rd-media">
-              <Image
-                src={infrastructure.image.src}
-                alt={infrastructure.image.alt}
-                fill
-                sizes="(max-width: 900px) 100vw, 48vw"
-                className="rd-image"
-              />
-            </div>
-            <div className="rd-copy">
-              <h2 id="rd-infrastructure-title">{infrastructure.heading}</h2>
-              <span className="rd-heading-rule" aria-hidden="true" />
-              <p>{infrastructure.copy}</p>
-              <ul className="rd-capabilities">
-                {infrastructure.capabilities.map((capability) => (
-                  <li key={capability}>{capability}</li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
+    <section className="pc-shell pc-section pc-split pc-split-reverse"><div className="pc-copy"><h2>Built around precision.</h2><p>The sheet metal division has an in-house tool room with milling, drilling, welding, surface grinding and lathe capabilities to support mould and tool maintenance.</p><ul className="pc-spec-list"><li>Milling</li><li>Drilling</li><li>Welding (MIG, TIG, SPOT)</li><li>Surface grinder</li><li>Lathe machine</li></ul></div><ConsistencyFigure className="pc-cut" src={`${root}/research-06-in-house-tool-room-with-milling-and-other-equipment.jpg`} alt="In-house tool room with milling and other equipment" caption="Fully equipped tool room · Unit 4 brochure." /></section>
 
-      <section className="rd-section rd-process" aria-labelledby="rd-process-title">
-        <div className="rd-container">
-          <div className="rd-copy-center">
-            <h2 id="rd-process-title">{process.heading}</h2>
-            <span className="rd-heading-rule" aria-hidden="true" />
-            <p className="rd-process-description">{process.description}</p>
-          </div>
-          <div className="rd-process-grid">
-            {process.stages.map((stage) => (
-              <div key={stage.title} className="rd-process-item">
-                <div className="rd-process-media">
-                  <Image
-                    src={stage.image}
-                    alt={stage.imageAlt}
-                    fill
-                    sizes="(max-width: 960px) 100vw, (max-width: 1400px) 30vw, 300px"
-                    className="rd-image"
-                  />
-                </div>
-                <div className="rd-process-content">
-                  <h3>{stage.title}</h3>
-                  <p>{stage.description}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+    <section className="pc-feature pc-dark"><ConsistencyFigure src={`${root}/research-07-specialist-operating-quality-testing-equipment.jpg`} alt="Specialist operating quality testing equipment" caption="Quality control · Packaging catalogue." /><div className="pc-feature-copy"><h2>Quality supports innovation.</h2><p>The company catalogue describes internal labs, quality testing equipment and specialist expertise for consistent packaging and industrial manufacturing solutions.</p><p>The internal setup supports consistent delivery of a range of packaging solutions. The catalogue describes equipment that complies with international standards and experts operating quality testing machinery.</p><Link className="pc-light-button" href="/quality">Explore quality capabilities <ConsistencyArrow diagonal /></Link></div></section>
 
-      <section
-        className="rd-section rd-businesses"
-        aria-labelledby="rd-businesses-title"
-      >
-        <div className="rd-container">
-          <h2 id="rd-businesses-title">{businesses.heading}</h2>
-          <span className="rd-heading-rule" aria-hidden="true" />
-          <div className="rd-businesses-grid">
-            {businesses.items.map((item) => (
-              <div key={item.business} className="rd-business-item">
-                <a href={item.link} className="rd-business-link">
-                  <div className="rd-business-media">
-                    <Image
-                      src={item.image}
-                      alt={item.imageAlt}
-                      fill
-                      sizes="(max-width: 1100px) 100vw, 33vw"
-                      className="rd-image"
-                    />
-                  </div>
-                  <div className="rd-business-content">
-                    <h3>{item.business}</h3>
-                    <ul className="rd-business-focus">
-                      {item.focus.map((point) => (
-                        <li key={point}>{point}</li>
-                      ))}
-                    </ul>
-                  </div>
-                </a>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+    <section className="pc-shell pc-section"><div className="pc-section-head"><h2>Inside research and quality operations</h2><p>Examples of the company’s laboratory, testing and inspection environment.</p></div><div className="rd-gallery"><ConsistencyFigure src={`${root}/research-05-prem-quality-testing-laboratory.jpg`} alt="Quality control laboratory" caption="Laboratory equipment and specialist workspaces." /><ConsistencyFigure src={`${root}/research-09-laboratory-operator-with-sample-materials.jpg`} alt="Laboratory operator with sample materials" caption="Materials and sample handling." /><ConsistencyFigure src={`${root}/research-10-quality-specialists-inspecting-packaging.jpg`} alt="Quality specialists inspecting packaging" caption="Packaging inspection and testing." /></div></section>
 
-      <section className="rd-closing" aria-label={closing.ariaLabel}>
-        <Image
-          src={closing.image.src}
-          alt={closing.image.alt}
-          fill
-          sizes="100vw"
-          className="rd-closing-image"
-        />
-        <div className="rd-container rd-closing-content">
-          <div className="rd-closing-panel">
-            <h2>{closing.heading}</h2>
-            <span className="rd-heading-rule" aria-hidden="true" />
-            <p>{closing.copy}</p>
-            <a href={closing.cta.href} className="rd-cta">
-              {closing.cta.label}
-            </a>
-          </div>
-        </div>
-      </section>
-    </article>
-  );
+    <section className="pc-pale"><div className="pc-shell pc-section"><h2>Ideas that support real manufacturing.</h2><p>Research, design and production capabilities work together to develop solutions for customer requirements.</p><div className="rd-application-list">{applications.map((item) => <article key={item.title}><ConsistencyFigure src={item.src} alt={item.alt} /><div><h3>{item.title}</h3><p>{item.description}</p><Link className="pc-text-link" href={item.href}>Explore capability <ConsistencyArrow diagonal /></Link></div></article>)}</div></div></section>
+
+    <section className="pc-shell pc-section pc-conclusion"><h2>Innovation in action.</h2><div><p>Established in 1966, Prem Industries India Limited is a diversified manufacturing group delivering innovative packaging, injection moulding, sheet metal and engineering solutions across industries.</p><Link className="pc-button" href="/infrastructure">Explore manufacturing infrastructure <ConsistencyArrow /></Link>{" "}<Link className="pc-text-link" href="/about/our-journey">Explore our journey <ConsistencyArrow /></Link></div></section>
+  </article>;
 }

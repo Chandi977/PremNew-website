@@ -11,6 +11,7 @@ import {
   ClientLogoGrid,
   ClientNetworkSummary,
 } from "@/components/clients";
+import { AboutSectionReveal } from "@/components/about/AboutFirstFold";
 
 import "./clients.css";
 
@@ -89,16 +90,18 @@ export default function ClientsPage() {
       <PartnershipHighlights highlights={PARTNERSHIP_HIGHLIGHTS} />
       <section className="clients-section clients-intro" aria-labelledby="clients-showcase-heading">
         <div className="site-shell-tight">
-          <div className="clients-section-head">
-            <h2 id="clients-showcase-heading" className="clients-showcase-heading">
-              Our Clients
-            </h2>
-            <p className="clients-showcase-description">
-              Our client network spans consumer goods, packaging, retail,
-              e-commerce, automotive, consumer appliances, electronics and
-              industrial manufacturing sectors.
-            </p>
-          </div>
+          <AboutSectionReveal>
+            <div className="clients-section-head">
+              <h2 id="clients-showcase-heading" className="clients-showcase-heading">
+                Our Clients
+              </h2>
+              <p className="clients-showcase-description">
+                Our client network spans consumer goods, packaging, retail,
+                e-commerce, automotive, consumer appliances, electronics and
+                industrial manufacturing sectors.
+              </p>
+            </div>
+          </AboutSectionReveal>
           <ClientLogoGrid clients={CLIENTS_DATA} />
         </div>
       </section>

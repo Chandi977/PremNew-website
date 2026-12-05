@@ -162,6 +162,46 @@
   }
 }
 
+.locations-unit__media {
+  overflow: hidden;
+}
+
+.locations-unit__media img {
+  transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.locations-unit:hover .locations-unit__media img {
+  transform: scale(1.03);
+}
+
+.locations-unit__map,
+.locations-context__action {
+  transition: color 180ms ease, background-color 180ms ease,
+    border-color 180ms ease, transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.locations-unit__map span,
+.locations-hero__action span,
+.locations-context__action span {
+  display: inline-block;
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.locations-unit__map:hover span,
+.locations-hero__action:hover span,
+.locations-context__action:hover span {
+  transform: translateX(3px);
+}
+
+.locations-stats > div {
+  transition: border-color 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.locations-stats > div:hover {
+  transform: translateY(-2px);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .locations-hero__content {
     animation: none;
@@ -533,6 +573,46 @@
   .locations-context__action {
     justify-self: start;
   }
+}
+
+.locations-unit__media {
+  overflow: hidden;
+}
+
+.locations-unit__media img {
+  transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.locations-unit:hover .locations-unit__media img {
+  transform: scale(1.03);
+}
+
+.locations-unit__map,
+.locations-context__action {
+  transition: color 180ms ease, background-color 180ms ease,
+    border-color 180ms ease, transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.locations-unit__map span,
+.locations-hero__action span,
+.locations-context__action span {
+  display: inline-block;
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.locations-unit__map:hover span,
+.locations-hero__action:hover span,
+.locations-context__action:hover span {
+  transform: translateX(3px);
+}
+
+.locations-stats > div {
+  transition: border-color 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.locations-stats > div:hover {
+  transform: translateY(-2px);
 }
 
 @media (prefers-reduced-motion: reduce) {

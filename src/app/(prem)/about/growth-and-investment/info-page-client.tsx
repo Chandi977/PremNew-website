@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { motion, useReducedMotion } from "framer-motion";
 
 import { Rubik, Open_Sans } from "next/font/google";
 
@@ -77,6 +78,8 @@ const roadmap = [
 ];
 
 export default function GrowthAndInvestmentPage() {
+  const reduced = useReducedMotion();
+
   return (
     <article className={`growth-page ${rubik.variable} ${openSans.variable}`}>
       <div className="gi-shell">
@@ -138,9 +141,11 @@ export default function GrowthAndInvestmentPage() {
           aria-labelledby="investment-highlights-title"
         >
           <div className="gi-shell">
-            <h2 id="investment-highlights-title">Investment Highlights</h2>
-            <span className="gi-heading-rule" aria-hidden="true" />
             <AboutSectionReveal>
+              <h2 id="investment-highlights-title">Investment Highlights</h2>
+              <span className="gi-heading-rule" aria-hidden="true" />
+            </AboutSectionReveal>
+            <AboutSectionReveal delay={0.08}>
               <div className="gi-metrics">
                 {investmentMetrics.map((metric) => (
                   <div className="gi-metric" key={metric.label}>
@@ -173,14 +178,32 @@ export default function GrowthAndInvestmentPage() {
                   ))}
                 </div>
                 <div className="gi-bars" aria-hidden="true">
-                  {turnover.map((item) => (
+                  {turnover.map((item, index) => (
                     <div className="gi-bar-item" key={item.year}>
                       <div className="gi-bar-slot">
                         <span className="gi-bar-value">₹{item.value} Cr</span>
-                        <span
-                          className="gi-bar"
-                          style={{ height: `${(item.value / 500) * 100}%` }}
-                        />
+                        {reduced ? (
+                          <span
+                            className="gi-bar"
+                            style={{ height: `${(item.value / 500) * 100}%` }}
+                          />
+                        ) : (
+                          <motion.span
+                            className="gi-bar"
+                            style={{
+                              height: `${(item.value / 500) * 100}%`,
+                              transformOrigin: "bottom",
+                            }}
+                            initial={{ scaleY: 0 }}
+                            whileInView={{ scaleY: 1 }}
+                            viewport={{ once: true, amount: 0.25 }}
+                            transition={{
+                              duration: 0.55,
+                              delay: index * 0.08,
+                              ease: [0.22, 1, 0.36, 1],
+                            }}
+                          />
+                        )}
                       </div>
                       <span className="gi-bar-year">{item.year}</span>
                     </div>
@@ -269,9 +292,11 @@ export default function GrowthAndInvestmentPage() {
           aria-labelledby="roadmap-title"
         >
           <div className="gi-shell">
-            <h2 id="roadmap-title">Long-Term Roadmap</h2>
-            <span className="gi-heading-rule" aria-hidden="true" />
             <AboutSectionReveal>
+              <h2 id="roadmap-title">Long-Term Roadmap</h2>
+              <span className="gi-heading-rule" aria-hidden="true" />
+            </AboutSectionReveal>
+            <AboutSectionReveal delay={0.08}>
               <ol className="gi-roadmap-list">
                 {roadmap.map((milestone) => (
                   <li key={milestone.year}>

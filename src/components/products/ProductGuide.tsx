@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
+import { AboutSectionReveal } from "@/components/about/AboutFirstFold";
 import type { ProductGuideContent, ProductGuideFormatItem } from "@/lib/product-guides";
 
 import "./product-guide.css";
@@ -84,7 +85,8 @@ export function ProductGuide({
       {/* 1. Overlapping Navy Introduce Box (index-2 fn_cs_introduce_wrap) */}
       <section className="ind-introduce-section" id="overview">
         <div className="ind-shell">
-          <div className="ind-introduce-box">
+          <AboutSectionReveal>
+            <div className="ind-introduce-box">
             <div className="ind-introduce-left">
               <span className="ind-eyebrow">{guide.introduce.eyebrow}</span>
               <h2>{guide.introduce.heading}</h2>
@@ -106,14 +108,16 @@ export function ProductGuide({
                 </div>
               </div>
             </div>
-          </div>
+            </div>
+          </AboutSectionReveal>
         </div>
       </section>
 
       {/* 2. 4-Column Classic Formats Grid (index-2 fn_cs_services_classic) */}
       <section className="ind-services-section" id="formats">
         <div className="ind-shell">
-          <ul className="ind-services-grid">
+          <AboutSectionReveal>
+            <ul className="ind-services-grid">
             {guide.formats.map((item) => (
               <li key={item.name}>
                 <div className="ind-service-icon">
@@ -127,7 +131,8 @@ export function ProductGuide({
                 </a>
               </li>
             ))}
-          </ul>
+            </ul>
+          </AboutSectionReveal>
         </div>
       </section>
 
@@ -171,7 +176,8 @@ export function ProductGuide({
 
       {/* 4. Guiding Principles / Manufacturing Pillars (index-2 fn_cs_principles) */}
       <section className="ind-principles-section" id="manufacturing">
-        <div className="ind-shell ind-principles-grid">
+        <AboutSectionReveal>
+          <div className="ind-shell ind-principles-grid">
           <div className="ind-principles-copy">
             <h2>{guide.pillars.heading}</h2>
             {guide.pillars.paragraphs.map((paragraph) => (
@@ -190,7 +196,8 @@ export function ProductGuide({
               </div>
             ))}
           </div>
-        </div>
+          </div>
+        </AboutSectionReveal>
       </section>
 
       {/* 5. Sticky Red Card + Stacked Visual Showcase (index-2 fn_cs_project_sticky_modern) */}
@@ -318,12 +325,15 @@ export function ProductGuide({
       {/* 6. 3-Column Related Products (index-2 fn_cs_triple_blog_modern) */}
       <section className="ind-related-section" id="related">
         <div className="ind-shell">
-          <div className="ind-main-title">
-            <h2>{relatedHeading}</h2>
-            <Link href="/products">See All Products</Link>
-          </div>
+          <AboutSectionReveal>
+            <div className="ind-main-title">
+              <h2>{relatedHeading}</h2>
+              <Link href="/products">See All Products</Link>
+            </div>
+          </AboutSectionReveal>
 
-          <div className="ind-triple-grid">
+          <AboutSectionReveal delay={0.08}>
+            <div className="ind-triple-grid">
             {guide.relatedCards.map((card) => (
               <article className="ind-blog-card" key={card.href}>
                 <div className="ind-blog-media">
@@ -347,7 +357,8 @@ export function ProductGuide({
                 </div>
               </article>
             ))}
-          </div>
+            </div>
+          </AboutSectionReveal>
         </div>
       </section>
     </article>

@@ -6,8 +6,6 @@ import {
   AnimatePresence,
   motion,
   useReducedMotion,
-  useScroll,
-  useTransform,
 } from "framer-motion";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { ChevronLeft, ChevronRight, Home } from "lucide-react";
@@ -84,18 +82,17 @@ const storySections = [
 ];
 
 function TitleAnimation({ children }: { children: ReactNode }) {
-  const ref = useRef<HTMLDivElement>(null);
   const reduced = useReducedMotion();
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start 90%", "start 60%"],
-  });
-  const opacity = useTransform(scrollYProgress, [0, 1], [0, 1]);
 
   if (reduced) return <div>{children}</div>;
 
   return (
-    <motion.div ref={ref} style={{ opacity }}>
+    <motion.div
+      initial={{ opacity: 0, y: 16 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.15 }}
+      transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+    >
       {children}
     </motion.div>
   );
@@ -113,9 +110,9 @@ function SubTitleAnimation({
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 100 }}
+      initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: false, amount: 0.12 }}
+      viewport={{ once: true, amount: 0.15 }}
       transition={{ duration: 0.6, delay, ease: [0.22, 1, 0.36, 1] }}
     >
       {children}
@@ -138,9 +135,9 @@ function ColumnAnimationSingle({
   return (
     <motion.div
       className={className}
-      initial={{ opacity: 0, y: 140 }}
+      initial={{ opacity: 0, y: 28 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: false, amount: 0.1 }}
+      viewport={{ once: true, amount: 0.12 }}
       transition={{ duration: 0.6, delay, ease: [0.22, 1, 0.36, 1] }}
     >
       {children}
@@ -483,11 +480,9 @@ export function SustainabilityView({ title }: SustainabilityPageProps) {
                 </div>
 
                 <div className="sus-right-section">
-                  <ColumnAnimationSingle delay={0.18}>
+                  <ColumnAnimationSingle delay={0.14}>
                     <div className="sus-blog-content">
-                      <TitleAnimation>
-                        <h3 className="sus-sub-h2">{section.subheading}</h3>
-                      </TitleAnimation>
+                      <h3 className="sus-sub-h2">{section.subheading}</h3>
                       <p>{section.body}</p>
                     </div>
                   </ColumnAnimationSingle>

@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 
 import { Rubik, Open_Sans } from "next/font/google";
 
@@ -34,8 +33,25 @@ if (aboutStartIndex === -1 || aboutEndIndex === -1) {
   throw new Error("The about page legacy section markers were not found.");
 }
 
+const heroBreadcrumbMarkup = `
+  <nav aria-label="About page breadcrumb" class="about-page-breadcrumb about-page-breadcrumb--hero">
+    <ol>
+      <li class="about-page-breadcrumb-item">
+        <a href="/">Home</a>
+        <span class="about-page-breadcrumb-sep" aria-hidden="true">/</span>
+      </li>
+      <li class="about-page-breadcrumb-item">
+        <span aria-current="page">About Us</span>
+      </li>
+    </ol>
+  </nav>`;
+
 const legacyBefore = aboutMarkup
   .slice(0, aboutStartIndex)
+  .replace(
+    '<div class="fn_cs_hero_header">',
+    `<div class="fn_cs_hero_header">${heroBreadcrumbMarkup}`,
+  )
   .replace("<h3>About Us<span>About</span></h3>", "<h1>About Us</h1>")
   .replace(
     'style="background-size:cover;background-position:center;background-repeat:no-repeat" style="background-image:url(\'/img/hero.jpg\')"',
@@ -44,11 +60,6 @@ const legacyBefore = aboutMarkup
 const legacyAfter = aboutMarkup
   .slice(aboutEndIndex + legacy.endMarker.length)
   .replaceAll(legacy.imageReplacement.from, legacy.imageReplacement.to);
-
-const breadcrumbItems = [
-  { label: "Home", href: "/" },
-  { label: "About Us", href: "/about" },
-];
 
 export function AboutOverviewSection() {
   return (
@@ -112,30 +123,7 @@ export function AboutPageSections() {
       className={`industify-next-body about-page-wrapper ${rubik.variable} ${openSans.variable}`}
       suppressHydrationWarning
     >
-      <div className="about-page-shell">
-        <nav aria-label="Breadcrumb" className="about-page-breadcrumb">
-          <ol>
-            {breadcrumbItems.map((crumb, index) => {
-              const isLast = index === breadcrumbItems.length - 1;
-              return (
-                <li key={crumb.label} className="about-page-breadcrumb-item">
-                  {isLast ? (
-                    <span aria-current="page">{crumb.label}</span>
-                  ) : (
-                    <>
-                      <Link href={crumb.href}>{crumb.label}</Link>
-                      <span className="about-page-breadcrumb-sep" aria-hidden="true">
-                        /
-                      </span>
-                    </>
-                  )}
-                </li>
-              );
-            })}
-          </ol>
-        </nav>
-      </div>
-      <FirstFoldHero as="div" className="about-hero-fold" defaultOffset={194}>
+      <FirstFoldHero as="div" className="about-hero-fold" defaultOffset={138}>
         <div
           className="pm-legacy-part"
           dangerouslySetInnerHTML={{ __html: legacyBefore }}

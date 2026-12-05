@@ -209,10 +209,12 @@ export default function LocationsPageView() {
 
       <section className="locations-units" id="units" aria-labelledby="locations-units-title">
         <div className="locations-shell">
-          <div className="locations-units__head">
-            <h2 id="locations-units-title">{unitsSection.title}</h2>
-            <p>{page.lede}</p>
-          </div>
+          <AboutSectionReveal>
+            <div className="locations-units__head">
+              <h2 id="locations-units-title">{unitsSection.title}</h2>
+              <p>{page.lede}</p>
+            </div>
+          </AboutSectionReveal>
 
           <div className="locations-unit-list">
             {unitsItems.map((unit, index) => (
@@ -231,26 +233,28 @@ export default function LocationsPageView() {
         className="locations-context"
         aria-labelledby="locations-infrastructure-title"
       >
-        <div className="locations-shell locations-context__grid">
-          <div>
-            <h2 id="locations-infrastructure-title">
-              Advanced Manufacturing Infrastructure
-            </h2>
-            <p>
-              Prem Industries&apos; manufacturing infrastructure comprises four specialised
-              units across three Uttar Pradesh locations, supported by advanced technology,
-              in-house tooling and quality systems established since 1966. Our facilities
-              support packaging solutions and sheet metal components for B2B and OEM customers.
-            </p>
+        <AboutSectionReveal>
+          <div className="locations-shell locations-context__grid">
+            <div>
+              <h2 id="locations-infrastructure-title">
+                Advanced Manufacturing Infrastructure
+              </h2>
+              <p>
+                Prem Industries&apos; manufacturing infrastructure comprises four specialised
+                units across three Uttar Pradesh locations, supported by advanced technology,
+                in-house tooling and quality systems established since 1966. Our facilities
+                support packaging solutions and sheet metal components for B2B and OEM customers.
+              </p>
+            </div>
+            <Link
+              href="/infrastructure"
+              className="locations-context__action"
+            >
+              See our infrastructure
+              <span aria-hidden="true">→</span>
+            </Link>
           </div>
-          <Link
-            href="/infrastructure"
-            className="locations-context__action"
-          >
-            See our infrastructure
-            <span aria-hidden="true">→</span>
-          </Link>
-        </div>
+        </AboutSectionReveal>
       </section>
     </article>
   );

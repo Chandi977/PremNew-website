@@ -1,402 +1,50 @@
-"use client";
-
-import { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
-
+import { ConsistencyArrow, ConsistencyBreadcrumb, ConsistencyFigure, ConsistencyHero } from "@/components/prem-consistency/ConsistencyPrimitives";
+import "@/styles/prem-consistency-v2.css";
 import "./infrastructure.css";
-import "./infrastructure-index3.css";
-import { InfrastructureHero } from "./InfrastructureHero";
-import { OperationalExcellence } from "./OperationalExcellence";
-import {
-  infrastructureGallery,
-  manufacturingUnits,
-  technologySlides,
-} from "./data";
 
-function UnitIcon({ index }: { index: number }) {
-  switch (index) {
-    case 0:
-      return (
-        <svg width="44" height="44" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-          <path d="M8 14h32v20H8zM14 14v20M34 14v20M20 20h8M20 28h8" stroke="currentColor" strokeWidth="2.2" />
-        </svg>
-      );
-    case 1:
-      return (
-        <svg width="44" height="44" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-          <path d="M24 6 40 14v20L24 42 8 34V14L24 6Z" stroke="currentColor" strokeWidth="2.2" />
-          <path d="M8 14l16 8 16-8M24 22v20" stroke="currentColor" strokeWidth="2" />
-        </svg>
-      );
-    case 2:
-      return (
-        <svg width="44" height="44" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-          <path d="M6 16h36v18H6zM6 25h36M14 16v18M24 16v18M34 16v18" stroke="currentColor" strokeWidth="2.2" />
-        </svg>
-      );
-    default:
-      return (
-        <svg width="44" height="44" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-          <path d="M10 38V14l14-6 14 6v24M18 38V24h12v14" stroke="currentColor" strokeWidth="2.2" />
-        </svg>
-      );
-  }
-}
+const root = "/img/consistency-v2";
+const units = [
+  { id: "unit-1", number: "Unit 1", title: "Flexible packaging", description: "A dedicated flexible-packaging operation producing customised laminates and pouches for food, pharmaceuticals, home care, courier and personal-care applications. The catalogue describes in-house extrusion lamination, printing, slitting and converting.", capabilities: ["Extrusion lamination and coating", "Rotogravure printing", "Silicone and hotmelt coating", "Slitting, rewinding and pouch conversion"], address: "F-38, South Side G.T. Road, Industrial Area, Ghaziabad, Uttar Pradesh 201009.", href: "/products/flexible-laminates-pouches", linkLabel: "Explore flexible packaging", src: `${root}/infrastructure-03-flexible-packaging-facility.jpg`, alt: "Flexible packaging facility", caption: "Flexible packaging manufacturing facility at Prem Industries India Limited, Ghaziabad." },
+  { id: "unit-2", number: "Unit 2", title: "Offset printing", description: "The offset-printing facility produces folding cartons, multi-packs, paperboard and labels. The company profile highlights process improvement, quality assurance and innovative packaging.", capabilities: ["Duplex boxes and folding cartons", "Offset printing", "Paperboard and labels", "Print finishing"], address: "22/12, South Side G.T. Road, Industrial Area, Ghaziabad, Uttar Pradesh 201009.", href: "/products/offset-printed-cartons-folding-cartons", linkLabel: "Explore offset printing", src: `${root}/infrastructure-04-offset-printing-facility.jpg`, alt: "Offset printing facility", caption: "Duplex boxes and folding cartons facility at Prem Industries India Limited, Ghaziabad." },
+  { id: "unit-3", number: "Unit 3", title: "Corrugation", description: "A vertically integrated corrugated packaging operation with a broad range of converting capabilities, corrugated materials and machines designed to protect, promote, deliver and display products. The division also covers rigid boxes and label stock in the catalogue.", capabilities: ["Automated corrugated board production", "Corrugated boxes", "Rigid box manufacturing", "Label stock and E-flute lamination"], address: "Plot No. 32, Ecotech XII, Greater Noida, Uttar Pradesh 201301.", href: "/products/corrugated-boxes", linkLabel: "Explore corrugation", src: `${root}/journey-01-greater-noida-manufacturing-facility-from-company-catalogue.jpg`, alt: "Corrugation facility", caption: "Corrugated packaging facility at Prem Industries India Limited, Greater Noida." },
+  { id: "unit-4", number: "Unit 4", title: "Sheet metal components", description: "The greenfield sheet metal project in Dadri supports expansion of precision fabrication and metal component manufacturing. The company profile describes raw-material expertise, supply-chain arrangements and an in-house tool room.", capabilities: ["Press shop and coil processing", "Welding and fabrication", "In-house tool room", "Mould and tool maintenance"], address: "Dadri Bypass Road, Village Chithera, Dadri, Gautam Buddha Nagar, Uttar Pradesh 203207.", href: "/sheet-metal-components", linkLabel: "Explore sheet metal components", src: `${root}/infrastructure-06-sheet-metal-components-facility.jpg`, alt: "Sheet metal components facility", caption: "Architectural rendering from the company profile; not a photograph of completed facilities." },
+];
+const machines = [
+  { title: "Ming Wei corrugated board line", src: `${root}/journey-02-automated-corrugated-board-production-line.jpg`, alt: "5-ply automatic corrugated board line", specs: ["1.8 m working width", "Top speed: 225 m/min", "Automatic glue kitchen and ERP-connected computerised controls", "A, B, C and E flute options; automatic rotary slitter scorer and board stacker"] },
+  { title: "Heidelberg offset printing", src: `${root}/infrastructure-09-offset-printing-equipment.jpg`, alt: "Offset printing equipment", specs: ["7-colour UV, 6-, 5-, 4- and 2-colour machines listed", "15,000 sheets per hour machine speed", "UV printing, Alcolor dampening and automatic roller wash"] },
+  { title: "Cerruti rotogravure", src: `${root}/infrastructure-10-9-colour-computerised-rotogravure-machine.jpg`, alt: "9-colour computerised rotogravure machine", specs: ["1,300 mm ELS; 450 m/min line speed", "Automatic register and viscosity control", "Reverse turn bar for 8+1 or 7+2 printing", "Non-stop automatic turret unwinding and rewinding"] },
+  { title: "Hotmelt coating", src: `${root}/infrastructure-11-imported-slot-die-coater.jpg`, alt: "Imported slot-die coater", specs: ["1,300 mm slot-die coater with laminating facility", "14–100 gsm coating range; ±1 gsm accuracy", "PLC and HMI control; turret rewinder", "Up to 250 m/min line speed"] },
+  { title: "Silicone coating", src: `${root}/infrastructure-12-silicone-coating-machine-from-company-catalogue.jpg`, alt: "Silicone coating machine from company catalogue", specs: ["Five-roll coating head", "Gravure and Corna Coater trolleys; B hood dryer", "Up to 250 m/min line speed", "PE, BOPP, PET and paper handling"] },
+  { title: "Yamaha robotic positioning", src: `${root}/infrastructure-13-rigid-box-making-equipment.jpg`, alt: "Rigid box making equipment", specs: ["Fully automatic rigid-box machine with robotic arm and visual positioning", "±0.1 mm positioning accuracy", "Ear-to-ear and cross-ear folding", "Selected irregular-shaped boxes, including high-low boxes"] },
+];
+const facilities = [
+  { title: "Weld shop", description: "MIG, TIG, ARC and SPOT welding capabilities for white-goods manufacturing.", src: `${root}/infrastructure-15-weld-shop.jpg`, alt: "Weld shop" },
+  { title: "Tool room", description: "A fully equipped tool room for preventive and immediate mould and tool maintenance, including milling, drilling, welding, surface grinding and lathe operations.", src: `${root}/infrastructure-16-tool-room.jpg`, alt: "Tool room" },
+  { title: "Warehouse and quality", description: "The packaging catalogue describes warehousing for raw materials and finished goods, internal labs and quality testing equipment operated by specialist teams.", src: `${root}/infrastructure-17-warehouse-and-quality.jpg`, alt: "Warehouse and quality" },
+];
 
-function ArrowRightIcon() {
-  return (
-    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-      <path
-        d="M3 8h9.5M8.5 4l4 4-4 4"
-        stroke="currentColor"
-        strokeWidth="1.75"
-        strokeLinecap="square"
-        strokeLinejoin="miter"
-      />
-    </svg>
-  );
-}
+export function InfrastructurePage() {
+  return <article className="prem-consistency-page infrastructure-page">
+    <ConsistencyBreadcrumb items={[{ label: "Home", href: "/" }, { label: "Infrastructure", href: "/infrastructure" }]} />
+    <ConsistencyHero className="infra-hero" title="Infrastructure" lede="Manufacturing facilities and production technology across our specialised units." image={`${root}/journey-06-sheet-metal-manufacturing-photograph.jpg`} alt="Production machinery and tool room inside Prem Industries India Limited" />
 
-function ChevronLeftIcon() {
-  return (
-    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-      <path d="M10 3.5 5.5 8 10 12.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="square" />
-    </svg>
-  );
-}
+    <section className="pc-shell pc-section pc-split"><div className="pc-copy"><h2>Manufacturing capabilities built for scale.</h2><p>Our specialised manufacturing units support flexible packaging, offset printing, corrugation and sheet metal components. Each facility brings together dedicated production capabilities and technology.</p><div className="pc-stat-inline"><strong>4</strong><span>Manufacturing units</span></div></div><ConsistencyFigure className="pc-cut" src={`${root}/journey-01-greater-noida-manufacturing-facility-from-company-catalogue.jpg`} alt="Prem Industries Greater Noida manufacturing facility" /></section>
 
-function ChevronRightIcon() {
-  return (
-    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-      <path d="M6 3.5 10.5 8 6 12.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="square" />
-    </svg>
-  );
-}
+    <section className="pc-pale"><div className="pc-shell pc-section"><div className="pc-section-head infra-units-heading"><h2>Our manufacturing units</h2></div><nav className="infra-unit-index" aria-label="Manufacturing units">{units.map((unit) => <a key={unit.id} href={`#${unit.id}`}><span>{unit.number}</span><strong>{unit.title}</strong></a>)}</nav><div className="infra-units">{units.map((unit, index) => <article id={unit.id} className={`infra-unit-row ${index % 2 ? "infra-unit-reverse" : ""}`} key={unit.id}><ConsistencyFigure className="pc-cut" src={unit.src} alt={unit.alt} caption={unit.caption} /><div className="infra-unit-copy"><span className="infra-unit-no">{unit.number}</span><h3>{unit.title}</h3><p>{unit.description}</p><ul className="pc-spec-list">{unit.capabilities.map((item) => <li key={item}>{item}</li>)}</ul><p className="infra-address"><strong>Location</strong><br />{unit.address}</p><Link className="pc-text-link" href={unit.href}>{unit.linkLabel} <ConsistencyArrow diagonal /></Link></div></article>)}</div></div></section>
 
-export function InfrastructurePage({
-  title,
-  lede,
-  heroImage,
-  heroImageAlt,
-}: {
-  title: string;
-  lede: string;
-  heroImage: string;
-  heroImageAlt: string;
-}) {
-  const [techPage, setTechPage] = useState(0);
-  const totalPages = Math.ceil(technologySlides.length / 3);
-  const visibleSlides = technologySlides.slice(techPage * 3, techPage * 3 + 3);
+    <section className="pc-feature pc-dark"><ConsistencyFigure src={`${root}/infrastructure-07-heavy-press-shop-machinery-from-the-company-brochure.jpg`} alt="Heavy press shop machinery from the company brochure" caption="Heavy press shop machinery at Prem Industries India Limited." /><div className="pc-feature-copy"><h2>Technology at the centre of production.</h2><p>Dedicated equipment supports manufacturing and metal processing, from press-shop operations to coil processing.</p><Link className="pc-light-button" href="/machinery">Explore engineering capabilities <ConsistencyArrow diagonal /></Link></div></section>
 
-  const sixfold = [
-    infrastructureGallery[1], // Unit 01
-    infrastructureGallery[3], // Production floor
-    infrastructureGallery[0], // Aerial best.jpg
-    infrastructureGallery[2], // Unit 03
-    infrastructureGallery[7], // Press shop
-    infrastructureGallery[12], // Solar
-  ];
+    <section className="pc-shell pc-section"><div className="pc-section-head"><h2>Production technology</h2><p>Equipment specifications from the packaging catalogue. These are published machine specifications, not live output or current capacity claims.</p></div><div className="infra-machine-list">{machines.map((machine) => <article className="infra-machine-row" key={machine.title}><ConsistencyFigure src={machine.src} alt={machine.alt} /><div><h3>{machine.title}</h3><ul className="pc-spec-list">{machine.specs.map((spec) => <li key={spec}>{spec}</li>)}</ul></div></article>)}</div></section>
 
-  return (
-    <article className="infrastructure-page infra-ind3">
-      <InfrastructureHero
-        title={title}
-        lede={lede}
-        heroImage={heroImage}
-        heroImageAlt={heroImageAlt}
-        breadcrumbs={[
-          { label: "Home", href: "/" },
-          { label: "Infrastructure", href: "/infrastructure" },
-        ]}
-      />
+    <section className="pc-pale"><div className="pc-shell pc-section"><div className="pc-section-head"><h2>Dadri: sheet metal infrastructure</h2><p>Facility data from the Unit 4 corporate profile. Investment and machine plans are retained as historical plans, not confirmed completed work.</p></div><div className="infra-metric-strip"><div><strong>22,000 m²</strong><span>Land area</span></div><div><strong>4.5 lakh sq. ft.</strong><span>Reported built-up area</span></div><div><strong>3</strong><span>Floors</span></div><div><strong>100%</strong><span>Power backup</span></div></div><div className="pc-history infra-metal-details"><div><ConsistencyFigure className="pc-cut" src={`${root}/infrastructure-07-heavy-press-shop-machinery-from-the-company-brochure.jpg`} alt="Press shop line, Unit 4 corporate profile" caption="Press shop · Unit 4 Profile" /><h3 className="infra-after-photo">Investment and expansion</h3><p>Initial investment of ₹75 crore; ₹175 crore projected investment over three years, as reported in the corporate profile.</p></div><div><h3>Plant and machinery</h3><div className="infra-table-scroll" tabIndex={0}><table><thead><tr><th scope="col">Equipment</th><th scope="col">Reported quantity</th></tr></thead><tbody><tr><td>Coil slitting machine</td><td>1</td></tr><tr><td>Cut-to-length (CTL) machines</td><td>3</td></tr><tr><td>Shearing machine</td><td>1</td></tr></tbody></table></div><h3 className="infra-after-photo">Press shop</h3><p>The historical plan described 50 machines in total: 25 then running, with 10 planned for Q3 2023 and 15 for Q4 2023. The listed range covers 40–650 tons.</p><div className="infra-table-scroll" tabIndex={0}><table><thead><tr><th scope="col">Press series</th><th scope="col">Listed tonnage</th></tr></thead><tbody><tr><td>JH21 C-frame</td><td>45, 60, 63, 110, 160, 250</td></tr><tr><td>JB36 H-frame / double crank</td><td>315, 650</td></tr></tbody></table></div></div></div></div></section>
 
-      {/* 1. Dark 4-Column Manufacturing Units Band (index-3 fn_cs_services_classic) */}
-      <section className="ind3-services-band" aria-label="Manufacturing divisions">
-        <a
-          className="ind3-play-anchor"
-          href="#infra-facilities"
-          aria-label="Jump to manufacturing facilities"
-        >
-          <ArrowRightIcon />
-        </a>
+    <section className="pc-shell pc-section"><div className="pc-section-head"><h2>Operational facilities</h2><p>Fabrication, maintenance, material handling and quality support.</p></div><div className="infra-three-editorial">{facilities.map((facility) => <article key={facility.title}><ConsistencyFigure src={facility.src} alt={facility.alt} /><h3>{facility.title}</h3><p>{facility.description}</p></article>)}</div><div className="infra-report-note"><h3>Historical packaging infrastructure figures</h3><p>The earlier packaging catalogue reports 800+ employees, three specialised packaging units covering 4,75,000 sq. ft., and six warehousing locations covering 1,00,000 sq. ft. These figures relate to that catalogue, before the present four-unit grouping, and are not asserted as current totals.</p></div></section>
 
-        <div className="ind3-shell">
-          <ul className="ind3-services-grid ind3-services-grid--photo">
-            {manufacturingUnits.map((unit, idx) => (
-              <li key={unit.id}>
-                <div className="ind3-service-bg" aria-hidden="true">
-                  <Image
-                    src={unit.images[0].src}
-                    alt=""
-                    fill
-                    sizes="(max-width: 900px) 100vw, 25vw"
-                  />
-                  <span className="ind3-service-scrim" />
-                </div>
-                <div className="ind3-service-body">
-                  <div className="ind3-service-icon">
-                    <UnitIcon index={idx} />
-                  </div>
-                  <span className="ind3-unit-tag">{unit.number}</span>
-                  <h3>{unit.title}</h3>
-                  <p>{unit.capabilities.slice(0, 3).join(" · ")}</p>
-                  <Link className="ind3-link-light" href={unit.ctaHref}>
-                    <span>Explore Division</span>
-                    <ArrowRightIcon />
-                  </Link>
-                </div>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+    <section className="pc-shell pc-section pc-split pc-split-reverse"><div className="pc-copy"><h2>Sustainable infrastructure</h2><p>The Unit 4 corporate profile records an installed 0.5 MW solar power plant and a goal of becoming 100% carbon-free in electrical generation by 2030. These are reported historical status and future targets, respectively. The same profile lists a powder coating paint shop as planned for 2024; current commissioning status has not been confirmed.</p><Link className="pc-text-link" href="/sustainability">Explore sustainability <ConsistencyArrow diagonal /></Link></div><ConsistencyFigure className="pc-cut" src={`${root}/infrastructure-06-sheet-metal-components-facility.jpg`} alt="Unit 4 architectural rendering" caption="Unit 4 architectural rendering from the company profile." /></section>
 
-      <div className="ind3-intro-strip">
-        <div className="ind3-shell ind3-intro-highlight">
-          <div className="ind3-intro-highlight-copy">
-            <span className="ind3-highlight-eyebrow">Manufacturing Footprint · Since 1966</span>
-            <p>
-              Prem Industries India Limited operates four specialised manufacturing units across
-              Ghaziabad, Greater Noida and Dadri—integrating packaging, corrugation, steel
-              processing and precision sheet metal fabrication under strict process control.
-            </p>
-          </div>
-          <Link className="ind3-dark-btn" href="/research-and-development">
-            R&amp;D &amp; Engineering
-          </Link>
-        </div>
-      </div>
+    <section className="pc-pale"><div className="pc-shell pc-section"><div className="pc-section-head"><h2>Inside our facilities</h2><p>Production, machinery and material handling.</p></div><div className="infra-gallery"><ConsistencyFigure src={`${root}/infrastructure-19-steel-coil-processing-line.jpg`} alt="Steel coil processing line" caption="Coil slitting and material handling — company profile." /><ConsistencyFigure src={`${root}/infrastructure-20-cut-to-length-processing-equipment.jpg`} alt="Cut-to-length processing equipment" caption="Cut-to-length steel coil processing — company profile." /><ConsistencyFigure src={`${root}/infrastructure-21-precision-shearing-machine.jpg`} alt="Precision shearing machine" caption="Precision shearing equipment — company profile." /></div></div></section>
 
-      {/* 2. Sixfold Asymmetric Gallery + Red CTA + 4 Counters (index-3 fn_cs_sixfold_gallery) */}
-      <section className="ind3-sixfold-section" aria-label="Infrastructure gallery and scale">
-        <div className="ind3-shell">
-          <div className="ind3-sixfold-grid">
-            <div className="ind3-sixfold-col">
-              <figure className="ind3-sixfold-item ind3-sixfold-item--sm">
-                <Image
-                  src={sixfold[0].src}
-                  alt={sixfold[0].alt}
-                  fill
-                  sizes="(max-width: 900px) 100vw, 28vw"
-                />
-              </figure>
-              <figure className="ind3-sixfold-item ind3-sixfold-item--sm">
-                <Image
-                  src={sixfold[1].src}
-                  alt={sixfold[1].alt}
-                  fill
-                  sizes="(max-width: 900px) 100vw, 28vw"
-                />
-              </figure>
-            </div>
-
-            <div className="ind3-sixfold-col">
-              <figure className="ind3-sixfold-item ind3-sixfold-item--lg">
-                <Image
-                  src={sixfold[2].src}
-                  alt={sixfold[2].alt}
-                  fill
-                  sizes="(max-width: 900px) 100vw, 40vw"
-                />
-              </figure>
-              <figure className="ind3-sixfold-item ind3-sixfold-item--lg">
-                <Image
-                  src={sixfold[3].src}
-                  alt={sixfold[3].alt}
-                  fill
-                  sizes="(max-width: 900px) 100vw, 40vw"
-                />
-              </figure>
-            </div>
-
-            <div className="ind3-sixfold-col">
-              <figure className="ind3-sixfold-item ind3-sixfold-item--sm">
-                <Image
-                  src={sixfold[4].src}
-                  alt={sixfold[4].alt}
-                  fill
-                  sizes="(max-width: 900px) 100vw, 28vw"
-                />
-              </figure>
-              <figure className="ind3-sixfold-item ind3-sixfold-item--sm">
-                <Image
-                  src={sixfold[5].src}
-                  alt={sixfold[5].alt}
-                  fill
-                  sizes="(max-width: 900px) 100vw, 28vw"
-                />
-              </figure>
-            </div>
-          </div>
-
-          <div className="ind3-sixfold-caption">
-            <p>
-              From greenfield sheet metal fabrication in Dadri to automated 5-ply corrugation in
-              Greater Noida and multi-layer flexible converting in Ghaziabad, every plant is built
-              for repeatable industrial output.
-            </p>
-            <Link className="ind3-full-red-btn" href="/quality">
-              Explore Quality &amp; Compliance
-            </Link>
-          </div>
-
-          <div className="ind3-counters-row">
-            <div className="ind3-counter-item">
-              <h3>1966</h3>
-              <p>Established</p>
-            </div>
-            <div className="ind3-counter-item">
-              <h3>04</h3>
-              <p>Specialised Units</p>
-            </div>
-            <div className="ind3-counter-item">
-              <h3>40–650T</h3>
-              <p>Unit 04 Press Capacity</p>
-            </div>
-            <div className="ind3-counter-item">
-              <h3>0.5 MW</h3>
-              <p>Solar Power at Unit 3</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 3. Manufacturing Technology Carousel (index-3 fn_cs_personal_reviews) */}
-      <section className="ind3-tech-section" aria-labelledby="ind3-tech-heading">
-        <div className="ind3-shell">
-          <div className="ind3-tech-head">
-            <h2 id="ind3-tech-heading">Manufacturing Technology &amp; Processes</h2>
-          </div>
-
-          <div className="ind3-tech-cards">
-            {visibleSlides.map((slide) => (
-              <article className="ind3-tech-card" key={slide.id}>
-                <div className="ind3-tech-thumb">
-                  <Image
-                    src={slide.src}
-                    alt={slide.alt}
-                    fill
-                    sizes="(max-width: 900px) 100vw, 33vw"
-                  />
-                </div>
-                <h3>{slide.title}</h3>
-                <p>{slide.description}</p>
-              </article>
-            ))}
-          </div>
-
-          <div className="ind3-tech-nav">
-            <div className="ind3-tech-progress" aria-hidden="true">
-              <div
-                className="ind3-tech-progress-fill"
-                style={{ width: `${((techPage + 1) / totalPages) * 100}%` }}
-              />
-            </div>
-            <div className="ind3-tech-buttons">
-              <button
-                type="button"
-                className="ind3-tech-btn"
-                aria-label="Previous technology processes"
-                onClick={() => setTechPage((p) => (p - 1 + totalPages) % totalPages)}
-              >
-                <ChevronLeftIcon />
-              </button>
-              <button
-                type="button"
-                className="ind3-tech-btn"
-                aria-label="Next technology processes"
-                onClick={() => setTechPage((p) => (p + 1) % totalPages)}
-              >
-                <ChevronRightIcon />
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 4. 4-Unit Facilities Showcase (Our 4 Units only) */}
-      <section className="ind3-elegant-section" id="infra-facilities">
-        <div className="ind3-shell">
-          <div className="ind3-elegant-head">
-            <h2>Our Manufacturing Facilities</h2>
-            <p>
-              Four dedicated industrial units across Ghaziabad, Greater Noida and Dadri supporting
-              packaging and metal engineering programmes.
-            </p>
-          </div>
-
-          <div className="ind3-units-2x2">
-            {manufacturingUnits.map((unit) => (
-              <article className="ind3-unit-card" key={unit.id}>
-                <div className="ind3-unit-media ind3-unit-media--std">
-                  <Image
-                    src={unit.images[0].src}
-                    alt={unit.images[0].alt}
-                    fill
-                    sizes="(max-width: 768px) 100vw, 48vw"
-                  />
-                </div>
-                <div className="ind3-unit-meta">
-                  <span className="ind3-unit-cat">
-                    {unit.number} · {unit.division}
-                  </span>
-                  <h3>{unit.title}</h3>
-                  <p>{unit.location}</p>
-                  <Link href={unit.ctaHref}>{unit.ctaLabel} →</Link>
-                </div>
-              </article>
-            ))}
-          </div>
-
-        </div>
-      </section>
-
-      {/* 5. Operational Excellence & Quality Control */}
-      <OperationalExcellence />
-
-      {/* 6. Closing Enquiry Split (index-3 bottom contact block) */}
-      <section className="ind3-enquiry-section" aria-label="Manufacturing enquiry">
-        <div className="ind3-shell ind3-enquiry-grid">
-          <div className="ind3-enquiry-card">
-            <h2>Discuss your manufacturing requirement</h2>
-            <p>
-              Connect with our engineering and production teams to review plant capabilities,
-              tooling readiness and capacity schedules.
-            </p>
-          </div>
-
-          <div className="ind3-enquiry-links">
-            <div className="ind3-enquiry-row">
-              <div>
-                <strong>Facility Visit &amp; RFQs</strong>
-                <span>Schedule a plant walkthrough or submit technical drawings</span>
-              </div>
-              <Link className="ind3-dark-btn" href="/contact">
-                Contact Our Team
-              </Link>
-            </div>
-            <div className="ind3-enquiry-row">
-              <div>
-                <strong>Clientele &amp; Sectors</strong>
-                <span>Explore OEM and enterprise partnerships across India</span>
-              </div>
-              <Link className="ind3-dark-btn" href="/clients">
-                View Clients
-              </Link>
-            </div>
-            <div className="ind3-enquiry-row">
-              <div>
-                <strong>Our Journey Since 1966</strong>
-                <span>Trace Prem Industries&apos; expansion across four units</span>
-              </div>
-              <Link className="ind3-dark-btn" href="/about/our-journey">
-                Our Journey
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-    </article>
-  );
+    <section className="pc-shell pc-section pc-conclusion"><h2>Explore our manufacturing locations.</h2><div><p>View our facilities and location information, or explore the research, design and testing capabilities that support our production operations.</p><Link className="pc-button" href="/locations">Manufacturing locations <ConsistencyArrow diagonal /></Link>{" "}<Link className="pc-text-link" href="/research-and-development">Research &amp; development <ConsistencyArrow /></Link></div></section>
+  </article>;
 }
