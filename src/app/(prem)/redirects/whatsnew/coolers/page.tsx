@@ -33,7 +33,6 @@ export const metadata: Metadata = {
 export default function CoolersRedirectPage() {
   return (
     <>
-      <p className="product-seo-intro">Prem Industries India Limited is expanding into the cooler and OEM segment as Injection Moulded Cooler Components Manufacturer and OEM air cooler manufacturer in India. We serve as plastic cooler body manufacturer partners offering custom injection moulding for air coolers programs. Our injection moulding manufacturer in Ghaziabad and plastic moulding company in Delhi NCR capabilities support complete cooler program development for appliance brands and OEM buyers needing injection-moulded cooler components.</p>
       <CoolersProductPage />
     </>
   );

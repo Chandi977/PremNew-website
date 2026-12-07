@@ -295,7 +295,7 @@
 .ind-strip-ribbon {
   width: 100%;
   padding: 16px 8px 24px;
-  background: #ad3110;
+  background: #d4141a;
   text-align: center;
   color: #ffffff;
   clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 12px), 0 100%);
@@ -483,7 +483,7 @@
   width: 52px;
   height: 2px;
   margin: 22px 0 24px;
-  background: #ad3110;
+  background: #d4141a;
 }
 
 .ind-sticky-intro p {
@@ -506,7 +506,7 @@
   align-items: center;
   justify-content: center;
   padding: 13px 28px;
-  background: #ad3110;
+  background: #d4141a;
   color: var(--ind-white);
   font-family: "Rubik", Arial, sans-serif;
   font-size: 0.875rem;
@@ -774,7 +774,7 @@
   left: 0;
   width: 50px;
   height: 2px;
-  background: #ad3110;
+  background: #d4141a;
   content: "";
 }
 
@@ -784,7 +784,7 @@
   font-size: 0.94rem;
   font-weight: 500;
   text-decoration: underline;
-  text-decoration-color: #ad3110;
+  text-decoration-color: #d4141a;
   text-underline-offset: 5px;
 }
 
@@ -823,7 +823,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  background: #b33f12;
+  background: #d4141a;
   color: var(--ind-white);
   clip-path: polygon(0 0, 100% 0, 100% calc(100% - 14px), 0 100%);
 }
@@ -894,7 +894,7 @@
 }
 
 .ind-dark-btn:hover {
-  background: #b33f12;
+  background: #d4141a;
   color: var(--ind-white);
 }
 

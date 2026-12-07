@@ -292,14 +292,6 @@ export function defaultKeywordsFor(route: string): string[] {
       "processed steel products",
       "industrial products manufacturer India",
     ],
-    "/services": [
-      "manufacturing services India",
-      "packaging solutions India",
-      "OEM manufacturing services",
-      "contract manufacturing services",
-      "press shop services India",
-      "coil slitting services India",
-    ],
     "/contact": [
       "Prem Industries contact number",
       "manufacturing enquiries India",
@@ -482,26 +474,6 @@ export function defaultKeywordsFor(route: string): string[] {
       ...byRoute["/steel-trading"],
       "steel products India",
       "processed steel supplier",
-    ];
-  }
-
-  const servicesSubRoutes = [
-    "/services/flexible-film-engineering",
-    "/services/carton-design-and-prepress",
-    "/services/print-finishing-and-litho-lamination",
-    "/services/corrugated-structural-design-and-sampling",
-    "/services/mould-design-and-development",
-    "/services/secondary-operations",
-    "/services/quality-testing-and-validation",
-    "/services/oem-manufacturing",
-    "/services/press-shop-services",
-    "/services/coil-slitting",
-  ];
-  if (servicesSubRoutes.includes(route)) {
-    return [
-      ...byRoute["/services"],
-      "industrial services India",
-      "manufacturing process services",
     ];
   }
 

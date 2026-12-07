@@ -1334,10 +1334,10 @@ a:focus {
 	transition: all .3s ease;
 }
 .industify_fn_service_list .read_more a:hover:after{
-	border-right-color: #ad3110;
+	border-right-color: #d4141a;
 }
 .industify_fn_service_list .read_more a:hover{
-	background-color: #ad3110;
+	background-color: #d4141a;
 }
 @media(max-width: 768px){
 	.industify_fn_service_list .item{
@@ -5529,30 +5529,18 @@ blockquote{
 }
 .fn_cs_triple_blog_modern .time{
 	position: absolute;
-	z-index: 15;
-	padding: 20px 19px 25px 19px;
-	max-width: 100%;
-	width: 80px;
-	background-color: #d4141a;
-}
-.fn_cs_triple_blog_modern .time span:after{
-	position: absolute;
-	content: '';
 	top: 0px;
 	left: 0px;
-	bottom: 15px;
-	right: 0px;
+	z-index: 15;
+	padding: 12px 16px 14px;
+	width: auto;
+	min-width: 80px;
+	max-width: calc(100% - 24px);
 	background-color: #d4141a;
-	z-index: -1;
 }
+.fn_cs_triple_blog_modern .time span:after,
 .fn_cs_triple_blog_modern .time span:before{
-	position: absolute;
-	content: '';
-	left: 0px;
-	bottom: 0px;
-	border-top: 15px solid #d4141a;
-	border-right: 80px solid transparent;
-	z-index: -1;
+	display: none;
 }
 .fn_cs_triple_blog_modern .time h3{
 	margin: 0px;
@@ -5578,11 +5566,14 @@ blockquote{
 	margin: 0px;
 	padding: 0px;
 	color: #fff;
-	letter-spacing: 0px;
-	font-size: 12px;
-	line-height: 14px;
-	font-weight: 400;
+	letter-spacing: 0.04em;
+	font-size: 11px;
+	line-height: 1.45;
+	font-weight: 600;
 	text-transform: uppercase;
+	word-break: normal;
+	overflow-wrap: normal;
+	text-align: left;
 }
 .fn_cs_triple_blog_modern .title_holder{
 	width: 100%;
@@ -5645,7 +5636,7 @@ blockquote{
 	padding: 8px 25px;
 }
 .fn_cs_triple_blog_modern .t_footer a:hover{
-	background-color: #ad3110;
+	background-color: #d4141a;
 }
 .fn_cs_triple_blog_modern.fn_beta .beta_t_holder{
 	width: 100%;
@@ -6192,7 +6183,7 @@ blockquote{
 	float: left;
 	clear: both;
 	padding: 6px 13px 11px 13px;
-	background-color: #ad3110;
+	background-color: #d4141a;
 	text-align: center;
 	color: #fff;
 	position: relative;
@@ -6229,7 +6220,7 @@ blockquote{
 	left: 0px;
 	right: 0px;
 	height: 10px;
-	background-color: #ad3110;
+	background-color: #d4141a;
 	bottom: 100%;
 }
 .fn_cs_info_rating .r_header:after{
@@ -6253,7 +6244,7 @@ blockquote{
 	top: 100%;
 	left: 0px;
 	content: '';
-	border-top: 15px solid #ad3110;
+	border-top: 15px solid #d4141a;
 	border-right: 40px solid transparent;
 }
 .fn_cs_info_rating .r_footer:before{
@@ -6261,7 +6252,7 @@ blockquote{
 	top: 100%;
 	right: 0px;
 	content: '';
-	border-top: 15px solid #ad3110;
+	border-top: 15px solid #d4141a;
 	border-left: 40px solid transparent;
 }
 .fn_cs_info_rating .tagline_holder{
@@ -7049,7 +7040,7 @@ blockquote{
 	display: block;
 	content: '';
 	position: absolute;
-	border-right: 280px solid #ad3110;
+	border-right: 280px solid #d4141a;
 	border-top: 227px solid transparent;
 	bottom: 0px;
 	right: 0px;
@@ -7103,7 +7094,7 @@ blockquote{
 	text-decoration: none;
 }
 .fn_cs_support_block .link_block a:hover{
-	background-color: #ad3110;
+	background-color: #d4141a;
 }
 .fn_cs_support_block .tfree_block{
 	margin-left: 70px;
@@ -7241,7 +7232,7 @@ blockquote{
 .fn_cs_introduce .badge_holder{
 	width: 100%;
 	float: right;
-	border: 10px solid #ad3110;
+	border: 10px solid #d4141a;
 	padding: 16px 20px 10px 20px;
 	min-height: 240px;
 	max-width: 240px;
@@ -7275,7 +7266,7 @@ blockquote{
 	position: absolute;
 	width: 100px;
 	height: 2px;
-	background-color: #ad3110;
+	background-color: #d4141a;
 	margin-top: 14px;
 }
 .fn_cs_introduce .title_holder p{
@@ -7339,7 +7330,7 @@ blockquote{
 	z-index: 55;
 	left: 80px;
 	bottom: -20px;
-	background-color: #ad3110;
+	background-color: #d4141a;
 	border-radius: 100%;
 	cursor: pointer;
 }
@@ -7375,7 +7366,7 @@ blockquote{
     z-index: -1;
     pointer-events: none;
 	
-	border: 15px solid #ad3110;
+	border: 15px solid #d4141a;
 	
     border-radius: 100%;
 }
@@ -7444,7 +7435,7 @@ blockquote{
 	position: relative;
 	width: 100%;
 	height: 100px;
-	color: #ad3110;
+	color: #d4141a;
 }
 .fn_cs_services_classic .icon .fn__svg{
 	position: absolute;
@@ -7705,7 +7696,7 @@ blockquote{
 	margin-top: 11px;
 	width: 100px;
 	height: 2px;
-	background-color: #ad3110;
+	background-color: #d4141a;
 	content: '';
 	position: absolute;
 	left: 2px;
@@ -7754,14 +7745,14 @@ blockquote{
     height: 250px;
     top: 0px;
     left: 0px;
-    background-color: #ad3110;
+    background-color: #d4141a;
 }
 .fn_cs_principles .right_part .item:before{
 	content: '';
     position: absolute;
     left: 0px;
     top: 250px;
-    border-top: 20px solid #ad3110;
+    border-top: 20px solid #d4141a;
     border-left: 20px solid transparent;
 }
 .fn_cs_principles .right_part .title_holder:after{
@@ -7771,7 +7762,7 @@ blockquote{
     height: 20px;
     bottom: 100%;
     left: 0px;
-    background-color: #ad3110;
+    background-color: #d4141a;
 }
 .fn_cs_principles .right_part .title_holder:before{
 	content: '';
@@ -7779,7 +7770,7 @@ blockquote{
     left: 180px;
     bottom: 100%;
     border-top: 20px solid transparent;
-    border-left: 20px solid #ad3110;
+    border-left: 20px solid #d4141a;
 }
 .fn_cs_principles .right_part .title_holder{
 	width: 100%;
@@ -7802,7 +7793,7 @@ blockquote{
     font-size: 36px;
     font-weight: 400;
     color: #fff;
-    background-color: #ad3110;
+    background-color: #d4141a;
     text-align: center;
     border-radius: 2px;
 	font-family: 'Rubik';
@@ -7859,7 +7850,7 @@ blockquote{
 .fn_cs_project_sticky_modern .left_part_in{
 	width: 100%;
 	padding: 55px 50px 60px 50px;
-	background-color: #ad3110;
+	background-color: #d4141a;
 }
 .fn_cs_project_sticky_modern .right_part{
 	width: 100%;
@@ -8184,7 +8175,7 @@ blockquote{
     background-color: #16161B;
 }
 .fn_cs_button a:hover{
-	background-color: #ad3110;
+	background-color: #d4141a;
 	color: #fff;
 }
 .fn_cs_button.full a{
@@ -8193,7 +8184,7 @@ blockquote{
 	background-color: #45a2df;
 }
 .fn_cs_button.full a:hover{
-	background-color: #ad3110;
+	background-color: #d4141a;
 }
 /*------------------------------------------------------------------*/
 /*	Shortcode #24 Sixfold Gallery
@@ -9105,14 +9096,14 @@ blockquote{
 	margin-bottom: 0;
 }
 .empty_notice{
-	color: #ad3110;
+	color: #d4141a;
 	margin-bottom: 7px;
 	display: none;
 	text-align: left;
 	font-weight: 500;
 }
 .error{
-	color: #ad3110;
+	color: #d4141a;
 	text-align: left;
 	font-weight: 500;
 }

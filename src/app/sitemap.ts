@@ -31,7 +31,6 @@ const industifyRoutes = [
   "/press-shop",
   "/privacy-policy",
   "/products",
-  "/services",
   "/shearing-machine",
   "/sheet-metal-fabrication",
   "/slitting-machine",

@@ -120,14 +120,9 @@
     ],
     "capabilities": [
       { "label": "Infrastructure", "href": "/infrastructure" },
+      { "label": "Manufacturing & Technology", "href": "/machinery" },
       { "label": "Research & Development", "href": "/research-and-development" },
-      { "label": "Quality & Compliance", "href": "/quality" },
-      { "label": "Packaging & Printing", "href": "/services/corrugated-structural-design-and-sampling" },
-      { "label": "Injection Moulding Services", "href": "/injection-molding/custom-injection-moulding" },
-      { "label": "Sheet Metal Fabrication", "href": "/sheet-metal-components/sheet-metal-fabrication" },
-      { "label": "Press Shop Services", "href": "/services/press-shop-services" },
-      { "label": "Coil Slitting, CTL & Shearing", "href": "/services/coil-slitting" },
-      { "label": "OEM & ODM Solutions", "href": "/services/oem-manufacturing" }
+      { "label": "Quality & Compliance", "href": "/quality" }
     ],
     "industries": [
       { "label": "Consumer Durables & Appliances", "href": "/industries" },

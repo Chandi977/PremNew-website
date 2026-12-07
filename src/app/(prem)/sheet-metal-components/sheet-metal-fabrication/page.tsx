@@ -56,24 +56,12 @@ export default function SheetMetalFabricationPage() {
           href: "/sheet-metal-components",
         },
         {
-          label: "Press Shop Services",
-          href: "/services/press-shop-services",
-        },
-        {
-          label: "Coil Slitting",
-          href: "/services/coil-slitting",
+          label: "Machinery & Technology",
+          href: "/machinery",
         },
         {
           label: "Custom Injection Moulding",
           href: "/injection-molding/custom-injection-moulding",
-        },
-        {
-          label: "Mould Design & Engineering",
-          href: "/services/mould-design-and-development",
-        },
-        {
-          label: "Secondary Operations",
-          href: "/services/secondary-operations",
         },
       ]}
     />

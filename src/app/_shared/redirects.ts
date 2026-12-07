@@ -44,6 +44,17 @@ export const legacyRedirects: Record<string, string> = {
   "/research-development": "/research-and-development",
   "/research%20development": "/research-and-development",
 
+  // Removed capability and service pages consolidated into retained pages
+  "/services/flexible-film-engineering": "/infrastructure",
+  "/services/carton-design-and-prepress": "/infrastructure",
+  "/services/print-finishing-and-litho-lamination": "/infrastructure",
+  "/services/corrugated-structural-design-and-sampling": "/infrastructure",
+  "/services/mould-design-and-development": "/machinery",
+  "/services/secondary-operations": "/machinery",
+  "/services/oem-manufacturing": "/machinery",
+  "/services/press-shop-services": "/machinery",
+  "/services/coil-slitting": "/machinery",
+
   // Original template filenames
   "/index.html": "/",
   "/index-1.html": "/about",
@@ -97,4 +108,13 @@ export const spacedRedirects: Array<[string, string]> = [
 // Destinations that must never be listed as indexable sitemap entries.
 export const redirectedDestinations = [
   "/research-and-development",
+  "/services/flexible-film-engineering",
+  "/services/carton-design-and-prepress",
+  "/services/print-finishing-and-litho-lamination",
+  "/services/corrugated-structural-design-and-sampling",
+  "/services/mould-design-and-development",
+  "/services/secondary-operations",
+  "/services/oem-manufacturing",
+  "/services/press-shop-services",
+  "/services/coil-slitting",
 ] as const;

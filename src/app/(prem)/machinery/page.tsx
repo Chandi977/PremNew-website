@@ -17,7 +17,7 @@ export default function MachineryPage() {
         description={page.lede}
         breadcrumbs={[
           { label: "Home", href: "/" },
-          { label: "Machinery & Equipment", href: "/machinery" },
+          { label: "Manufacturing & Technology", href: "/machinery" },
         ]}
         image={page.heroImage}
       />

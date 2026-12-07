@@ -496,7 +496,7 @@
   align-items: center;
   justify-content: center;
   padding-bottom: 10px;
-  background: #ad3110;
+  background: #d4141a;
   color: #ffffff;
   font-size: 14px;
   clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 12px), 0 100%);

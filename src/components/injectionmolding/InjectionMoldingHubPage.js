@@ -7,7 +7,6 @@ import FabricationProcessSection from "@/components/injectionmolding/fabrication
 import IndustrySegmentsSection from "@/components/injectionmolding/segments";
 import QualityChecklistSection from "@/components/injectionmolding/quality";
 import ServicesSection from "@/components/injectionmolding/services";
-import CertificationsSection from "@/components/injectionmolding/certifications";
 import InjectionCtaSection from "@/components/injectionmolding/cta";
 import InjectionAdvantages from "@/components/injectionmolding/advantages";
 import InjectionContactSection from "@/components/injectionmolding/contact";
@@ -65,10 +64,6 @@ export default function InjectionMoldingHubPage() {
         </SectionReveal>
         <SectionReveal>
           <AboutSection />
-        </SectionReveal>
-        <div className="pt-5" />
-        <SectionReveal>
-          <CertificationsSection bgColor="#14264f" />
         </SectionReveal>
         <SectionReveal>
           <InjectionCtaSection />

@@ -581,7 +581,7 @@
 .career-feature-ribbon {
   width: 100%;
   padding: 14px 8px 22px;
-  background: #ad3110;
+  background: #d4141a;
   text-align: center;
   color: #ffffff;
   clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 12px), 0 100%);

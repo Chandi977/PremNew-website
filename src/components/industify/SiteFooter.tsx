@@ -309,10 +309,9 @@ export function IndustifyFooter() {
               heading="Capabilities"
               links={[
                 { label: "Infrastructure", href: "/infrastructure" },
+                { label: "Manufacturing & Technology", href: "/machinery" },
                 { label: "Research & Development", href: "/research-and-development" },
                 { label: "Quality & Compliance", href: "/quality" },
-                { label: "Manufacturing Services", href: "/products" },
-                { label: "OEM & ODM Solutions", href: "/services/oem-manufacturing" },
               ]}
             />
             <ResponsiveNavGroup

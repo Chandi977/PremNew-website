@@ -74,20 +74,8 @@ export default function MaterialHandlingLogisticsPage() {
           href: "/injection-molding/consumer-durable-components",
         },
         {
-          label: "Mould Design & Engineering",
-          href: "/services/mould-design-and-development",
-        },
-        {
-          label: "Secondary Operations",
-          href: "/services/secondary-operations",
-        },
-        {
-          label: "Quality Assurance",
-          href: "/services/quality-testing-and-validation",
-        },
-        {
-          label: "OEM / ODM Programs",
-          href: "/services/oem-manufacturing",
+          label: "Machinery & Technology",
+          href: "/machinery",
         },
       ]}
     />
