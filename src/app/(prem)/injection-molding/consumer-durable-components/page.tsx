@@ -1,27 +1,46 @@
 import type { Metadata } from "next";
 
 import { ProductDetailView } from "@/components/products/ProductDetailPage";
-import { infoPageMetadata } from "@/lib/info-pages";
+import { infoPageMetadata } from "@/app/_shared/info-pages";
+import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 export const metadata: Metadata = infoPageMetadata(
   "/injection-molding/consumer-durable-components",
 );
 
+const route = "/injection-molding/consumer-durable-components";
+
 export default function ConsumerDurableComponentsPage() {
   return (
-    <ProductDetailView
-      title="Consumer Durable Components"
-      image="/Products/Navbar/Industrial Plastic Components Display.png"
-      imageAlt="Consumer durable components at Prem Industries India Limited"
-      breadcrumbs={[
-        { label: "Home", href: "/" },
-        { label: "Businesses", href: "/products" },
-        { label: "Injection Moulding", href: "/injection-molding" },
-        {
-          label: "Consumer Durable Components",
-          href: "/injection-molding/consumer-durable-components",
-        },
-      ]}
+    <>
+      <SeoPageScripts
+        route={route}
+        title="Consumer Durable Components | Prem Industries"
+        description="Plastic components for home appliances, consumer electronics and durable goods through injection moulding and OEM/ODM programs."
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "Businesses", href: "/products" },
+          { label: "Injection Moulding", href: "/injection-molding" },
+          {
+            label: "Consumer Durable Components",
+            href: "/injection-molding/consumer-durable-components",
+          },
+        ]}
+        image="/Products/Navbar/Industrial Plastic Components Display.png"
+      />
+      <ProductDetailView
+        title="Consumer Durable Components"
+        image="/Products/Navbar/Industrial Plastic Components Display.png"
+        imageAlt="Consumer durable components at Prem Industries India Limited"
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "Businesses", href: "/products" },
+          { label: "Injection Moulding", href: "/injection-molding" },
+          {
+            label: "Consumer Durable Components",
+            href: "/injection-molding/consumer-durable-components",
+          },
+        ]}
       paragraphs={[
         "Injection moulded components for consumer durables including home appliances, electronics and durable goods. Products include appliance housings, pallets, bins, totes and custom components.",
         "The machine range spans 160 to 3,000 tons, supporting everything from small precision parts to large appliance housings.",
@@ -66,5 +85,6 @@ export default function ConsumerDurableComponentsPage() {
         },
       ]}
     />
+    </>
   );
 }

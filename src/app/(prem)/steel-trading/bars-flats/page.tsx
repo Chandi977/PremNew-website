@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 
 import { ProductDetailView } from "@/components/products/ProductDetailPage";
-import { getInfoPage, infoPageMetadata } from "@/lib/info-pages";
+import { getInfoPage, infoPageMetadata } from "@/app/_shared/info-pages";
+import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 const route = "/steel-trading/bars-flats" as const;
 
@@ -10,17 +11,27 @@ export const metadata: Metadata = infoPageMetadata(route);
 export default function BarsFlatsPage() {
   const page = getInfoPage(route);
 
+  const breadcrumbItems = [
+    { label: "Home", href: "/" },
+    { label: "Businesses", href: "/products" },
+    { label: "Steel Trading", href: "/steel-trading" },
+    { label: page.title, href: route },
+  ];
+
   return (
-    <ProductDetailView
-      title={page.title}
-      image={page.heroImage}
-      imageAlt={page.heroImageAlt}
-      breadcrumbs={[
-        { label: "Home", href: "/" },
-        { label: "Businesses", href: "/products" },
-        { label: "Steel Trading", href: "/steel-trading" },
-        { label: page.title, href: route },
-      ]}
+    <>
+      <SeoPageScripts
+        route={route}
+        title={page.title}
+        description={page.lede}
+        breadcrumbs={breadcrumbItems}
+        image={page.heroImage}
+      />
+      <ProductDetailView
+        title={page.title}
+        image={page.heroImage}
+        imageAlt={page.heroImageAlt}
+        breadcrumbs={breadcrumbItems}
       paragraphs={[
         page.lede,
         ...page.sections
@@ -66,5 +77,6 @@ export default function BarsFlatsPage() {
         },
       ]}
     />
+    </>
   );
 }

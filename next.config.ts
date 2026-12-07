@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 
-import { legacyRedirects, spacedRedirects } from "./src/lib/redirects";
+import { legacyRedirects, spacedRedirects } from "./src/app/_shared/redirects";
 
 const nextConfig: NextConfig = {
   async redirects() {

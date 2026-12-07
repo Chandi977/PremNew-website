@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import type { NavLink } from "@/lib/navigation";
+import type { NavLink } from "@/app/_shared/navigation";
 
 type NavAnchorProps = {
   item: NavLink;

@@ -1,7 +1,7 @@
 // What's New alias pages: metadata and destination routes for the legacy
 // announcement URLs.
 
-import { pdfCopy } from "@/lib/pdf-copy";
+import { pdfCopy } from "@/app/_shared/pdf-copy";
 
 const coolersDescription =
   pdfCopy.trading.split(". ").at(-1) ?? pdfCopy.trading;

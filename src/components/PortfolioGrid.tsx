@@ -3,8 +3,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import type { Project } from "@/lib/data";
-import { projectCategories } from "@/lib/data";
+import type { Project } from "@/app/_shared/data";
+import { projectCategories } from "@/app/_shared/data";
 
 const filterMap: Record<string, string> = {
   "All Projects": "*",

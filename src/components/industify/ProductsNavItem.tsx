@@ -10,7 +10,7 @@ import type {
   RefCallback,
 } from "react";
 
-import type { NavGroup, NavItem, NavLink } from "@/lib/navigation";
+import type { NavGroup, NavItem, NavLink } from "@/app/_shared/navigation";
 
 import type { DropdownStateMode } from "./DesktopNavList";
 import { NavAnchor } from "./NavAnchor";

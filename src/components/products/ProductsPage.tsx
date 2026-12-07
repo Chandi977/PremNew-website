@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { AboutSectionReveal } from "@/components/about/AboutFirstFold";
-import catalog from "@/lib/content/product-catalog.json";
+import catalog from "@/app/_shared/content/product-catalog.json";
 
 import "./products-page.css";
 

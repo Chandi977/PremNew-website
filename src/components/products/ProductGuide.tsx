@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { AboutSectionReveal } from "@/components/about/AboutFirstFold";
-import type { ProductGuideContent, ProductGuideFormatItem } from "@/lib/product-guides";
+import type { ProductGuideContent, ProductGuideFormatItem } from "@/app/_shared/product-guides";
 
 import "./product-guide.css";
 

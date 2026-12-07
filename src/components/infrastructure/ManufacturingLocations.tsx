@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 
 import { manufacturingLocations } from "./data";
-import { mapsHref } from "@/lib/pages/locations";
+import { mapsHref } from "@/app/_shared/pages/locations";
 
 // Leaflet will be dynamically imported to avoid SSR issues
 let L: any = null;

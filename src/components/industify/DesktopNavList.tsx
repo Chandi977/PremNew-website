@@ -14,7 +14,7 @@ import {
   type PointerEvent as ReactPointerEvent,
 } from "react";
 
-import { industifyNav, type NavChild } from "@/lib/navigation";
+import { industifyNav, type NavChild } from "@/app/_shared/navigation";
 
 import { NavAnchor } from "./NavAnchor";
 import { ProductsNavItem } from "./ProductsNavItem";

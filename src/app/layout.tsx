@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 
-import { siteConfig } from "@/lib/site";
+import { organizationSchema, websiteSchema } from "@/app/_shared/seo";
+import { siteConfig } from "@/app/_shared/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -30,6 +31,19 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <link href={siteConfig.fonts.stylesheet} rel="stylesheet" />
+        {/* Site-wide Organization + WebSite schema for SEO + AEO */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(organizationSchema()),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(websiteSchema()),
+          }}
+        />
       </head>
       {/* Legacy pages ship a full-screen preloader that init.js removes on the
           window load event. That script can load after the event has already

@@ -11,7 +11,7 @@
 // Every internal route stays on this site and is rendered with next/link.
 // External routes are rendered as real anchors with safe new-tab attributes.
 
-import { infoPages } from "@/lib/info-pages";
+import { infoPages } from "@/app/_shared/info-pages";
 
 export type InternalNavLink = {
   kind?: "link";

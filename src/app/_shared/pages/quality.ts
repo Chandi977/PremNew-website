@@ -3,9 +3,9 @@
 
 import type { Metadata } from "next";
 
-import { infoPageMetadata, type InfoRoute } from "@/lib/info-pages";
-import { pdfCopy } from "@/lib/pdf-copy";
-import { siteConfig } from "@/lib/site";
+import { infoPageMetadata, type InfoRoute } from "@/app/_shared/info-pages";
+import { pdfCopy } from "@/app/_shared/pdf-copy";
+import { siteConfig } from "@/app/_shared/site";
 
 const priorityDescriptions: Record<string, string> = {
   "Stringent Quality Checks":

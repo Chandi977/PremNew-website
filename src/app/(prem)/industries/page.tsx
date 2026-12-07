@@ -1,7 +1,12 @@
+import type { Metadata } from "next";
+
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Rubik, Open_Sans } from "next/font/google";
+
+import { buildPageMetadata } from "@/app/_shared/seo";
+import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 import "@/styles/prem-unified.css";
 import "./industries.css";
@@ -18,6 +23,17 @@ const openSans = Open_Sans({
   weight: ["400", "500", "600", "700"],
   variable: "--font-ind-sans",
   display: "swap",
+});
+
+const route = "/industries" as const;
+
+export const metadata = buildPageMetadata({
+  route,
+  title: "Industries We Support | Prem Industries India Limited",
+  description:
+    "Prem Industries serves OEM, industrial and high-volume commercial buyers across six core markets. Each industry maps customer requirements to the relevant Prem business, manufacturing capability, and application across packaging, sheet metal, injection moulding and steel processing.",
+  image: "/sheetmetal/about.jpg",
+  imageAlt: "Prem Industries India Limited manufacturing facility",
 });
 
 const featuredIndustries = [
@@ -96,6 +112,13 @@ export default function IndustriesPage() {
     <article
       className={`pm-unified industries-page ${rubik.variable} ${openSans.variable}`}
     >
+      <SeoPageScripts
+        route={route}
+        title="Industries We Support | Prem Industries India Limited"
+        description="Prem Industries serves OEM, industrial and high-volume commercial buyers across six core markets. Each industry maps customer requirements to the relevant Prem business, manufacturing capability, and application across packaging, sheet metal, injection moulding and steel processing."
+        breadcrumbs={breadcrumbItems}
+        image="/sheetmetal/about.jpg"
+      />
       <nav aria-label="Breadcrumb" className="pm-unified-breadcrumb">
         <div className="pm-unified-shell">
           <ol>

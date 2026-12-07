@@ -1,7 +1,7 @@
 // Locations page: hero, footprint figures, unit imagery and section copy.
 
-import { pdfCopy } from "@/lib/pdf-copy";
-import { siteUiCopy } from "@/lib/site-ui-copy";
+import { pdfCopy } from "@/app/_shared/pdf-copy";
+import { siteUiCopy } from "@/app/_shared/site-ui-copy";
 
 const unitImages: Record<string, { src: string; alt: string }> = {
   "Unit 1 - Corporate Office": {

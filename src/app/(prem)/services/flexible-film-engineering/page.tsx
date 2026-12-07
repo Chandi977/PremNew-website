@@ -1,6 +1,7 @@
 
 import PdfInfoPage from "@/components/pages/PdfInfoPage";
-import { getInfoPage, infoPageMetadata } from "@/lib/info-pages";
+import { getInfoPage, infoPageMetadata } from "@/app/_shared/info-pages";
+import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 const route = "/services/flexible-film-engineering" as const;
 
@@ -11,6 +12,17 @@ export default function FlexibleFilmEngineeringPage() {
 
   return (
     <>
+      <SeoPageScripts
+        route={route}
+        title={page.title}
+        description={page.lede}
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "Services", href: "/services" },
+          { label: "Flexible Film Engineering", href: route },
+        ]}
+        image={page.heroImage}
+      />
       <PdfInfoPage
         title={page.title}
         lede={page.lede}

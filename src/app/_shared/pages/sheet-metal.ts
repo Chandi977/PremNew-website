@@ -3,9 +3,9 @@
 
 import type { Metadata } from "next";
 
-import { pdfCopy } from "@/lib/pdf-copy";
-import { siteConfig } from "@/lib/site";
-import { siteUiCopy } from "@/lib/site-ui-copy";
+import { pdfCopy } from "@/app/_shared/pdf-copy";
+import { siteConfig } from "@/app/_shared/site";
+import { siteUiCopy } from "@/app/_shared/site-ui-copy";
 
 const ui = siteUiCopy.sheetMetal;
 const sheetMetalDetail = pdfCopy.divisions[3].detail;

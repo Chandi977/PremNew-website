@@ -1,7 +1,7 @@
 // Infrastructure page: footprint figures, plant facts, shop-floor gallery and
 // the documented investment timeline.
 
-import { pdfCopy } from "@/lib/pdf-copy";
+import { pdfCopy } from "@/app/_shared/pdf-copy";
 
 export const infrastructurePageData = {
   hero: {

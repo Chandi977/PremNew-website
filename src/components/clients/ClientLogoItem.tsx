@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-import type { ClientItem } from "@/lib/clients-data";
+import type { ClientItem } from "@/app/_shared/clients-data";
 
 interface ClientLogoItemProps {
   client: ClientItem;

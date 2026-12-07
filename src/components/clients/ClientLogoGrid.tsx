@@ -2,7 +2,7 @@
 
 import { motion, useReducedMotion } from "framer-motion";
 
-import type { ClientItem } from "@/lib/clients-data";
+import type { ClientItem } from "@/app/_shared/clients-data";
 
 import { ClientLogoItem } from "./ClientLogoItem";
 

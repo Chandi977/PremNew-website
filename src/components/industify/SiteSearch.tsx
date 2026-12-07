@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { FormEvent, KeyboardEvent, useEffect, useId, useMemo, useRef, useState } from "react";
 
-import { siteSearchItems } from "@/lib/search";
+import { siteSearchItems } from "@/app/_shared/search";
 
 type SiteSearchProps = {
   variant: "desktop" | "mobile";

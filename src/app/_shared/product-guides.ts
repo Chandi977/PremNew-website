@@ -1,4 +1,4 @@
-import catalog from "@/lib/content/product-catalog.json";
+import catalog from "@/app/_shared/content/product-catalog.json";
 
 export interface ProductGuideFormatItem {
   name: string;

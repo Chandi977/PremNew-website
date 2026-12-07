@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { ArrowUp } from "lucide-react";
 
-import { siteUiCopy } from "@/lib/site-ui-copy";
+import { siteUiCopy } from "@/app/_shared/site-ui-copy";
 
 const ui = siteUiCopy.common;
 

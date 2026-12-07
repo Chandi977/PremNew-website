@@ -3,7 +3,7 @@
 import { usePathname } from "next/navigation";
 import { useEffect, useLayoutEffect, useState } from "react";
 
-import { siteConfig } from "@/lib/site";
+import { siteConfig } from "@/app/_shared/site";
 
 import { GlobalFirstFoldSync } from "./GlobalFirstFoldSync";
 import { GlobalTechnologySection } from "./GlobalTechnologySection";

@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { CapabilityHero } from "@/components/capabilities/CapabilityHero";
-import { qualityPageData } from "@/lib/pages/quality";
+import { qualityPageData } from "@/app/_shared/pages/quality";
 
 import { Rubik, Open_Sans } from "next/font/google";
 

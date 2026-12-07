@@ -1,69 +1,19 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { homePageData } from "@/lib/pages/home";
+import { homePageData } from "@/app/_shared/pages/home";
 
 import { ArrowRightIcon } from "./ArrowRightIcon";
-import { DeliveryModelSection } from "./DeliveryModelSection";
 import {
   HomeColumnReveal,
   HomeSubtitleReveal,
   HomeTitleReveal,
 } from "./ScrollMotion";
-import { WhatsNewSection } from "./WhatsNewSection";
 import "./home-sections.css";
 
-const { legacy, divisionCards, about } = homePageData;
-const {
-  principlesStartMarker,
-  principlesEndMarker,
-  removedStartMarker,
-  removedEndMarker,
-  deliveryStartMarker,
-  deliveryEndMarker,
-} = legacy;
+const { divisionCards, about } = homePageData;
 
-function splitHomeMarkup(homeMarkup: string) {
-  const principlesStartIndex = homeMarkup.indexOf(principlesStartMarker);
-  const principlesEndIndex = homeMarkup.indexOf(
-    principlesEndMarker,
-    principlesStartIndex,
-  );
-  const startIndex = homeMarkup.indexOf(removedStartMarker);
-  const endMarkerIndex = homeMarkup.indexOf(removedEndMarker, startIndex);
-
-  if (
-    principlesStartIndex === -1 ||
-    principlesEndIndex === -1 ||
-    startIndex === -1 ||
-    endMarkerIndex === -1
-  ) {
-    throw new Error("The home page legacy replacement markers were not found.");
-  }
-
-  const legacyBefore = homeMarkup.slice(0, principlesStartIndex);
-  const middleMarkup = homeMarkup.slice(
-    endMarkerIndex + removedEndMarker.length,
-  );
-  const deliveryStartIndex = middleMarkup.indexOf(deliveryStartMarker);
-  const deliveryEndIndex = middleMarkup.indexOf(
-    deliveryEndMarker,
-    deliveryStartIndex,
-  );
-
-  if (deliveryStartIndex === -1 || deliveryEndIndex === -1) {
-    throw new Error("The home page delivery model markers were not found.");
-  }
-
-  return {
-    legacyBefore,
-    legacyAfter: middleMarkup.slice(
-      deliveryEndIndex + deliveryEndMarker.length,
-    ),
-  };
-}
-
-function DivisionCardsSection() {
+export function DivisionCardsSection() {
   return (
     <div className="fn_cs_principles_modern pm-principles">
       <div className="container">
@@ -118,7 +68,7 @@ function DivisionCardsSection() {
   );
 }
 
-function AboutSection() {
+export function AboutSection() {
   return (
     <section
       id="about"
@@ -184,26 +134,5 @@ function AboutSection() {
         </div>
       </div>
     </section>
-  );
-}
-
-export function HomePageSections({ homeMarkup }: { homeMarkup: string }) {
-  const { legacyBefore, legacyAfter } = splitHomeMarkup(homeMarkup);
-
-  return (
-    <div className="industify-next-body" suppressHydrationWarning>
-      <div
-        className="pm-legacy-part"
-        dangerouslySetInnerHTML={{ __html: legacyBefore }}
-      />
-      <DivisionCardsSection />
-      <AboutSection />
-      <WhatsNewSection />
-      <DeliveryModelSection />
-      <div
-        className="pm-legacy-part"
-        dangerouslySetInnerHTML={{ __html: legacyAfter }}
-      />
-    </div>
   );
 }

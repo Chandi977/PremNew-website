@@ -14,8 +14,8 @@ import {
   MapPin,
 } from "lucide-react";
 
-import { pdfCopy } from "@/lib/pdf-copy";
-import { siteUiCopy } from "@/lib/site-ui-copy";
+import { pdfCopy } from "@/app/_shared/pdf-copy";
+import { siteUiCopy } from "@/app/_shared/site-ui-copy";
 
 import "./site-footer.css";
 

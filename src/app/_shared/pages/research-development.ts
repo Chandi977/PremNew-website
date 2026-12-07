@@ -2,7 +2,7 @@
 
 import type { Metadata } from "next";
 
-import { siteConfig } from "@/lib/site";
+import { siteConfig } from "@/app/_shared/site";
 
 export const researchDevelopmentPageData = {
   hero: {

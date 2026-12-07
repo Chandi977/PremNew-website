@@ -22,7 +22,7 @@ import {
   type NavChild,
   type NavItem,
   type NavLink,
-} from "@/lib/navigation";
+} from "@/app/_shared/navigation";
 import { NavAnchor } from "./NavAnchor";
 import { SiteSearch } from "./SiteSearch";
 

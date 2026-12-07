@@ -1,7 +1,8 @@
-import { siteConfig } from "@/lib/site";
+import { siteConfig } from "@/app/_shared/site";
 
-import { getInfoPage, infoPageMetadata } from "@/lib/info-pages";
+import { getInfoPage, infoPageMetadata } from "@/app/_shared/info-pages";
 import QualityPage from "@/components/quality/QualityPage";
+import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 const route = "/quality" as const;
 
@@ -22,9 +23,15 @@ export default function QualityPageRoute() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(page.navLabel) }}
+      <SeoPageScripts
+        route={route}
+        title={page.title}
+        description={page.lede}
+        breadcrumbs={breadcrumbItems.map((item) => ({
+          label: item.name,
+          href: toPathname(item.item),
+        }))}
+        image={page.heroImage}
       />
       <QualityPage
         title={page.title}

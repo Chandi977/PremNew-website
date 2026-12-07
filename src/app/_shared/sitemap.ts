@@ -1,6 +1,6 @@
 // Sitemap inputs and ranking rules. The route logic stays in app/sitemap.ts.
 
-import { infoPageRoutes } from "@/lib/info-pages";
+import { infoPageRoutes } from "@/app/_shared/info-pages";
 
 export const sitemapData = {
   excludedRoutes: ["/404-page"],

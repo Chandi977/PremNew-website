@@ -1,6 +1,6 @@
 // About page: legacy splice markers, company scale and mission overview.
 
-import { pdfCopy } from "@/lib/pdf-copy";
+import { pdfCopy } from "@/app/_shared/pdf-copy";
 
 export const aboutPageData = {
   legacy: {

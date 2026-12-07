@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 
 import { ProductDetailView } from "@/components/products/ProductDetailPage";
-import { getInfoPage, infoPageMetadata } from "@/lib/info-pages";
+import { getInfoPage, infoPageMetadata } from "@/app/_shared/info-pages";
+import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 const route = "/services/press-shop-services" as const;
 
@@ -10,18 +11,28 @@ export const metadata: Metadata = infoPageMetadata(route);
 export default function PressShopPage() {
   const page = getInfoPage(route);
 
+  const breadcrumbItems = [
+    { label: "Home", href: "/" },
+    { label: "Businesses", href: "/products" },
+    { label: "Sheet Metal", href: "/sheet-metal-components" },
+    { label: "Press Shop Services", href: route },
+  ];
+
   return (
-    <ProductDetailView
-      heroVariant="capability"
-      title={page.title}
-      image={page.heroImage}
-      imageAlt={page.heroImageAlt}
-      breadcrumbs={[
-        { label: "Home", href: "/" },
-        { label: "Businesses", href: "/products" },
-        { label: "Sheet Metal", href: "/sheet-metal-components" },
-        { label: "Press Shop Services", href: route },
-      ]}
+    <>
+      <SeoPageScripts
+        route={route}
+        title={page.title}
+        description={page.lede}
+        breadcrumbs={breadcrumbItems}
+        image={page.heroImage}
+      />
+      <ProductDetailView
+        heroVariant="capability"
+        title={page.title}
+        image={page.heroImage}
+        imageAlt={page.heroImageAlt}
+        breadcrumbs={breadcrumbItems}
       paragraphs={[
         page.lede,
         ...page.sections
@@ -67,5 +78,6 @@ export default function PressShopPage() {
         },
       ]}
     />
+    </>
   );
 }

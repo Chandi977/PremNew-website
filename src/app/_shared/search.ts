@@ -1,4 +1,4 @@
-import { industifyNav, type NavItem } from "@/lib/navigation";
+import { industifyNav, type NavItem } from "@/app/_shared/navigation";
 
 export type SiteSearchItem = {
   label: string;

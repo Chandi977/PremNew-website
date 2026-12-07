@@ -7,6 +7,8 @@ import {
   ConsistencyArrow,
   ConsistencyFigure,
 } from "@/components/prem-consistency/ConsistencyPrimitives";
+import SeoPageScripts from "@/components/common/SeoPageScripts";
+import { buildPageMetadata } from "@/app/_shared/seo";
 
 import "@/styles/prem-consistency-v2.css";
 import "./our-journey.css";
@@ -23,6 +25,17 @@ const openSans = Open_Sans({
   weight: ["400", "500", "600", "700"],
   variable: "--font-oj-sans",
   display: "swap",
+});
+
+const route = "/about/our-journey" as const;
+
+export const metadata = buildPageMetadata({
+  route,
+  title: "Our Journey | Prem Industries India Limited",
+  description:
+    "From packaging beginnings to diversified manufacturing, our journey has been shaped by innovation and investment. Prem Industries India Limited began in 1966 and has expanded across corrugated and rigid boxes, flexible pouches, mailer bags, labels, tapes, and precision-engineered steel fabrication.",
+  image: "/img/consistency-v2/journey-01-greater-noida-manufacturing-facility-from-company-catalogue.jpg",
+  imageAlt: "Greater Noida manufacturing facility from company catalogue",
 });
 
 const foundationMilestones = [
@@ -93,6 +106,17 @@ function Milestones({ items }: { items: Array<{ year: string; title: string; des
 export default function OurJourneyPage() {
   return (
     <article className={`prem-consistency-page our-journey-page ${rubik.variable} ${openSans.variable}`}>
+      <SeoPageScripts
+        route={route}
+        title="Our Journey | Prem Industries India Limited"
+        description="From packaging beginnings to diversified manufacturing, our journey has been shaped by innovation and investment. Prem Industries India Limited began in 1966 and has expanded across corrugated and rigid boxes, flexible pouches, mailer bags, labels, tapes, and precision-engineered steel fabrication."
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "About Us", href: "/about" },
+          { label: "Our Journey", href: "/about/our-journey" },
+        ]}
+        image="/img/consistency-v2/journey-01-greater-noida-manufacturing-facility-from-company-catalogue.jpg"
+      />
       <FirstFoldHero as="header" className="oj-hero-fold" defaultOffset={121}>
         <div className="oj-hero-header">
           <nav

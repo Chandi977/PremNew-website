@@ -4,7 +4,7 @@ import { Rubik, Open_Sans } from "next/font/google";
 
 import type { Metadata } from "next";
 
-import { CLIENTS_DATA, CLIENT_COUNT, PARTNERSHIP_HIGHLIGHTS, NETWORK_HIGHLIGHTS } from "@/lib/clients-data";
+import { CLIENTS_DATA, CLIENT_COUNT, PARTNERSHIP_HIGHLIGHTS, NETWORK_HIGHLIGHTS } from "@/app/_shared/clients-data";
 import {
   ClientsHero,
   PartnershipHighlights,
@@ -12,6 +12,7 @@ import {
   ClientNetworkSummary,
 } from "@/components/clients";
 import { AboutSectionReveal } from "@/components/about/AboutFirstFold";
+import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 import "./clients.css";
 
@@ -29,10 +30,20 @@ const openSans = Open_Sans({
   display: "swap",
 });
 
+const route = "/clients" as const;
+
 export const metadata: Metadata = {
   title: "Prem Industries Clients | Industrial Manufacturing Partners",
   description:
     "Prem Industries clients include B2B procurement teams, OEM programs and industrial buyers across packaging, sheet metal, injection moulding and steel processing. Our industrial manufacturing partners trust us for custom component manufacturing, contract manufacturing and scalable production support across Delhi NCR and North India.",
+  keywords: [
+    "Prem Industries clients",
+    "industrial manufacturing partners India",
+    "B2B procurement teams",
+    "OEM partners India",
+    "Prem Industries client network",
+    "manufacturing partners Delhi NCR",
+  ],
   alternates: { canonical: "/clients" },
   openGraph: {
     type: "website",
@@ -60,6 +71,13 @@ const breadcrumbItems = [
 export default function ClientsPage() {
   return (
     <div className={`clients-page ${rubik.variable} ${openSans.variable}`}>
+      <SeoPageScripts
+        route={route}
+        title="Prem Industries Clients | Industrial Manufacturing Partners"
+        description="Prem Industries clients include B2B procurement teams, OEM programs and industrial buyers across packaging, sheet metal, injection moulding and steel processing."
+        breadcrumbs={breadcrumbItems}
+        image="/clients/banner.jpg"
+      />
       <div className="site-shell-tight">
         <nav aria-label="Breadcrumb" className="clients-breadcrumb">
           <ol>

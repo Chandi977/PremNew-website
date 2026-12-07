@@ -11,10 +11,10 @@ import {
   type NavChild,
   type NavGroup,
   type NavLink,
-} from "@/lib/navigation";
-import { pdfCopy } from "@/lib/pdf-copy";
-import { siteSearchItems } from "@/lib/search";
-import { siteUiCopy } from "@/lib/site-ui-copy";
+} from "@/app/_shared/navigation";
+import { pdfCopy } from "@/app/_shared/pdf-copy";
+import { siteSearchItems } from "@/app/_shared/search";
+import { siteUiCopy } from "@/app/_shared/site-ui-copy";
 
 import "./site-header.css";
 

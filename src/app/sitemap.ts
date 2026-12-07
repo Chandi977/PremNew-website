@@ -1,9 +1,9 @@
 import type { MetadataRoute } from "next";
 
-import { redirectedDestinations } from "@/lib/redirects";
-import { siteConfig } from "@/lib/site";
-import { sitemapData } from "@/lib/sitemap";
-import catalog from "@/lib/content/product-catalog.json";
+import { redirectedDestinations } from "@/app/_shared/redirects";
+import { siteConfig } from "@/app/_shared/site";
+import { sitemapData } from "@/app/_shared/sitemap";
+import catalog from "@/app/_shared/content/product-catalog.json";
 
 const industifyRoutes = [
   "/",

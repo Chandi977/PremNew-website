@@ -1,5 +1,6 @@
 import PdfInfoPage from "@/components/pages/PdfInfoPage";
-import { getInfoPage, infoPageMetadata } from "@/lib/info-pages";
+import { getInfoPage, infoPageMetadata } from "@/app/_shared/info-pages";
+import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 const route = "/machinery" as const;
 
@@ -9,12 +10,24 @@ export default function MachineryPage() {
   const page = getInfoPage(route);
 
   return (
-    <PdfInfoPage
-      title={page.title}
-      lede={page.lede}
-      heroImage={page.heroImage}
-      heroImageAlt={page.heroImageAlt}
-      sections={page.sections}
-    />
+    <>
+      <SeoPageScripts
+        route={route}
+        title={page.title}
+        description={page.lede}
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "Machinery & Equipment", href: "/machinery" },
+        ]}
+        image={page.heroImage}
+      />
+      <PdfInfoPage
+        title={page.title}
+        lede={page.lede}
+        heroImage={page.heroImage}
+        heroImageAlt={page.heroImageAlt}
+        sections={page.sections}
+      />
+    </>
   );
 }

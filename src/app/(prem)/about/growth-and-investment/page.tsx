@@ -1,4 +1,4 @@
-import { infoPageMetadata } from "@/lib/info-pages";
+import { infoPageMetadata } from "@/app/_shared/info-pages";
 import InfoPage from "./info-page-client";
 import "./growth-and-investment.css";
 

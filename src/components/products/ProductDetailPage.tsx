@@ -3,13 +3,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { CapabilityHero } from "@/components/capabilities/CapabilityHero";
-import catalog from "@/lib/content/product-catalog.json";
-import { pdfCopy } from "@/lib/pdf-copy";
+import catalog from "@/app/_shared/content/product-catalog.json";
+import { pdfCopy } from "@/app/_shared/pdf-copy";
 import {
   buildProductGuideFromProps,
   productGuides,
   type ProductGuideContent,
-} from "@/lib/product-guides";
+} from "@/app/_shared/product-guides";
 
 import { ProductMotionObserver } from "./ProductMotionObserver";
 import { ProductGuide } from "./ProductGuide";

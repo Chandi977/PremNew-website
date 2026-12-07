@@ -4,7 +4,7 @@ import Link from "next/link";
 import {
   infrastructureFootprintIntro,
   infrastructurePageData,
-} from "@/lib/pages/infrastructure";
+} from "@/app/_shared/pages/infrastructure";
 
 import "./infrastructure-page.css";
 

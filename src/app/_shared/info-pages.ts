@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 
-import { pdfCopy } from "@/lib/pdf-copy";
-import { siteConfig } from "@/lib/site";
-import { siteUiCopy } from "@/lib/site-ui-copy";
+import { pdfCopy } from "@/app/_shared/pdf-copy";
+import { siteConfig } from "@/app/_shared/site";
+import { siteUiCopy } from "@/app/_shared/site-ui-copy";
+import { defaultKeywordsFor } from "@/app/_shared/seo";
 
 export type InfoGridItem = { label: string };
 export type InfoListItem = { label: string; detail?: string };
@@ -1131,7 +1132,7 @@ export function infoPageMetadata(route: InfoRoute): Metadata {
     metadataBase: new URL(siteConfig.url),
     title,
     description,
-    keywords: page.keywords,
+    keywords: page.keywords ?? defaultKeywordsFor(route),
     alternates: { canonical: route },
     openGraph: {
       type: "website",

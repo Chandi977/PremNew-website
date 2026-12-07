@@ -2,7 +2,8 @@
 import Link from "next/link";
 
 import PdfInfoPage from "@/components/pages/PdfInfoPage";
-import { getInfoPage, infoPageMetadata } from "@/lib/info-pages";
+import { getInfoPage, infoPageMetadata } from "@/app/_shared/info-pages";
+import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 const route = "/future-roadmap" as const;
 
@@ -19,6 +20,13 @@ export default function FutureRoadmapPage() {
 
   return (
     <>
+      <SeoPageScripts
+        route={route}
+        title={page.title}
+        description={page.lede}
+        breadcrumbs={breadcrumbItems}
+        image={page.heroImage}
+      />
       <nav aria-label="Breadcrumb" className="future-roadmap-breadcrumb">
         <ol>
           {breadcrumbItems.map((crumb, index) => {

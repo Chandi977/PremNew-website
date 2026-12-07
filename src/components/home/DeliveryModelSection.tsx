@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-import { homePageData } from "@/lib/pages/home";
+import { homePageData } from "@/app/_shared/pages/home";
 
 import {
   HomeColumnReveal,

@@ -1,4 +1,4 @@
-import pdf from "@/lib/content/prem-pdf-content.json";
+import pdf from "@/app/_shared/content/prem-pdf-content.json";
 
 // Runtime-facing view of the canonical PDF extract. Generation scripts read the
 // JSON directly; UI components import these values so marketing copy stays in

@@ -1,7 +1,7 @@
 // Home page content: What's New, division cards, about snapshot and delivery model.
 
-import { pdfCopy } from "@/lib/pdf-copy";
-import { siteUiCopy } from "@/lib/site-ui-copy";
+import { pdfCopy } from "@/app/_shared/pdf-copy";
+import { siteUiCopy } from "@/app/_shared/site-ui-copy";
 
 export type NewsCategoryId =
   | "all"

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
 import { BusinessDetailPage } from "@/components/products/BusinessDetailPage";
-import { getInfoPage, infoPageMetadata } from "@/lib/info-pages";
-import { pdfCopy } from "@/lib/pdf-copy";
+import { getInfoPage, infoPageMetadata } from "@/app/_shared/info-pages";
+import { pdfCopy } from "@/app/_shared/pdf-copy";
 
 export const metadata: Metadata = infoPageMetadata("/steel-trading");
 

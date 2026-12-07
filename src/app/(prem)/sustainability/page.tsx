@@ -1,7 +1,8 @@
 import { Rubik, Open_Sans } from "next/font/google";
 
 import { SustainabilityView } from "@/components/sustainability/SustainabilityPage";
-import { getInfoPage, infoPageMetadata } from "@/lib/info-pages";
+import { getInfoPage, infoPageMetadata } from "@/app/_shared/info-pages";
+import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 const rubik = Rubik({
   subsets: ["latin"],
@@ -26,6 +27,16 @@ export default function SustainabilityPage() {
 
   return (
     <div className={`${rubik.variable} ${openSans.variable}`}>
+      <SeoPageScripts
+        route={route}
+        title={page.title}
+        description={page.lede}
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "Sustainability", href: "/sustainability" },
+        ]}
+        image={page.heroImage}
+      />
       <SustainabilityView
         title={page.title}
         lede={page.lede}
