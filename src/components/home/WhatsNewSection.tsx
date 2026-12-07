@@ -32,7 +32,6 @@ function FeaturedNewsCard({ item }: { item: NewsItem }) {
               src={item.image}
               alt={item.imageAlt}
               fill
-              priority
               sizes="(max-width: 980px) 100vw, 28vw"
               className="pm-news-image"
             />

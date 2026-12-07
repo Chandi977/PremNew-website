@@ -10,11 +10,20 @@ export const metadata: Metadata = {
   description:
     "Prem Industries is an industrial manufacturing company in India, delivering integrated manufacturing solutions across packaging, sheet metal, injection moulding, steel processing and OEM contract manufacturing. A diversified manufacturing company serving B2B procurement teams, OEMs and industrial buyers with precision components, scalable production and engineering support.",
   keywords: [
-    "industrial manufacturing company in India",
-    "packaging manufacturer India",
+    "Industrial Manufacturing Company in India",
+    "OEM Manufacturing Company in India",
+    "OEM Plastic Components Manufacturer India",
+    "Custom Packaging Manufacturer in India",
+    "Corrugated Box Manufacturer in India",
+    "Industrial Solutions Provider India",
+    "Manufacturing Partner for OEMs in India",
+    "Packaging manufacturer in Ghaziabad",
+    "OEM manufacturing company in Delhi NCR",
+    "Packaging Manufacturer India",
+    "ODM manufacturers in India",
+    "Leading ODM manufacturer company in India",
     "sheet metal components India",
     "injection moulding manufacturer India",
-    "OEM manufacturing company India",
     "contract manufacturing services India",
     "steel processing company India",
     "Prem Industries India Limited",
@@ -23,13 +32,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Industrial Manufacturing Company in India | Prem Industries",
     description:
-      "Prem Industries is an industrial manufacturing company in India, delivering integrated manufacturing solutions across packaging, sheet metal, injection moulding, steel processing and OEM contract manufacturing.",
+      "Prem Industries is an industrial manufacturing company in India and an OEM manufacturing company in India, delivering integrated manufacturing solutions across packaging, sheet metal, injection moulding, steel processing and OEM contract manufacturing. A diversified manufacturing company serving B2B procurement teams, OEMs and industrial buyers with precision components, scalable production and engineering support.",
     url: "/",
   },
   twitter: {
     title: "Industrial Manufacturing Company in India | Prem Industries",
     description:
-      "Prem Industries is an industrial manufacturing company in India, delivering integrated manufacturing solutions across packaging, sheet metal, injection moulding, steel processing and OEM contract manufacturing.",
+      "Prem Industries is an industrial manufacturing company in India and an OEM manufacturing company in India, delivering integrated manufacturing solutions across packaging, sheet metal, injection moulding, steel processing and OEM contract manufacturing.",
   },
 };
 
@@ -39,7 +48,7 @@ export default function Home() {
       <SeoPageScripts
         route="/"
         title="Industrial Manufacturing Company in India | Prem Industries"
-        description="Prem Industries is an industrial manufacturing company in India, delivering integrated manufacturing solutions across packaging, sheet metal, injection moulding, steel processing and OEM contract manufacturing."
+        description="Prem Industries is an industrial manufacturing company in India and an OEM manufacturing company in India, delivering integrated manufacturing solutions across packaging, sheet metal, injection moulding, steel processing and OEM contract manufacturing."
         breadcrumbs={[{ label: "Home", href: "/" }]}
         image="/home/PremHero.mp4"
       />
@@ -68,9 +77,14 @@ export default function Home() {
                         <div className="in">
                           <p><span>Established 1966</span></p>
                           <h1 className="hero-heading"><span>Prem Industries</span></h1>
-                          <div className="desc"><span>Packaging, sheet metal and injection molding for industrial supply chains.</span></div>
+                          <div className="desc"><span>An industrial manufacturing company in India delivering packaging, sheet metal and injection molding for industrial supply chains.</span></div>
                         </div>
                       </div>
+                    </div>
+                    <div className="pm-mobile-hero-copy">
+                      <p>Established 1966</p>
+                      <h1>Prem Industries</h1>
+                      <div>An industrial manufacturing company in India delivering packaging, sheet metal and injection molding for industrial supply chains.</div>
                     </div>
                   </div>
                 </div>
@@ -83,9 +97,14 @@ export default function Home() {
                         <div className="in">
                           <p><span>Packaging</span></p>
                           <h2 className="hero-heading"><span>Prem Packaging</span></h2>
-                          <div className="desc"><span>Custom packaging for FMCG, retail, D2C and industrial programs.</span></div>
+                          <div className="desc"><span>Custom packaging manufacturer in India serving FMCG, retail, D2C and industrial programs.</span></div>
                         </div>
                       </div>
+                    </div>
+                    <div className="pm-mobile-hero-copy">
+                      <p>Packaging</p>
+                      <h2>Prem Packaging</h2>
+                      <div>Custom packaging manufacturer in India serving FMCG, retail, D2C and industrial programs.</div>
                     </div>
                   </div>
                 </div>
@@ -98,9 +117,14 @@ export default function Home() {
                         <div className="in">
                           <p><span>Fabrication</span></p>
                           <h2 className="hero-heading"><span>Sheet Metal</span></h2>
-                          <div className="desc"><span>Precision components for automotive, appliance and OEM supply chains.</span></div>
+                          <div className="desc"><span>OEM manufacturing company in India producing precision components for automotive, appliance and OEM supply chains.</span></div>
                         </div>
                       </div>
+                    </div>
+                    <div className="pm-mobile-hero-copy">
+                      <p>Fabrication</p>
+                      <h2>Sheet Metal</h2>
+                      <div>OEM manufacturing company in India producing precision components for automotive, appliance and OEM supply chains.</div>
                     </div>
                   </div>
                 </div>
@@ -113,9 +137,14 @@ export default function Home() {
                         <div className="in">
                           <p><span>Molding</span></p>
                           <h2 className="hero-heading"><span>Injection Molding</span></h2>
-                          <div className="desc"><span>High-volume plastic components with controlled tolerances.</span></div>
+                          <div className="desc"><span>Leading ODM manufacturer company in India offering high-volume plastic components with controlled tolerances.</span></div>
                         </div>
                       </div>
+                    </div>
+                    <div className="pm-mobile-hero-copy">
+                      <p>Molding</p>
+                      <h2>Injection Molding</h2>
+                      <div>Leading ODM manufacturer company in India offering high-volume plastic components with controlled tolerances.</div>
                     </div>
                   </div>
                 </div>
@@ -135,7 +164,7 @@ export default function Home() {
                 <div className="cta_holder">
                   <div className="title_holder">
                     <h3>Sustainability</h3>
-                    <p>We adapt our manufacturing workflows to application-specific requirements, whether the need is precision sheet metal parts, molded plastic components, or packaging aligned to commercial scale.</p>
+                    <p>As a packaging manufacturer in Ghaziabad and OEM manufacturing company in Delhi NCR, we adapt our manufacturing workflows to application-specific requirements — whether the need is precision sheet metal parts, molded plastic components, or packaging aligned to commercial scale.</p>
                   </div>
                   <div className="link_holder">
                     Corrugation - Offset Print - Rigid Boxes - Flexible Solutions - Labels & Tapes - Steel - Metal Components
@@ -158,7 +187,7 @@ export default function Home() {
                     <div className="content_holder">
                       <p></p>
                       <h3>Integrated Manufacturing Capability</h3>
-                      <h5>Process And Technology Discipline</h5>
+                      <h5>Industrial Solutions Provider India — Process And Technology Discipline</h5>
                     </div>
                   </div>
                 </div>
@@ -173,11 +202,11 @@ export default function Home() {
             <div className="fn_cs_project_sticky_full">
                <div className="inner">
                 <div className="left_part">
-                 <div className="fn_cs_sticky_section">
-                  <h3>Customer-Focused Product Execution</h3>
-                  <p>Event participation, industry coverage, and milestones — backed by official references.</p>
-                  <a href="/case-studies">NEXT STEP</a>
-                 </div>
+                  <div className="fn_cs_sticky_section">
+                   <h3>Customer-Focused Product Execution</h3>
+                   <p>Manufacturing Partner for OEMs in India — event participation, industry coverage, and milestones — backed by official references.</p>
+                   <a href="/case-studies">NEXT STEP</a>
+                  </div>
                 </div>
                 <div className="right_part">
                  <div className="fn_cs_sticky_section">

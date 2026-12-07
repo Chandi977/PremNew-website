@@ -15,7 +15,10 @@ const { divisionCards, about } = homePageData;
 
 export function DivisionCardsSection() {
   return (
-    <div className="fn_cs_principles_modern pm-principles">
+    <section
+      className="fn_cs_principles_modern pm-principles"
+      aria-label="Business divisions"
+    >
       <div className="container">
         <div className="inner">
           <div className="shape">
@@ -64,7 +67,7 @@ export function DivisionCardsSection() {
           </ul>
         </div>
       </div>
-    </div>
+    </section>
   );
 }
 
@@ -125,7 +128,6 @@ export function AboutSection() {
                 src={about.image.src}
                 alt={about.image.alt}
                 fill
-                loading="eager"
                 sizes="(max-width: 980px) 100vw, 55vw"
                 className="pm-about-image"
               />

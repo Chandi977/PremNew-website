@@ -18,10 +18,12 @@ export function HomeTitleReveal({ children }: { children: ReactNode }) {
   });
   const opacity = useTransform(scrollYProgress, [0, 1], [0, 1]);
 
-  if (reduced) return <>{children}</>;
-
   return (
-    <motion.div ref={ref} style={{ opacity, position: "relative" }}>
+    <motion.div
+      ref={ref}
+      className="pm-home-reveal pm-home-title-reveal"
+      style={reduced ? { position: "relative" } : { opacity, position: "relative" }}
+    >
       {children}
     </motion.div>
   );
@@ -38,15 +40,17 @@ export function HomeSubtitleReveal({
   className?: string;
 }) {
   const reduced = useReducedMotion();
-  if (reduced) return <div className={className}>{children}</div>;
-
   return (
     <motion.div
-      className={className}
-      initial={{ opacity: 0, y: 72 }}
-      whileInView={{ opacity: 1, y: 0 }}
+      className={["pm-home-reveal", "pm-home-subtitle-reveal", className]
+        .filter(Boolean)
+        .join(" ")}
+      initial={reduced ? false : { opacity: 0, y: 72 }}
+      whileInView={reduced ? undefined : { opacity: 1, y: 0 }}
       viewport={{ once: false, amount: 0.12 }}
-      transition={{ duration: 0.6, delay, ease: [0.22, 1, 0.36, 1] }}
+      transition={reduced
+        ? { duration: 0 }
+        : { duration: 0.6, delay, ease: [0.22, 1, 0.36, 1] }}
     >
       {children}
     </motion.div>
@@ -64,15 +68,17 @@ export function HomeColumnReveal({
   className?: string;
 }) {
   const reduced = useReducedMotion();
-  if (reduced) return <div className={className}>{children}</div>;
-
   return (
     <motion.div
-      className={className}
-      initial={{ opacity: 0, y: 110 }}
-      whileInView={{ opacity: 1, y: 0 }}
+      className={["pm-home-reveal", "pm-home-column-reveal", className]
+        .filter(Boolean)
+        .join(" ")}
+      initial={reduced ? false : { opacity: 0, y: 110 }}
+      whileInView={reduced ? undefined : { opacity: 1, y: 0 }}
       viewport={{ once: false, amount: 0.1 }}
-      transition={{ duration: 0.65, delay, ease: [0.22, 1, 0.36, 1] }}
+      transition={reduced
+        ? { duration: 0 }
+        : { duration: 0.65, delay, ease: [0.22, 1, 0.36, 1] }}
     >
       {children}
     </motion.div>
