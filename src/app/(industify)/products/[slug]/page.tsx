@@ -347,11 +347,24 @@ export default async function ProductDetail({ params }: Props) {
           ]}
           image="/img/service/single/9.jpg"
         />
+        <p className="product-seo-intro">As a packaging manufacturer India trust, Prem Industries provides packaging manufacturer solutions including corrugated boxes India products, flexible packaging India options, rigid boxes India designs, packaging tape manufacturer supplies, label manufacturer in India capabilities, retort pouch manufacturer products, food packaging manufacturer India offerings, luxury packaging manufacturer finishes, commercial printing solutions services, electronics packaging manufacture capabilities, FMCG packaging manufacturer expertise, healthcare packaging manufacturer compliance, and ecommerce packaging manufacturer support across Delhi NCR and North India.</p>
         <PackagingSolutionsPage />
       </>
     );
   }
   if (!product) return null;
+  const slugKeywords: Record<string, string> = {
+    "corrugated-boxes": "As a corrugated box manufacturer, Prem Industries delivers custom corrugated boxes and printed corrugated boxes across 3/5/7 ply configurations. Our corrugated packing service includes Corrugated Containers manufacturers-grade output with Eco-friendly Corrugated Containers options for sustainable packaging needs.",
+    "offset-printed-cartons-folding-cartons": "Prem Industries is an offset printed carton manufacturer and folding cartons manufacturer in India, producing printed cartons and custom folding cartons for FMCG, retail, food, and industrial applications.",
+    "flexible-laminates-pouches": "As a flexible packaging manufacturer in India, we produce printed flexible packaging including stand-up pouches, flat pouches, and custom-shaped bags with advanced barrier properties.",
+    "retort-packaging": "Prem Industries is a retort pouch manufacturer offering flexible retort packaging that withstands temperatures up to 121°C for ready-to-eat meals, soups, and sauces.",
+    "rigid-boxes": "We are a rigid box manufacturer in India specializing in luxury rigid packaging with specialty papers, embossing, foil stamping, and magnetic closures for premium unboxing experiences.",
+    "paper-mailer-bags": "As a paper mailer bag manufacturer, we produce eco friendly shipping bags, printed paper carry bags, and shopping carry bags for ecommerce packaging manufacturer needs across India.",
+    "2-ply-corrugated-mailer-bags": "Our 2 ply corrugated mailer bags are 100% recyclable ecommerce corrugated mailers designed as a sustainable alternative to polythene mailing bags.",
+    "packpro-tapes": "Prem Industries is a packaging tape manufacturer offering paper packaging tape, PackPro Carry Handle Tape, carry handle tape manufacturer solutions, peel and seal bags manufacturer products, void tape manufacturer options, and tamper evident tape manufacturer-grade security seals.",
+    "rollabel-labels": "As a label manufacturer in India, we supply chromo label manufacturer products, direct thermal labels, Labels with Multi-ups, and multi up label manufacturer capabilities for diverse labeling applications.",
+  };
+  const introText = slugKeywords[slug];
   return (
     <>
       <SeoPageScripts
@@ -370,6 +383,7 @@ export default async function ProductDetail({ params }: Props) {
           image: product.image,
         }}
       />
+      {introText && <p className="product-seo-intro">{introText}</p>}
       <ProductDetailPage slug={slug} />
     </>
   );

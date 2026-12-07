@@ -77,6 +77,7 @@ export default function PipesHollowSectionsPage() {
         },
       ]}
     />
+    <p className="product-seo-intro">We provide MS square pipe supplier, MS rectangular pipe supplier, and MS round pipe supplier products as hollow section trader Delhi NCR partners. Our steel hollow sections India range supports structural, mechanical, and fabrication programmes through structural pipe supplier and mechanical steel tube supplier capabilities.</p>
     </>
   );
 }

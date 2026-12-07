@@ -25,6 +25,7 @@ export default function SheetMetalPage() {
         ]}
         image="/sheetmetal/press-new.jpg"
       />
+      <p className="product-seo-intro">Prem Industries is a Sheet Metal Components Manufacturer in India and Precision Sheet Metal Components Manufacturer serving OEM, automotive, industrial, construction, appliance and electronics sectors. We are a Custom Sheet Metal Components Manufacturer and OEM Sheet Metal Components Manufacturer offering Pressed Sheet Metal Components Manufacturer capabilities. Our Sheet Metal Fabrication Delhi NCR services include Sheet metal parts manufacturer in Delhi NCR production with OEM sheet metal supplier in Delhi NCR partnerships. We supply Automotive Sheet Metal Components Manufacturer products, Appliance Sheet Metal Parts Manufacturer components, Sheet metal parts for consumer appliances solutions, Electronics Sheet Metal Enclosure Manufacturer housings, Sheet metal housing for electronics designs, Custom electronics enclosure manufacturer products, Construction Sheet Metal Components Manufacturer components, Industrial Sheet Metal Components Manufacturer parts, Heavy duty sheet metal components products, Custom industrial sheet metal parts fabrication, Industrial equipment sheet metal manufacturer solutions, and Precision Sheet Metal Components Manufacturer output for all industrial applications.</p>
       <HeroTwo />
       <SectionReveal>
         <AboutTwo />

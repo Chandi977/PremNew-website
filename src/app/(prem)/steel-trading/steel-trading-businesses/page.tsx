@@ -77,6 +77,7 @@ export default function SteelTradingBusinessesPage() {
         },
       ]}
     />
+    <p className="product-seo-intro">PH Steel is the dedicated steel trading business India entity for steel supply company operations. We serve as OEM steel supplier and steel trading Delhi NCR partners through PH Steel group entity channels, providing product specifications, grades, dimensions, standards, and enquiry information for steel manufacturing and trading programmes.</p>
     </>
   );
 }

@@ -211,6 +211,7 @@ export default function Page() {
             </div>
           </div>
     </div>
+    <p className="product-seo-intro">Prem Industries provides manufacturing services India solutions including packaging solutions India, OEM manufacturing services, contract manufacturing services, press shop services India, coil slitting services India, and industrial manufacturing services across Delhi NCR and North India. As a manufacturing services company India, we support B2B manufacturing services requirements with end-to-end production capabilities.</p>
     </>
   );
 }

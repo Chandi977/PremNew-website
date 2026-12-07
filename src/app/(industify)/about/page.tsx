@@ -318,22 +318,13 @@ export default function AboutPage() {
 
 
 
-            <div className="fn_cs_project_sticky">
-               <div className="container">
-                <div className="inner">
+            <div className="fn_cs_project_sticky_full">
+               <div className="inner">
                  <div className="left_part">
                   <div className="fn_cs_sticky_section">
-                       <h3>Trusted Industrial Partner<span>Quality Driven Systems</span></h3>
+                       <h3>Trusted Industrial Partner — Quality Driven Systems</h3>
                        <p>We have created an efficient ecosystem to stay compliant and deliver packaging solutions consistently to achieve customer satisfaction. We have cutting-edge equipment that complies with international standards and an internal setup for everything needed to make a range of packaging. We have labs and quality testing machines/equipment with experts operating them.</p>
-                       <a href="/case-studies">
-                        <span className="text">Focused On Execution</span>
-                        <span className="arrow">
-                         <img className="fn__svg" src="/svg/arrow-r.svg" alt="svg" />
-                        </span>
-                        <span className="arrow_hover">
-                        <img className="fn__svg" src="/svg/arrow-r.svg" alt="svg" />
-                        </span>
-                       </a>
+                       <a href="/case-studies">Focused On Execution</a>
                   </div>
                  </div>
                  <div className="right_part">
@@ -342,22 +333,22 @@ export default function AboutPage() {
                         <li>
                          <div className="item">
                           <div className="img_holder">
-                               <img src="/sheetmetal/fabrication-process.jpg" alt="" />
-                               <div className="abs_img" data-bg-img="/sheetmetal/fabrication-process.jpg" style={{ backgroundImage: "url('/sheetmetal/fabrication-process.jpg')" }}>
-                                 <a href="/case-studies/sheet-metal-automotive-bracket-line"></a>
-                               </div>
+                               <img src="/sheetmetal/fabrication-process.jpg" alt="OEM and industrial partnerships" />
+                               <div className="abs_img" data-bg-img="/sheetmetal/fabrication-process.jpg" style={{ backgroundImage: "url('/sheetmetal/fabrication-process.jpg')" }}></div>
+                               <a href="/case-studies/sheet-metal-automotive-bracket-line"></a>
                           </div>
                           <div className="title_holder">
                                <h3>
-                                 <a href="/case-studies/sheet-metal-automotive-bracket-line">We build long-term partnerships with OEMs, suppliers, and industrial clients by ensuring transparency, on-time delivery, and consistent engineering support.</a>
+                                 <a href="/case-studies/sheet-metal-automotive-bracket-line">OEM &amp; Industrial Partnerships</a>
                                </h3>
+                               <span className="desc">We build long-term partnerships with OEMs, suppliers, and industrial clients by ensuring transparency, on-time delivery, and consistent engineering support.</span>
                                <p>
-                              <a href="/case-studies/sheet-metal-automotive-bracket-line">
-                               <span className="text">Get In Touch</span>
-                                 <span className="arrow">
-                                  <img className="fn__svg" src="/svg/arrow-r.svg" alt="svg" />
-                                 </span>
-                                </a>
+                                 <a href="/case-studies/sheet-metal-automotive-bracket-line">
+                                   <span className="text">Get In Touch</span>
+                                   <span className="arrow">
+                                    <img className="fn__svg" src="/svg/arrow-r.svg" alt="svg" />
+                                   </span>
+                                 </a>
                                </p>
                           </div>
                          </div>
@@ -365,22 +356,22 @@ export default function AboutPage() {
                         <li>
                          <div className="item">
                           <div className="img_holder">
-                               <img src="/injectionmolding/machine.png" alt="" />
-                               <div className="abs_img" data-bg-img="/injectionmolding/machine.png" style={{ backgroundImage: "url('/injectionmolding/machine.png')" }}>
-                                 <a href="/case-studies/injection-molding-appliance-housing"></a>
-                               </div>
+                               <img src="/injectionmolding/machine.png" alt="Precision injection moulding" />
+                               <div className="abs_img" data-bg-img="/injectionmolding/machine.png" style={{ backgroundImage: "url('/injectionmolding/machine.png')" }}></div>
+                               <a href="/case-studies/injection-molding-appliance-housing"></a>
                           </div>
                           <div className="title_holder">
                                <h3>
-                                 <a href="/case-studies/injection-molding-appliance-housing">About Us</a>
+                                 <a href="/case-studies/injection-molding-appliance-housing">Precision Injection Moulding</a>
                                </h3>
+                               <span className="desc">High-precision manufacturing across injection moulding and sheet metal fabrication, backed by in-house tool-room support.</span>
                                <p>
-                              <a href="/case-studies/injection-molding-appliance-housing">
-                               <span className="text">About</span>
-                                 <span className="arrow">
-                                  <img className="fn__svg" src="/svg/arrow-r.svg" alt="svg" />
-                                 </span>
-                                </a>
+                                 <a href="/case-studies/injection-molding-appliance-housing">
+                                   <span className="text">View Case Study</span>
+                                   <span className="arrow">
+                                    <img className="fn__svg" src="/svg/arrow-r.svg" alt="svg" />
+                                   </span>
+                                 </a>
                                </p>
                           </div>
                          </div>
@@ -388,22 +379,22 @@ export default function AboutPage() {
                         <li>
                          <div className="item">
                           <div className="img_holder">
-                               <img src="/about/about.jpg" alt="" />
-                               <div className="abs_img" data-bg-img="/about/about.jpg" style={{ backgroundImage: "url('/about/about.jpg')" }}>
-                                 <a href="/case-studies/coil-processing-fast-turnaround"></a>
-                               </div>
+                               <img src="/about/about.jpg" alt="Prem Industries established in 1966" />
+                               <div className="abs_img" data-bg-img="/about/about.jpg" style={{ backgroundImage: "url('/about/about.jpg')" }}></div>
+                               <a href="/case-studies/coil-processing-fast-turnaround"></a>
                           </div>
                           <div className="title_holder">
                                <h3>
                                  <a href="/case-studies/coil-processing-fast-turnaround">Established in 1966</a>
                                </h3>
+                               <span className="desc">Decades of integrated packaging, coil processing, and industrial manufacturing expertise serving leading brands.</span>
                                <p>
-                              <a href="/case-studies/coil-processing-fast-turnaround">
-                               <span className="text">About</span>
-                                 <span className="arrow">
-                                  <img className="fn__svg" src="/svg/arrow-r.svg" alt="svg" />
-                                 </span>
-                                </a>
+                                 <a href="/case-studies/coil-processing-fast-turnaround">
+                                   <span className="text">View Case Study</span>
+                                   <span className="arrow">
+                                    <img className="fn__svg" src="/svg/arrow-r.svg" alt="svg" />
+                                   </span>
+                                 </a>
                                </p>
                           </div>
                          </div>
@@ -411,7 +402,6 @@ export default function AboutPage() {
                        </ul>
                   </div>
                  </div>
-                </div>
                </div>
             </div>
 
@@ -473,6 +463,7 @@ export default function AboutPage() {
               </div>
             </div>
       </div>
+    <p className="product-seo-intro">About Prem Industries India Limited: established in 1966, we are a diversified manufacturing company with expertise in packaging, sheet metal fabrication, injection moulding, steel processing and OEM manufacturing. Our company profile covers manufacturing legacy, capabilities and leadership across Delhi NCR and North India. As an industrial manufacturing group India, we serve B2B procurement teams and OEM customers with precision components and scalable production.</p>
     </div>
   );
 }

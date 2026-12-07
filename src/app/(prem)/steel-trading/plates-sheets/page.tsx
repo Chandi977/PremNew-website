@@ -77,6 +77,7 @@ export default function PlatesSheetsPage() {
         },
       ]}
     />
+    <p className="product-seo-intro">We supply GC sheet supplier, GP sheet supplier, CR sheet supplier, HR coil supplier, HR sheet supplier, and GPSP sheet supplier products for appliance steel sheet supplier and steel sheets plates India applications. Our processed flat steel products support various thicknesses, widths, and surface finishes as per customer requirements.</p>
     </>
   );
 }

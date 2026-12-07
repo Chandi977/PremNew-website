@@ -20,7 +20,9 @@ export default function SteelTradingPage() {
     });
 
   return (
-    <BusinessDetailPage
+    <>
+      <p className="product-seo-intro">As a steel trading India company, Prem Industries serves as a steel supplier Delhi NCR and OEM steel supply partner. We offer structural steel trading including MS angle supplier, MS channel supplier, and MS beam supplier products, along with GP sheet supplier, CR sheet supplier, and HR coil supplier capabilities. Our structural steel India range supports construction steel supplier and infrastructure steel Delhi NCR requirements, with MS round bar supplier, MS square bar supplier, MS flat supplier, and MS chequered plate supplier options. We supply GC sheet supplier, GP sheet supplier, CR sheet supplier, HR coil supplier, HR sheet supplier, and GPSP sheet supplier products for appliance steel sheet supplier needs. For hollow section requirements, we provide MS square pipe supplier, MS rectangular pipe supplier, MS round pipe supplier products as a structural pipe supplier and mechanical steel tube supplier. We also offer processed steel coils including GP coil supplier and HR coil supplier products, cut to length sheets, and slit coils supplier services as GP HR coil trader partners.</p>
+      <BusinessDetailPage
       title="Steel Trading"
       image="/home/sector-steelsector.jpg"
       imageAlt="Steel sector at Prem Industries India Limited"
@@ -64,6 +66,7 @@ export default function SteelTradingPage() {
           href: "/steel-trading/steel-trading-businesses",
         },
       ]}
-    />
+    ></BusinessDetailPage>
+    </>
   );
 }

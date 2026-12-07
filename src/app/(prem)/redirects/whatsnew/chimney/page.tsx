@@ -37,5 +37,10 @@ export const metadata: Metadata = {
 export const dynamic = "force-dynamic";
 
 export default function ChimneyRedirectPage() {
-  return <ChimneyProductPage />;
+  return (
+    <>
+      <p className="product-seo-intro">Prem Industries India Limited is expanding into kitchen chimney and ODM programs as Modern Chimney manufacturers in India. We help you Buy smart Kitchen Chimney in India through our Top Chimney manufacturers in India capabilities, offering the Best kitchen chimney in India options. We provide chimney for modular kitchen solutions as OEM kitchen chimney supplier partners for brands, distributors, retailers and OEM/ODM buyers seeking modern kitchen chimney manufacturing under their own brand.</p>
+      <ChimneyProductPage />
+    </>
+  );
 }
