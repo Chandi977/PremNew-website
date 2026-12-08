@@ -59,7 +59,7 @@ const expansionItems: InfoTimelineItem[] = pdfCopy.futureExpansion.map((item) =>
 export const infoPages = {
   "/quality": {
     route: "/quality",
-    navLabel: "Quality & Certifications",
+    navLabel: "Quality & Assurance",
     title: "Industrial Manufacturing Quality Assurance | Prem Industries",
     lede: "Prem Industries operates industrial manufacturing quality assurance across packaging, sheet metal, injection moulding and steel processing. Our quality control systems cover process control, material inspection, in-process testing and final dispatch approval, delivering precision manufacturing standards for OEM and B2B customers.",
     heroImage: "/quality/hero-inspection.jpg",

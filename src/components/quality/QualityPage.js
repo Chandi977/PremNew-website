@@ -1,6 +1,5 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Rubik, Open_Sans } from "next/font/google";
@@ -58,66 +57,6 @@ const CORRUGATED_TESTS = [
   },
 ];
 
-const CERTIFICATIONS = [
-  {
-    title: "ISO 14001:2015",
-    sub: "Environmental management systems",
-    desc: "Certificate of registration for environmental management systems and responsible manufacturing operations across Prem Industries India Limited.",
-    img: "/injectionmolding/injectionCertificate1.png",
-  },
-  {
-    title: "ISO 22000:2018",
-    sub: "Food safety management systems",
-    desc: "INTERCERT certificate of registration for food safety management systems applicable to flexible and food-grade packaging manufacturing.",
-    img: "/injectionmolding/injectionCertificate2.png",
-  },
-  {
-    title: "ISO 9001:2015",
-    sub: "Quality management systems",
-    desc: "Certificate of registration for quality management systems, supporting consistent processes, traceable workflows and customer requirements.",
-    img: "/injectionmolding/injectionCertificate3.png",
-  },
-  {
-    title: "BRCGS Packaging",
-    sub: "Certificate of registration",
-    desc: "Intertek certificate of registration for the Global Standard for Packaging Materials, supporting hygiene, safety and quality compliance.",
-    img: "/injectionmolding/injectionCertificate4.webp",
-  },
-];
-
-const FEATURED_CARDS = [
-  {
-    label: "INFRASTRUCTURE",
-    title: "Manufacturing capabilities built for repeatable quality.",
-    description:
-      "Explore the facilities, machinery and manufacturing systems that support industrial production.",
-    href: "/infrastructure",
-    external: false,
-    img: "/img/consistency-v2/journey-06-sheet-metal-manufacturing-photograph.jpg",
-    alt: "Sheet metal manufacturing photograph",
-  },
-  {
-    label: "RESEARCH & DEVELOPMENT",
-    title: "Innovation in materials and processes.",
-    description:
-      "Our in-house R&D team combines expertise across packaging verticals to improve existing solutions and develop new ones.",
-    href: "/research-and-development",
-    external: false,
-    img: "/img/consistency-v2/journey-07-collaborative-design-team-from-prem-catalogue.jpg",
-    alt: "Collaborative design team imagery from the company catalogue",
-  },
-  {
-    label: "PACKAGING TECHNOLOGY",
-    title: "Precision in packaging production.",
-    description:
-      "Explore the company's packaging equipment, printing capabilities and product development approach.",
-    href: "https://prempackaging.com/packaging-technology",
-    external: true,
-    img: "/img/consistency-v2/journey-02-automated-corrugated-board-production-line.jpg",
-    alt: "5-ply automatic corrugated board line",
-  },
-];
-
 export default function QualityPage({
   title,
   heroImage = "/img/consistency-v2/infrastructure-06-sheet-metal-components-facility.jpg",
@@ -125,40 +64,10 @@ export default function QualityPage({
   breadcrumbs = [
     { label: "Home", href: "/" },
     { label: "Capabilities", href: "/infrastructure" },
-    { label: "Quality", href: "/quality" },
+    { label: "Quality & Assurance", href: "/quality" },
   ],
 }) {
   void title;
-  const [selectedCertIndex, setSelectedCertIndex] = useState(null);
-  const dialogRef = useRef(null);
-  const openerRef = useRef(null);
-
-  const selectedCert =
-    selectedCertIndex !== null ? CERTIFICATIONS[selectedCertIndex] : null;
-
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog) return;
-
-    if (selectedCertIndex !== null) {
-      if (!dialog.open) {
-        dialog.showModal();
-      }
-      dialog.scrollTop = 0;
-    } else if (dialog.open) {
-      dialog.close();
-    }
-  }, [selectedCertIndex]);
-
-  const handleOpenCert = (index, event) => {
-    openerRef.current = event.currentTarget;
-    setSelectedCertIndex(index);
-  };
-
-  const handleCloseCert = () => {
-    setSelectedCertIndex(null);
-    openerRef.current?.focus();
-  };
 
   return (
     <article
@@ -176,21 +85,22 @@ export default function QualityPage({
           />
         </div>
         <div className="q-shell q-hero-inner">
-          <h1>Quality &amp; Certifications</h1>
+          <h1>Quality &amp; Assurance</h1>
           <p>
-            Quality is built into our manufacturing processes, from material
-            selection and production to inspection and testing.
+            Quality assurance is built into our manufacturing processes, from
+            raw material inspection and in-process controls to laboratory testing
+            and final dispatch approval.
           </p>
           <div className="q-hero-actions">
-            <a className="q-button" href="#certifications">
-              Explore our standards
+            <a className="q-button" href="#testing">
+              Testing &amp; inspection
             </a>
-            <a className="q-round-link" href="#testing">
+            <Link className="q-round-link" href="/awards">
               <span className="q-circle" aria-hidden="true">
-                ↓
+                →
               </span>{" "}
-              TESTING &amp; INSPECTION
-            </a>
+              AWARDS &amp; CERTIFICATIONS
+            </Link>
           </div>
         </div>
         <nav className="q-crumb q-shell" aria-label="Breadcrumb">
@@ -335,165 +245,6 @@ export default function QualityPage({
           </div>
         </div>
       </section>
-
-      <section className="q-certifications q-section" id="certifications">
-        <div className="q-shell">
-          <div className="q-cert-head">
-            <h2>Certifications</h2>
-            <p>
-              Selected quality, environmental, food safety and responsible
-              sourcing marks published in our corporate profile.
-            </p>
-          </div>
-          <div className="q-cert-grid">
-            {CERTIFICATIONS.map((cert, index) => (
-              <button
-                key={cert.title}
-                className="q-cert-item"
-                type="button"
-                aria-label={`View details of ${cert.title}`}
-                onClick={(event) => handleOpenCert(index, event)}
-              >
-                <div className="q-cert-img-wrap">
-                  <Image
-                    src={cert.img}
-                    alt={cert.title}
-                    fill
-                    sizes="(max-width: 650px) 42vw, 180px"
-                  />
-                </div>
-                <strong>{cert.title}</strong>
-                <span className="q-subtitle">{cert.sub}</span>
-                <span className="q-view">
-                  View details <span>→</span>
-                </span>
-              </button>
-            ))}
-          </div>
-          <div className="q-cert-foot">
-            <p>
-              Published credential marks are shown here. Current certificate
-              validity, issuing body and applicable facility or product scope
-              should be confirmed with Prem.
-            </p>
-            <Link className="q-text-link" href="/contact">
-              Request certification documents →
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      <section className="q-featured q-section">
-        <div className="q-shell">
-          <h2>Featured</h2>
-          <div className="q-featured-grid">
-            {FEATURED_CARDS.map((card) => (
-              <article key={card.label} className="q-feature">
-                {card.external ? (
-                  <a
-                    className="q-feature-visual"
-                    href={card.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <Image
-                      src={card.img}
-                      alt={card.alt}
-                      fill
-                      sizes="(max-width: 650px) 100vw, 33vw"
-                    />
-                    <span className="q-feature-label">{card.label}</span>
-                  </a>
-                ) : (
-                  <Link className="q-feature-visual" href={card.href}>
-                    <Image
-                      src={card.img}
-                      alt={card.alt}
-                      fill
-                      sizes="(max-width: 650px) 100vw, 33vw"
-                    />
-                    <span className="q-feature-label">{card.label}</span>
-                  </Link>
-                )}
-                <div className="q-by">
-                  By <Link href="/">Prem Industries India Limited</Link>
-                </div>
-                <h3>{card.title}</h3>
-                <p>{card.description}</p>
-                {card.external ? (
-                  <a
-                    className="q-button"
-                    href={card.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Read More →
-                  </a>
-                ) : (
-                  <Link className="q-button" href={card.href}>
-                    Read More →
-                  </Link>
-                )}
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <dialog
-        ref={dialogRef}
-        className="q-dialog"
-        aria-labelledby="cert-title"
-        onClose={handleCloseCert}
-        onClick={(event) => {
-          if (event.target === dialogRef.current) {
-            handleCloseCert();
-          }
-        }}
-      >
-        <div className="q-dialog-head">
-          <span>Certification details</span>
-          <button
-            className="q-dialog-close"
-            type="button"
-            aria-label="Close certification details"
-            onClick={handleCloseCert}
-          >
-            ×
-          </button>
-        </div>
-        {selectedCert && (
-          <div className="q-dialog-content">
-            <div className="q-dialog-img-wrap">
-              <Image
-                src={selectedCert.img}
-                alt={`${selectedCert.title} certificate of registration`}
-                fill
-                sizes="(max-width: 650px) 80vw, 360px"
-              />
-            </div>
-            <h2 id="cert-title">{selectedCert.title}</h2>
-            <h3>{selectedCert.sub}</h3>
-            <p>{selectedCert.desc}</p>
-            <p>
-              The company profile lists this mark. The original certificate,
-              current validity and scope must be checked before supplier
-              approval.
-            </p>
-            <Link
-              className="q-button"
-              href="/contact"
-              onClick={handleCloseCert}
-            >
-              Request documentation →
-            </Link>
-            <small>
-              Mark reproduced from the supplied company profile; no certificate
-              has been generated or substituted.
-            </small>
-          </div>
-        )}
-      </dialog>
     </article>
   );
 }

@@ -158,7 +158,8 @@ export const premIndustriesNav: NavItem[] = [
       internalLink("Infrastructure", "/infrastructure"),
       internalLink("Manufacturing & Technology", "/machinery"),
       internalLink("Research & Development", "/research-and-development"),
-      internalLink("Quality & Certifications", "/quality"),
+      internalLink("Quality & Assurance", "/quality"),
+      internalLink("Awards & Certifications", "/awards"),
     ],
   },
   {

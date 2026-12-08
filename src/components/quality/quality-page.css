@@ -442,7 +442,7 @@
 
 .q-cert-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   background: #ffffff;
   padding: 25px 0;
   border-top: 1px solid #d9e1f0;
@@ -542,6 +542,78 @@
 }
 
 .q-text-link:hover {
+  color: #d4141a;
+}
+
+/* ===== Awards & Recognition ===== */
+.q-awards {
+  background: #ffffff;
+}
+
+.q-awards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.q-award-card {
+  background: #ffffff;
+  border: 1px solid #d9e1f0;
+  color: #14254c;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 22px 18px 20px;
+  gap: 10px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.q-award-card:hover {
+  background: #f6f8fc;
+  border-color: #b9c6e0;
+}
+
+.q-award-img-wrap {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  position: relative;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.q-award-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transition: transform 0.24s;
+}
+
+.q-award-card:hover img {
+  transform: translateY(-3px);
+}
+
+.q-award-card strong {
+  font-size: 18px;
+  line-height: 1.25;
+}
+
+.q-award-card .q-subtitle {
+  font-size: 13px;
+  line-height: 1.45;
+  color: #53545a;
+}
+
+.q-award-card .q-view {
+  font-weight: 700;
+  color: #14254c;
+  font-size: 12px;
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+.q-award-card .q-view span {
   color: #d4141a;
 }
 
@@ -690,6 +762,11 @@
   background: #ffffff;
 }
 
+.q-dialog-img-wrap--award {
+  width: min(440px, 100%);
+  aspect-ratio: 4 / 3;
+}
+
 .q-dialog-content img {
   width: 100%;
   height: 100%;
@@ -747,6 +824,18 @@
     gap: 0 20px;
   }
 
+  .q-cert-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .q-cert-item:nth-child(3n) {
+    border-right: 0;
+  }
+
+  .q-cert-item:nth-child(-n + 3) {
+    border-bottom: 1px solid #d9e1f0;
+  }
+
   .q-cert-img-wrap {
     width: min(145px, 100%);
   }
@@ -763,6 +852,10 @@
 
   .q-test-layout {
     grid-template-columns: 43% 57%;
+  }
+
+  .q-awards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -901,14 +994,16 @@
   .q-cert-item {
     padding: 20px 10px;
     gap: 10px;
-  }
-
-  .q-cert-item:nth-child(2) {
-    border-right: 0;
-  }
-
-  .q-cert-item:nth-child(-n + 2) {
+    border-right: 1px solid #d9e1f0;
     border-bottom: 1px solid #d9e1f0;
+  }
+
+  .q-cert-item:nth-child(3n) {
+    border-right: 1px solid #d9e1f0;
+  }
+
+  .q-cert-item:nth-child(2n) {
+    border-right: 0;
   }
 
   .q-cert-img-wrap {
@@ -933,6 +1028,11 @@
     grid-template-columns: 1fr;
     gap: 32px;
     margin-top: 25px;
+  }
+
+  .q-awards-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
   }
 
   .q-feature-visual {
