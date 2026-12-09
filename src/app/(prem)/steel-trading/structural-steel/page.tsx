@@ -71,10 +71,6 @@ export default function StructuralSteelPage() {
           label: "Coils / Processed Steel",
           href: "/steel-trading/coils-processed-steel",
         },
-        {
-          label: "Steel Trading Businesses",
-          href: "/steel-trading/steel-trading-businesses",
-        },
       ]}
     />
     <p className="product-seo-intro">As structural steel India providers, we supply MS angle, channel, beam, plate, and pipe for construction, infrastructure, and fabrication programmes. Our structural steel fabrication capabilities support heavy engineering projects, industrial shed and warehouse construction across Delhi NCR and North India.</p>

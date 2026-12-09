@@ -36,7 +36,7 @@ export default function ResearchDevelopmentPage() {
       image={`${root}/journey-07-collaborative-design-team-from-prem-catalogue.jpg`}
       alt="Collaborative design team imagery from the company catalogue"
       primaryHref="#rd-overview"
-      primaryLabel="ESTABLISHED IN 1966"
+      primaryLabel="ESTABLISHED IN 1977"
     />
 
     <ScrollReveal>
@@ -63,6 +63,6 @@ export default function ResearchDevelopmentPage() {
 
     <section className="pc-pale"><div className="pc-shell pc-section"><ScrollScrubHeading><h2>Ideas that support real manufacturing.</h2><p>Research, design and production capabilities work together to develop solutions for customer requirements.</p></ScrollScrubHeading><div className="rd-application-list">{applications.map((item, idx) => <ScrollReveal key={item.title} delay={idx * 0.05}><article><ConsistencyFigure src={item.src} alt={item.alt} /><div><h3>{item.title}</h3><p>{item.description}</p><Link className="pc-text-link" href={item.href}>Explore capability <ConsistencyArrow diagonal /></Link></div></article></ScrollReveal>)}</div></div></section>
 
-    <ScrollReveal><section className="pc-shell pc-section pc-conclusion"><ScrollScrubHeading><h2>Innovation in action.</h2></ScrollScrubHeading><div><p>Established in 1966, Prem Industries India Limited is a diversified manufacturing group delivering innovative packaging, injection moulding, sheet metal and engineering solutions across industries.</p><Link className="pc-button" href="/infrastructure">Explore manufacturing infrastructure <ConsistencyArrow /></Link>{" "}<Link className="pc-text-link" href="/about/our-journey">Explore our journey <ConsistencyArrow /></Link></div></section></ScrollReveal>
+    <ScrollReveal><section className="pc-shell pc-section pc-conclusion"><ScrollScrubHeading><h2>Innovation in action.</h2></ScrollScrubHeading><div><p>Established in 1977, Prem Industries India Limited is a diversified manufacturing group delivering innovative packaging, injection moulding, sheet metal and engineering solutions across industries.</p><Link className="pc-button" href="/infrastructure">Explore manufacturing infrastructure <ConsistencyArrow /></Link>{" "}<Link className="pc-text-link" href="/about/our-journey">Explore our journey <ConsistencyArrow /></Link></div></section></ScrollReveal>
   </article>;
 }

@@ -9,7 +9,7 @@ const cards = [
   },
   {
     title: "Established Legacy",
-    body: "Established in 1966, Prem Industries India Limited stands as a pioneering force in product packaging solutions with a stellar reputation in the industry.",
+    body: "Established in 1977, Prem Industries India Limited stands as a pioneering force in product packaging solutions with a stellar reputation in the industry.",
   },
   {
     title: "Manufacturing Footprint",
@@ -88,7 +88,7 @@ export default function InjectionAdvantages() {
                 appliance, consumer, and industrial applications
               </li>
               <li>
-                Established in 1966 with a pioneering reputation in product
+                Established in 1977 with a pioneering reputation in product
                 packaging solutions
               </li>
               <li>

@@ -327,7 +327,7 @@ export function ProductDetailPage({ slug }: { slug: string }) {
   const categoryName = category?.name ?? "Products";
   const isGraphicBanner = false;
 
-  const related = catalog.products
+  const sameCategoryRelated = catalog.products
     .filter(
       (item) =>
         item.category === product.category && item.slug !== product.slug,
@@ -337,6 +337,30 @@ export function ProductDetailPage({ slug }: { slug: string }) {
       label: item.name,
       href: `/products/${item.slug}`,
     }));
+
+  const related = [...sameCategoryRelated];
+  if (related.length < 3 && product.category === "sheetmetal") {
+    const steelFallbacks = [
+      {
+        label: "Sheet Metal Fabrication",
+        href: "/sheet-metal-components/sheet-metal-fabrication",
+      },
+      {
+        label: "Coils / Processed Steel",
+        href: "/steel-trading/coils-processed-steel",
+      },
+      {
+        label: "Plates & Sheets",
+        href: "/steel-trading/plates-sheets",
+      },
+    ];
+    for (const item of steelFallbacks) {
+      if (related.length >= 3) break;
+      if (!related.some((existing) => existing.href === item.href)) {
+        related.push(item);
+      }
+    }
+  }
 
   return (
     <ProductDetailView

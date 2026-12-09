@@ -106,7 +106,7 @@ Use a dark navy full-width band immediately after the homepage hero where alread
 
 ### D. About / company overview
 
-A white section with a 5:7 or 6:6 layout. Put the heading, concise verified company description, two or three meaningful verified statistics and one or two relevant actions on one side; a substantial authentic photograph on the other. Use clipped corners or a thin geometric accent border. Statistics are plain large numbers separated by rules rather than individual colored cards. The updated homepage shows company facts such as 1966 and 4,75,000 sq ft; preserve the actual source labels and values rather than inferring their meaning or replacing them with invented claims. Stack text before media on mobile.
+A white section with a 5:7 or 6:6 layout. Put the heading, concise verified company description, two or three meaningful verified statistics and one or two relevant actions on one side; a substantial authentic photograph on the other. Use clipped corners or a thin geometric accent border. Statistics are plain large numbers separated by rules rather than individual colored cards. The updated homepage shows company facts such as 1977 and 4,75,000 sq ft; preserve the actual source labels and values rather than inferring their meaning or replacing them with invented claims. Stack text before media on mobile.
 
 ### E. News and updates (What's New at Prem)
 

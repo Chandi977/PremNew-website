@@ -71,13 +71,8 @@ export default function BarsFlatsPage() {
           label: "Coils / Processed Steel",
           href: "/steel-trading/coils-processed-steel",
         },
-        {
-          label: "Steel Trading Businesses",
-          href: "/steel-trading/steel-trading-businesses",
-        },
       ]}
     />
-    <p className="product-seo-intro">We supply MS round bar supplier products, MS square bar supplier options, MS flat supplier materials, and MS chequered plate supplier grades for engineering steel supplier and steel bars flats India applications. As MS bar trader Delhi NCR partners, we support general engineering and manufacturing requirements across multiple sizes and grades.</p>
     </>
   );
 }

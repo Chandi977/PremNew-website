@@ -44,6 +44,17 @@
   padding-bottom: 40px;
 }
 
+@keyframes indIntroEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
 .ind-introduce-box {
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.85fr);
@@ -54,6 +65,7 @@
   background: var(--ind-navy-deep);
   color: var(--ind-white);
   box-shadow: 0 20px 50px rgba(0, 16, 65, 0.16);
+  animation: indIntroEnter 620ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .ind-eyebrow {
@@ -1051,6 +1063,7 @@
   .corrugated-guide *::before,
   .corrugated-guide *::after {
     scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
   }
 }

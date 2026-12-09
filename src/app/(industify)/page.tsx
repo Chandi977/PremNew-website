@@ -75,14 +75,14 @@ export default function Home() {
                     <div className="title_holder">
                       <div className="inner">
                         <div className="in">
-                          <p><span>Established 1966</span></p>
+                          <p><span>Established 1977</span></p>
                           <h1 className="hero-heading"><span>Prem Industries</span></h1>
                           <div className="desc"><span>An industrial manufacturing company in India delivering packaging, sheet metal and injection molding for industrial supply chains.</span></div>
                         </div>
                       </div>
                     </div>
                     <div className="pm-mobile-hero-copy">
-                      <p>Established 1966</p>
+                      <p>Established 1977</p>
                       <h1>Prem Industries</h1>
                       <div>An industrial manufacturing company in India delivering packaging, sheet metal and injection molding for industrial supply chains.</div>
                     </div>
@@ -375,7 +375,7 @@ export default function Home() {
                          <img src="/img/thumb/370-250.jpg" alt="" />
                         </div>
                         <div className="title_holder">
-                         <p className="t_header">By <a href="#">Established in 1966</a> <a href="#">Advanced Technology Integration</a></p>
+                         <p className="t_header">By <a href="#">Established in 1977</a> <a href="#">Advanced Technology Integration</a></p>
                          <h3><a href="/career">Protecting your products with innovative solutions.</a></h3>
                          <p className="t_footer"><a href="/career">Read More</a></p>
                         </div>

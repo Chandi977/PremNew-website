@@ -93,7 +93,7 @@ export function ConsistencyAboutHero({
   image,
   lede,
   primaryHref = "#overview",
-  primaryLabel = "ESTABLISHED IN 1966",
+  primaryLabel = "ESTABLISHED IN 1977",
   secondaryHref = "/about",
   secondaryLabel = "ABOUT",
   title,

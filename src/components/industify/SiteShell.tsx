@@ -5,8 +5,8 @@ import { useEffect, useLayoutEffect, useState } from "react";
 
 import { siteConfig } from "@/app/_shared/site";
 
+import { AutoReveal } from "./AutoReveal";
 import { GlobalFirstFoldSync } from "./GlobalFirstFoldSync";
-import { GlobalTechnologySection } from "./GlobalTechnologySection";
 import { IndustifyFooter } from "./SiteFooter";
 import { IndustifyHeader } from "./SiteHeader";
 
@@ -157,6 +157,7 @@ export default function IndustifySiteShell({
       {/* Legacy scripts are injected sequentially above (jquery → plugins → swiper → init).
           Once they have finished loading the legacy markup is safe to hydrate. */}
       <div className="industify_fn_wrapper_all">
+        <AutoReveal />
         <GlobalFirstFoldSync />
         <IndustifyHeader />
         <div className="industify_fn_wrapper">
@@ -164,7 +165,6 @@ export default function IndustifySiteShell({
             {children}
           </div>
         </div>
-        <GlobalTechnologySection />
         <IndustifyFooter />
       </div>
     </>

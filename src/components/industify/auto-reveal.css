@@ -1,0 +1,169 @@
+/*
+ * Site-wide motion & reveal system (Prem Industries × UI/UX Pro Max §7)
+ *
+ * Rules enforced:
+ * - GPU-composited properties only (transform & opacity) — zero layout thrashing
+ * - Standard industrial deceleration curve: cubic-bezier(0.22, 1, 0.36, 1)
+ * - Context-aware durations: 200ms micro states, 260ms dialogs, 580ms reveals
+ * - 45ms stagger cadence (controlled via --ar-delay from AutoReveal.tsx)
+ * - Reduced distances & vertical-only motion on mobile to prevent horizontal scroll
+ * - 100% disabled under prefers-reduced-motion: reduce
+ */
+
+:root {
+  --pm-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --pm-ease-micro: cubic-bezier(0.4, 0, 0.2, 1);
+  --pm-dur-micro: 200ms;
+  --pm-dur-state: 260ms;
+  --pm-dur-reveal: 580ms;
+}
+
+/* ===== Scroll Reveal Initial States ===== */
+[data-ar-state="pending"] {
+  opacity: 0;
+  will-change: opacity, transform;
+}
+
+[data-ar-state="pending"][data-ar-variant="up"] {
+  transform: translate3d(0, 22px, 0);
+}
+
+[data-ar-state="pending"][data-ar-variant="card"] {
+  transform: translate3d(0, 24px, 0) scale(0.985);
+}
+
+[data-ar-state="pending"][data-ar-variant="zoom"] {
+  transform: scale(0.965);
+}
+
+[data-ar-state="pending"][data-ar-variant="left"] {
+  transform: translate3d(-24px, 0, 0);
+}
+
+[data-ar-state="pending"][data-ar-variant="right"] {
+  transform: translate3d(24px, 0, 0);
+}
+
+[data-ar-state="pending"][data-ar-variant="fade"] {
+  transform: none;
+}
+
+/* ===== Scroll Reveal Active State ===== */
+[data-ar-state="in"] {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  transition:
+    opacity var(--pm-dur-reveal) var(--pm-ease-out) var(--ar-delay, 0ms),
+    transform var(--pm-dur-reveal) var(--pm-ease-out) var(--ar-delay, 0ms);
+}
+
+/* Mobile: smaller travel & strictly vertical so no horizontal scroll is ever triggered */
+@media (max-width: 767px) {
+  [data-ar-state="pending"][data-ar-variant="up"],
+  [data-ar-state="pending"][data-ar-variant="card"],
+  [data-ar-state="pending"][data-ar-variant="left"],
+  [data-ar-state="pending"][data-ar-variant="right"] {
+    transform: translate3d(0, 14px, 0);
+  }
+}
+
+/* ===== Smooth Dialog / Modal Entrances ===== */
+@keyframes pmDialogEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0) scale(0.975);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes pmBackdropFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+dialog[open] {
+  animation: pmDialogEnter var(--pm-dur-state) var(--pm-ease-out) both;
+}
+
+dialog[open]::backdrop {
+  animation: pmBackdropFade 200ms var(--pm-ease-micro) both;
+}
+
+/* ===== Tactile Micro-Interactions Across All Pages ===== */
+.industify-next-body a[class*="btn"],
+.industify-next-body a[class*="cta"],
+.industify-next-body button[class*="btn"],
+.industify-next-body button[class*="cta"],
+.industify-next-body .q-button,
+.industify-next-body .ind-dark-btn,
+.industify-next-body .ind-sticky-cta,
+.industify-next-body .bd-cta-link {
+  transition:
+    background-color var(--pm-dur-micro) var(--pm-ease-micro),
+    color var(--pm-dur-micro) var(--pm-ease-micro),
+    border-color var(--pm-dur-micro) var(--pm-ease-micro),
+    transform var(--pm-dur-micro) var(--pm-ease-out),
+    box-shadow var(--pm-dur-micro) var(--pm-ease-micro);
+}
+
+.industify-next-body a[class*="btn"]:active,
+.industify-next-body a[class*="cta"]:active,
+.industify-next-body button[class*="btn"]:active,
+.industify-next-body button[class*="cta"]:active,
+.industify-next-body .q-button:active,
+.industify-next-body .ind-dark-btn:active,
+.industify-next-body .ind-sticky-cta:active,
+.industify-next-body .bd-cta-link:active {
+  transform: scale(0.98);
+}
+
+/* Smooth form control focus transitions */
+.industify-next-body input,
+.industify-next-body textarea,
+.industify-next-body select {
+  transition:
+    border-color var(--pm-dur-micro) var(--pm-ease-micro),
+    box-shadow var(--pm-dur-micro) var(--pm-ease-micro),
+    background-color var(--pm-dur-micro) var(--pm-ease-micro);
+}
+
+/* Footer link subtle hover nudge */
+footer a {
+  transition:
+    color var(--pm-dur-micro) var(--pm-ease-micro),
+    transform var(--pm-dur-micro) var(--pm-ease-out),
+    opacity var(--pm-dur-micro) var(--pm-ease-micro);
+}
+
+footer .prem-footer-col a:hover,
+footer ul li a:hover {
+  transform: translate3d(3px, 0, 0);
+}
+
+/* ===== Reduced Motion Accessibility ===== */
+@media (prefers-reduced-motion: reduce) {
+  [data-ar-state="pending"],
+  [data-ar-state="in"] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    will-change: auto !important;
+  }
+
+  dialog[open],
+  dialog[open]::backdrop {
+    animation: none !important;
+  }
+
+  footer .prem-footer-col a:hover,
+  footer ul li a:hover {
+    transform: none !important;
+  }
+}

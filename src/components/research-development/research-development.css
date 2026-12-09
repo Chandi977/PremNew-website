@@ -14,8 +14,34 @@
 .rd-application-list .pc-image-frame { aspect-ratio: 1.7; }
 .rd-application-list p { margin-top: 8px; }
 
+.rd-page a {
+  transition: color 200ms cubic-bezier(0.4, 0, 0.2, 1),
+    background-color 200ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.rd-page .pc-image-frame img {
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rd-page .pc-image-frame:hover img {
+  transform: scale(1.03);
+}
+
 @media (max-width: 650px) {
   .rd-focus, .rd-gallery { grid-template-columns: 1fr; gap: 40px; }
   .rd-application-list { margin-top: 30px; }
   .rd-application-list article { grid-template-columns: 1fr; gap: 18px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rd-page *,
+  .rd-page *::before,
+  .rd-page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .rd-page .pc-image-frame:hover img {
+    transform: none !important;
+  }
 }

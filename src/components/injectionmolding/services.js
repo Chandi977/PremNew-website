@@ -28,11 +28,11 @@ const serviceTabs = [
   },
   {
     label: "Company Background",
-    title: "Established in 1966",
+    title: "Established in 1977",
     description:
       "Prem Industries India Limited stands as a pioneering force in product packaging solutions. From its inception, the company has been dedicated to innovation, quality, and client satisfaction.",
     bullets: [
-      "Pioneering force since 1966",
+      "Pioneering force since 1977",
       "Innovation, quality, and client satisfaction",
       "Stellar reputation in the industry",
       "Tailor-made solutions for all order sizes",

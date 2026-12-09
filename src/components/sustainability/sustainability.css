@@ -553,3 +553,17 @@
     width: 100%;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .adani-sus-page *,
+  .adani-sus-page *::before,
+  .adani-sus-page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .sus-scard:hover .sus-scard-img,
+  .sus-card-wrapper:hover {
+    transform: none !important;
+  }
+}

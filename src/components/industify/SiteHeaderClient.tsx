@@ -34,7 +34,7 @@ const MEGA_META: Record<
   about: {
     title: "About Prem Industries",
     description:
-      "Founded in 1966, building diversified manufacturing excellence across India.",
+      "Founded in 1977, building diversified manufacturing excellence across India.",
     feature: {
       image: "/about/vision.jpg",
       alt: "Prem Industries leadership and vision",
@@ -290,6 +290,9 @@ export function SiteHeaderClient() {
     mediaItem?.children?.filter((c): c is NavLink => !isNavGroup(c)) ?? [];
   const businessGroups =
     businessItem?.children?.filter((c): c is NavGroup => isNavGroup(c)) ?? [];
+  const overseasOfficeGroup = businessGroups
+    .flatMap((group) => group.subGroups ?? [])
+    .find((group) => group.heading === "Overseas Office");
 
   return (
     <>
@@ -562,33 +565,43 @@ export function SiteHeaderClient() {
                         ) : null}
                         {grp.subGroups ? (
                           <div className="pm-mega-subgroups">
-                            {grp.subGroups.map((sub) => (
-                              <div className="pm-mega-subgroup" key={sub.heading}>
-                                <Link
-                                  className="pm-mega-subheading"
-                                  href={sub.href}
-                                  onClick={closeAll}
-                                >
-                                  {sub.heading}
-                                </Link>
-                                <ul className="pm-mega-sublist">
-                                  {sub.links.map((subLink) => (
-                                    <li key={subLink.label}>
-                                      {"href" in subLink ? (
-                                        <NavAnchor
-                                          link={subLink}
-                                          onNavigate={closeAll}
-                                        />
-                                      ) : (
-                                        <span className="pm-mega-subtext">
-                                          {subLink.label}
-                                        </span>
-                                      )}
-                                    </li>
-                                  ))}
-                                </ul>
-                              </div>
-                            ))}
+                            {grp.subGroups
+                              .filter(
+                                (sub) => sub.heading !== overseasOfficeGroup?.heading,
+                              )
+                              .map((sub) => (
+                                <div className="pm-mega-subgroup" key={sub.heading}>
+                                  <h4
+                                    className={`pm-mega-subheading${sub.textOnly || !sub.href ? " pm-mega-subheading--text" : ""}`}
+                                  >
+                                    {sub.textOnly || !sub.href ? (
+                                      sub.heading
+                                    ) : (
+                                      <Link href={sub.href} onClick={closeAll}>
+                                        {sub.heading}
+                                      </Link>
+                                    )}
+                                  </h4>
+                                  {sub.links.length > 0 ? (
+                                    <ul className="pm-mega-sublist">
+                                      {sub.links.map((subLink) => (
+                                        <li key={subLink.label}>
+                                          {"href" in subLink ? (
+                                            <NavAnchor
+                                              link={subLink}
+                                              onNavigate={closeAll}
+                                            />
+                                          ) : (
+                                            <span className="pm-mega-subtext">
+                                              {subLink.label}
+                                            </span>
+                                          )}
+                                        </li>
+                                      ))}
+                                    </ul>
+                                  ) : null}
+                                </div>
+                              ))}
                           </div>
                         ) : null}
                       </div>
@@ -637,24 +650,49 @@ export function SiteHeaderClient() {
                   </div>
                 ) : null}
 
-                <Link
-                  className="pm-mega-feature"
-                  href={MEGA_META[activeMega].feature.href}
-                  onClick={closeAll}
-                >
-                  <div className="pm-mega-feature-media">
-                    <Image
-                      src={MEGA_META[activeMega].feature.image}
-                      alt={MEGA_META[activeMega].feature.alt}
-                      fill
-                      sizes="280px"
-                    />
-                  </div>
-                  <span>
-                    {MEGA_META[activeMega].feature.label}{" "}
-                    <span aria-hidden="true">→</span>
-                  </span>
-                </Link>
+                <div className="pm-mega-feature-column">
+                  <Link
+                    className="pm-mega-feature"
+                    href={MEGA_META[activeMega].feature.href}
+                    onClick={closeAll}
+                  >
+                    <div className="pm-mega-feature-media">
+                      <Image
+                        src={MEGA_META[activeMega].feature.image}
+                        alt={MEGA_META[activeMega].feature.alt}
+                        fill
+                        sizes="280px"
+                      />
+                    </div>
+                    <span>
+                      {MEGA_META[activeMega].feature.label}{" "}
+                      <span aria-hidden="true">→</span>
+                    </span>
+                  </Link>
+
+                  {activeMega === "business" && overseasOfficeGroup ? (
+                    <div className="pm-mega-overseas-office">
+                      <h4 className="pm-mega-subheading pm-mega-subheading--text">
+                        {overseasOfficeGroup.heading}
+                      </h4>
+                      {overseasOfficeGroup.links.length > 0 ? (
+                        <ul className="pm-mega-sublist">
+                          {overseasOfficeGroup.links.map((entry) => (
+                            <li key={entry.label}>
+                              {"href" in entry ? (
+                                <NavAnchor link={entry} onNavigate={closeAll} />
+                              ) : (
+                                <span className="pm-mega-subtext">
+                                  {entry.label}
+                                </span>
+                              )}
+                            </li>
+                          ))}
+                        </ul>
+                      ) : null}
+                    </div>
+                  ) : null}
+                </div>
               </div>
             ) : null}
           </div>
@@ -835,27 +873,37 @@ export function SiteHeaderClient() {
                       ) : null}
                       {grp.subGroups?.map((sub) => (
                         <div className="pm-drawer-subgroup" key={sub.heading}>
-                          <Link href={sub.href} onClick={closeAll}>
-                            {sub.heading}
-                          </Link>
-                          <div className="pm-drawer-sublist">
-                            {sub.links.map((subLink) =>
-                              "href" in subLink ? (
-                                <NavAnchor
-                                  key={subLink.label}
-                                  link={subLink}
-                                  onNavigate={closeAll}
-                                />
-                              ) : (
-                                <span
-                                  key={subLink.label}
-                                  className="pm-drawer-subtext"
-                                >
-                                  {subLink.label}
-                                </span>
-                              ),
+                          <h4
+                            className={`pm-drawer-subheading${sub.textOnly || !sub.href ? " pm-drawer-subheading--text" : ""}`}
+                          >
+                            {sub.textOnly || !sub.href ? (
+                              sub.heading
+                            ) : (
+                              <Link href={sub.href} onClick={closeAll}>
+                                {sub.heading}
+                              </Link>
                             )}
-                          </div>
+                          </h4>
+                          {sub.links.length > 0 ? (
+                            <div className="pm-drawer-sublist">
+                              {sub.links.map((subLink) =>
+                                "href" in subLink ? (
+                                  <NavAnchor
+                                    key={subLink.label}
+                                    link={subLink}
+                                    onNavigate={closeAll}
+                                  />
+                                ) : (
+                                  <span
+                                    key={subLink.label}
+                                    className="pm-drawer-subtext"
+                                  >
+                                    {subLink.label}
+                                  </span>
+                                ),
+                              )}
+                            </div>
+                          ) : null}
                         </div>
                       ))}
                     </div>

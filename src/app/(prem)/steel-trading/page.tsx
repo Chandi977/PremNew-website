@@ -61,10 +61,6 @@ export default function SteelTradingPage() {
           label: "Coils / Processed Steel",
           href: "/steel-trading/coils-processed-steel",
         },
-        {
-          label: "Steel Trading Businesses",
-          href: "/steel-trading/steel-trading-businesses",
-        },
       ]}
     ></BusinessDetailPage>
     </>

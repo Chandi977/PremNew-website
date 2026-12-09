@@ -40,7 +40,7 @@ export function InfrastructurePage() {
       image={`${root}/journey-06-sheet-metal-manufacturing-photograph.jpg`}
       alt="Production machinery and tool room inside Prem Industries India Limited"
       primaryHref="#infra-overview"
-      primaryLabel="ESTABLISHED IN 1966"
+      primaryLabel="ESTABLISHED IN 1977"
     />
 
     <ScrollReveal>

@@ -71,10 +71,6 @@ export default function CoilsProcessedSteelPage() {
           label: "Pipes & Hollow Sections",
           href: "/steel-trading/pipes-hollow-sections",
         },
-        {
-          label: "Steel Trading Businesses",
-          href: "/steel-trading/steel-trading-businesses",
-        },
       ]}
     />
     <p className="product-seo-intro">We supply GP coil supplier and HR coil supplier products as processed steel coils and cut to length sheets providers. Our steel coil processing India operations include slit coils supplier services and GP HR coil trader capabilities for stamping, forming, and fabrication supply chains.</p>

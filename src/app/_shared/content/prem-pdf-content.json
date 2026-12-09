@@ -10,11 +10,11 @@
   },
   "company": {
     "name": "Prem Industries India Limited",
-    "established": "1966",
+    "established": "1977",
     "disciplines": "Corrugation - Offset Print - Rigid Boxes - Flexible Solutions - Labels & Tapes - Steel - Metal Components",
     "intro": "Prem Industries provides world-class packaging solutions such as corrugated boxes, luxury boxes, flexible laminates, mono cartons, e-commerce packaging, and outer cartons. Our mission is to provide a company with tailor-made solutions as well as the flexibility to fill orders of all sizes and to consistently provide a superior product to our customers.",
     "about": [
-      "Established in 1966, Prem Industries India Limited stands as a pioneering force in the realm of product packaging solutions. From its inception, the company has been dedicated to innovation, quality, and client satisfaction, earning a stellar reputation in the industry. With an unwavering commitment to excellence, we specialize in an array of packaging offerings, catering to diverse industry needs worldwide.",
+      "Established in 1977, Prem Industries India Limited stands as a pioneering force in the realm of product packaging solutions. From its inception, the company has been dedicated to innovation, quality, and client satisfaction, earning a stellar reputation in the industry. With an unwavering commitment to excellence, we specialize in an array of packaging offerings, catering to diverse industry needs worldwide.",
       "We have a distinguished entity within the market, deeply involved in the production and trading of a wide variety of packaging items. Within our range, you'll find Corrugated Boxes, Rigid Boxes, Duplex Boxes, Pouches, Mailer Bags, Labels, Tapes, and more. These offerings are widely recognized and valued for their impeccable finish, durability, tamper resistance, reliability, and low maintenance.",
       "Moreover, our steel fabrication division, equipped with cutting-edge facilities, delivers precision-engineered components across industries. From intricate designs to sturdy structures, our expertise ensures top-notch quality and timely deliveries, cementing our reputation for excellence.",
       "We craft our products using premium quality raw materials and state-of-the-art technology, strictly adhering to established quality standards and norms. Sourcing materials from the most reputable vendors ensures the integrity of our components. To accommodate large-scale and urgent orders, our well-equipped manufacturing units are geared to meet customer demands efficiently."
@@ -56,7 +56,7 @@
     ],
     "timeline": [
       {
-        "year": "1966",
+        "year": "1977",
         "event": "Prem Industries India Limited is established."
       },
       {
@@ -533,7 +533,7 @@
       },
       {
         "from": "Years of Experience",
-        "text": "Established in 1966"
+        "text": "Established in 1977"
       },
       {
         "from": "Back to About Us Business Evolution",
@@ -584,8 +584,8 @@
         "to": "company.mission"
       },
       {
-        "from": "By Established in 1966 Advanced Machinery B2B Partners",
-        "text": "Established in 1966"
+        "from": "By Established in 1977 Advanced Machinery B2B Partners",
+        "text": "Established in 1977"
       },
       {
         "from": "Built for B2B Demand",
@@ -1152,11 +1152,11 @@
       "index-1.html": [
         {
           "from": "<a class=\"discover\" href=\"/services\">Years of Experience</a>",
-          "text": "<a class=\"discover\" href=\"/services\">Established in 1966</a>"
+          "text": "<a class=\"discover\" href=\"/services\">Established in 1977</a>"
         },
         {
           "from": "<p>Years of Experience</p>",
-          "text": "<p>Established in 1966</p>"
+          "text": "<p>Established in 1977</p>"
         },
         {
           "from": "<a href=\"https://industify.frenify.net/1/contact/\">Core Strengths What Sets Prem Industries India Limited Apart</a>",

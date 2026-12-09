@@ -211,7 +211,7 @@ export const manufacturingUnits: ManufacturingUnit[] = [
 // ---------------------------------------------------------------------------
 
 export const infrastructureStats = [
-  { value: "1966", label: "Established" },
+  { value: "1977", label: "Established" },
   { value: "04", label: "Manufacturing Units" },
   { value: "03", label: "Industrial Locations" },
 ];

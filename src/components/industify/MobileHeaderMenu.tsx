@@ -128,7 +128,7 @@ function MobileSubmenu({
         if (item.kind === "group") {
           return (
             <li key={`mobile-group-${item.heading}-${index}`} className="pm-mobile-group">
-              {item.textOnly ? (
+              {item.textOnly || !item.href ? (
                 <span className="pm-mobile-group-heading">{item.heading}</span>
               ) : (
                 <NavAnchor
@@ -141,7 +141,7 @@ function MobileSubmenu({
                 <ul className="pm-mobile-subgroups">
                   {item.subGroups.map((subGroup, subIndex) => (
                     <li key={`mobile-subgroup-${subGroup.heading}-${subIndex}`} className="pm-mobile-subgroup">
-                      {subGroup.textOnly ? (
+                      {subGroup.textOnly || !subGroup.href ? (
                         <span className="pm-mobile-subgroup-heading">{subGroup.heading}</span>
                       ) : (
                         <NavAnchor
@@ -150,29 +150,31 @@ function MobileSubmenu({
                           onClick={onNavigate}
                         />
                       )}
-                      <ul className="pm-mobile-subgroup-links">
-                        {subGroup.links.map((entry, linkIndex) => {
-                          if (entry.kind === "text") {
+                      {subGroup.links.length > 0 && (
+                        <ul className="pm-mobile-subgroup-links">
+                          {subGroup.links.map((entry, linkIndex) => {
+                            if (entry.kind === "text") {
+                              return (
+                                <li key={`mobile-subtext-${entry.label}-${linkIndex}`}>
+                                  <span className="pm-mobile-sublink">{entry.label}</span>
+                                </li>
+                              );
+                            }
+                            const active =
+                              !entry.external && normalizePath(entry.href) === currentPath;
                             return (
-                              <li key={`mobile-subtext-${entry.label}-${linkIndex}`}>
-                                <span className="pm-mobile-sublink">{entry.label}</span>
+                              <li key={`mobile-sublink-${entry.label}-${entry.href}-${linkIndex}`}>
+                                <NavAnchor
+                                  item={entry}
+                                  onClick={onNavigate}
+                                  ariaCurrent={active ? "page" : undefined}
+                                  className={`pm-mobile-sublink${active ? " is-active" : ""}`}
+                                />
                               </li>
                             );
-                          }
-                          const active =
-                            !entry.external && normalizePath(entry.href) === currentPath;
-                          return (
-                            <li key={`mobile-sublink-${entry.label}-${entry.href}-${linkIndex}`}>
-                              <NavAnchor
-                                item={entry}
-                                onClick={onNavigate}
-                                ariaCurrent={active ? "page" : undefined}
-                                className={`pm-mobile-sublink${active ? " is-active" : ""}`}
-                              />
-                            </li>
-                          );
-                        })}
-                      </ul>
+                          })}
+                        </ul>
+                      )}
                     </li>
                   ))}
                 </ul>

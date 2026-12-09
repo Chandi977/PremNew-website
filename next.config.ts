@@ -40,6 +40,8 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  // Note: Next.js 16 removed 'outputDir' and 'buildProfiling' options.
+  // Profiling is not generated as a separate JSON file by default in this version.
 };
 
 export default nextConfig;

@@ -105,6 +105,36 @@ const AWARDS = [
   },
 ];
 
+const FEATURED_CARDS = [
+  {
+    label: "QUALITY & ASSURANCE",
+    title: "Quality systems, testing and process control.",
+    description:
+      "Explore our quality assurance standards, in-house laboratory testing and documented inspection controls.",
+    href: "/quality",
+    img: "/img/consistency-v2/research-05-prem-quality-testing-laboratory.jpg",
+    alt: "Prem quality-control laboratory",
+  },
+  {
+    label: "INFRASTRUCTURE",
+    title: "Manufacturing capabilities built for repeatable quality.",
+    description:
+      "Explore the facilities, machinery and manufacturing systems that support industrial production.",
+    href: "/infrastructure",
+    img: "/img/consistency-v2/journey-06-sheet-metal-manufacturing-photograph.jpg",
+    alt: "Sheet metal manufacturing photograph",
+  },
+  {
+    label: "OUR CLIENTS",
+    title: "Long-term partnerships with leading brands.",
+    description:
+      "Discover the OEMs, consumer brands and industrial leaders we supply across India.",
+    href: "/clients",
+    img: "/img/consistency-v2/journey-07-collaborative-design-team-from-prem-catalogue.jpg",
+    alt: "Collaborative design team imagery from the company catalogue",
+  },
+];
+
 export default function AwardsPage({
   heroImage = "/awards/awards-banner.jpg",
   heroImageAlt = "Prem Industries Awards and Recognition",
@@ -270,6 +300,35 @@ export default function AwardsPage({
             <Link className="q-text-link" href="/contact">
               Request certification documents →
             </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="q-featured q-section">
+        <div className="q-shell">
+          <h2>Featured</h2>
+          <div className="q-featured-grid">
+            {FEATURED_CARDS.map((card) => (
+              <article key={card.label} className="q-feature">
+                <Link className="q-feature-visual" href={card.href}>
+                  <Image
+                    src={card.img}
+                    alt={card.alt}
+                    fill
+                    sizes="(max-width: 650px) 100vw, 33vw"
+                  />
+                  <span className="q-feature-label">{card.label}</span>
+                </Link>
+                <div className="q-by">
+                  By <Link href="/">Prem Industries India Limited</Link>
+                </div>
+                <h3>{card.title}</h3>
+                <p>{card.description}</p>
+                <Link className="q-button" href={card.href}>
+                  Read More →
+                </Link>
+              </article>
+            ))}
           </div>
         </div>
       </section>

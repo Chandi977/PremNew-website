@@ -23,7 +23,7 @@ const ui = siteUiCopy.footer;
 const { phone, website } = pdfCopy;
 
 const COMPANY_DESCRIPTION =
-  "Established in 1966, Prem Industries India Limited is a diversified manufacturing group delivering innovative packaging, injection moulding, sheet metal and engineering solutions across industries.";
+  "Established in 1977, Prem Industries India Limited is a diversified manufacturing group delivering innovative packaging, injection moulding, sheet metal and engineering solutions across industries.";
 
 const SOCIAL_ICONS: Record<string, React.ReactNode> = {
   LinkedIn: <Linkedin size={16} strokeWidth={1.6} aria-hidden="true" />,

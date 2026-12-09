@@ -38,7 +38,7 @@ export type NavGroupLink = NavLink | TextNavEntry;
 export type NavGroup = {
   kind: "group";
   heading: string;
-  href: `/${string}`;
+  href?: `/${string}`;
   links: NavGroupLink[];
   subGroups?: NavGroup[];
   readMore?: string;
@@ -74,12 +74,17 @@ const textItem = (label: string): TextNavEntry => ({
 
 const group = (
   heading: string,
-  href: `/${string}`,
+  href: `/${string}` | undefined,
   links: NavGroupLink[],
   subGroups?: NavGroup[],
   readMore?: string,
   textOnly?: boolean,
 ): NavGroup => ({ kind: "group", heading, href, links, subGroups, readMore, textOnly });
+
+const textGroup = (
+  heading: string,
+  links: NavGroupLink[],
+): NavGroup => ({ kind: "group", heading, links, textOnly: true });
 
 export const premIndustriesNav: NavItem[] = [
   // Logo links to / (handled in header); no separate "Home" text item on desktop.
@@ -88,8 +93,9 @@ export const premIndustriesNav: NavItem[] = [
     href: "/about",
     children: [
       internalLink("Company Overview", "/about"),
+      internalLink("Leadership", "/leadership"),
       internalLink("Our Journey", "/about/our-journey"),
-      internalLink("Our Principles", "/about/growth-and-investment"),
+      internalLink("Growth and Investment", "/about/growth-and-investment"),
       internalLink("Our Clients", "/clients"),
     ],
   },
@@ -133,12 +139,12 @@ export const premIndustriesNav: NavItem[] = [
         internalLink("Pipes & Hollow Sections", "/steel-trading/pipes-hollow-sections"),
       ], undefined, "/sheet-metal-components"),
       group("Other Group Businesses", "/sectors", [], [
-        group("Steel Trading Businesses", "/steel-trading/steel-trading-businesses", [
+        textGroup("Steel Trading Businesses", [
           textItem("Mangaldeep Steels"),
           textItem("Premhari"),
           externalLink("PH Steels", "https://www.phsteel.in/"),
           externalLink("Dream Metplast", "https://www.dreammetplast.com/"),
-        ], undefined, undefined, true),
+        ]),
         group("Retail Sector", "/sectors/retail", [
           textItem("Prem Paints"),
           textItem("Nourishing Foods"),
@@ -148,6 +154,9 @@ export const premIndustriesNav: NavItem[] = [
         group("Construction Sector", "/sectors/construction", [
           textItem("Ved Kranti Constructions"),
         ], undefined, undefined, true),
+        textGroup("Overseas Office", [
+          textItem("Dubai | Prin Paper"),
+        ]),
       ], undefined, true),
     ],
   },

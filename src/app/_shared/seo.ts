@@ -269,7 +269,7 @@ export function defaultKeywordsFor(route: string): string[] {
       "Prem Industries India Limited company profile",
       "About Prem Industries India Limited",
       "manufacturing company history India",
-      "Prem Industries established 1966",
+      "Prem Industries established 1977",
       "industrial manufacturing group India",
     ],
     "/about/our-journey": [
@@ -467,7 +467,6 @@ export function defaultKeywordsFor(route: string): string[] {
     "/steel-trading/plates-sheets",
     "/steel-trading/pipes-hollow-sections",
     "/steel-trading/coils-processed-steel",
-    "/steel-trading/steel-trading-businesses",
   ];
   if (steelTradingSubRoutes.includes(route)) {
     return [

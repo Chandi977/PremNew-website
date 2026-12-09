@@ -93,7 +93,7 @@ export function ProductsNavItem({
 
         {groups.map((group, index) => (
           <li className="product-group" key={`group-${group.heading}-${index}`}>
-            {group.textOnly ? (
+            {group.textOnly || !group.href ? (
               <span className="menu-heading menu-heading--text">{group.heading}</span>
             ) : (
               <NavAnchor
@@ -105,7 +105,7 @@ export function ProductsNavItem({
               <ul className="sub-group-list">
                 {group.subGroups.map((subGroup, subIndex) => (
                   <li key={`subgroup-${subGroup.heading}-${subIndex}`}>
-                    {subGroup.textOnly ? (
+                    {subGroup.textOnly || !subGroup.href ? (
                       <span className="sub-menu-heading sub-menu-heading--text">
                         {subGroup.heading}
                       </span>
@@ -115,28 +115,30 @@ export function ProductsNavItem({
                         className="sub-menu-heading"
                       />
                     )}
-                    <ul>
-                      {subGroup.links.map((link, linkIndex) => (
-                        <li key={`subgrouplink-${link.label}-${linkIndex}`}>
-                          {link.kind === "text" ? (
-                            <span className="sub-group-text">{link.label}</span>
-                          ) : link.external ? (
-                            <a
-                              href={link.href}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="pm-external-group-link"
-                              aria-label={`${link.label} (opens in a new tab)`}
-                            >
-                              <span>{link.label}</span>
-                              <ExternalLink size={12} strokeWidth={2} aria-hidden="true" />
-                            </a>
-                          ) : (
-                            <NavAnchor item={link} />
-                          )}
-                        </li>
-                      ))}
-                    </ul>
+                    {subGroup.links.length > 0 && (
+                      <ul>
+                        {subGroup.links.map((link, linkIndex) => (
+                          <li key={`subgrouplink-${link.label}-${linkIndex}`}>
+                            {link.kind === "text" ? (
+                              <span className="sub-group-text">{link.label}</span>
+                            ) : link.external ? (
+                              <a
+                                href={link.href}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="pm-external-group-link"
+                                aria-label={`${link.label} (opens in a new tab)`}
+                              >
+                                <span>{link.label}</span>
+                                <ExternalLink size={12} strokeWidth={2} aria-hidden="true" />
+                              </a>
+                            ) : (
+                              <NavAnchor item={link} />
+                            )}
+                          </li>
+                        ))}
+                      </ul>
+                    )}
                   </li>
                 ))}
               </ul>

@@ -562,32 +562,6 @@ export const infoPages = {
       },
     ],
   },
-  "/steel-trading/steel-trading-businesses": {
-    route: "/steel-trading/steel-trading-businesses",
-    navLabel: "Steel Trading Businesses",
-    title: "Steel Trading Businesses",
-    lede: "PH Steel is the dedicated group entity for steel trading and supply.",
-    keywords: [
-      "PH Steel trading",
-      "steel trading business India",
-      "steel supply company",
-      "OEM steel supplier",
-      "steel trading Delhi NCR",
-      "PH Steel group entity",
-    ],
-    heroImage: "/home/sector-steelsector.jpg",
-    heroImageAlt: "Steel trading business at Prem Industries India Limited",
-    sections: [
-      {
-        id: "steel-trading-businesses-overview",
-        title: "Steel Trading Businesses",
-        paragraphs: [
-          "PH Steel is the dedicated group entity for steel trading and supply. Visit PH Steel for product specifications, grades, dimensions, standards and enquiry information.",
-          "The corporate site distinguishes steel manufacturing from steel trading and links PH Steel as a separate steel-trading business/site.",
-        ],
-      },
-    ],
-  },
   "/injection-molding/custom-injection-moulding": {
     route: "/injection-molding/custom-injection-moulding",
     navLabel: "Custom Injection Moulding",

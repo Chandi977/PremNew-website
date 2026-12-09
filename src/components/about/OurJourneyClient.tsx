@@ -292,7 +292,7 @@ export function OurJourneyClient({
             >
               From a pioneering corrugation setup to a diversified manufacturing group, Prem
               Industries has grown through innovation, quality and long-term partnerships since
-              1966.
+              1977.
             </motion.p>
 
             <motion.div
@@ -303,7 +303,7 @@ export function OurJourneyClient({
             >
               <div className="oj-hero-fact">
                 <span className="oj-hero-fact-kicker">Established</span>
-                <strong className="oj-hero-fact-value">1966</strong>
+                <strong className="oj-hero-fact-value">1977</strong>
               </div>
               <div className="oj-hero-fact-divider" aria-hidden="true" />
               <div className="oj-hero-fact">

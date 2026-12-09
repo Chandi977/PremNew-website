@@ -279,7 +279,7 @@ function getDivisionDefaults(divisionLabel?: string): {
     eyebrow: divisionLabel || "Prem Industries",
     facilityImage: "/home/Innovation.jpg",
     facilityTitle: "Industrial Manufacturing & Quality Operations",
-    stripValue: "1966",
+    stripValue: "1977",
     stripLabel: "ESTABLISHED",
     stripVertical: "PREM INDUSTRIES INDIA LIMITED",
   };
@@ -311,10 +311,78 @@ export interface BuildProductGuideInput {
   related: Array<{ label: string; href: string }>;
 }
 
+function ensureMinimumRelated(
+  related: Array<{ label: string; href: string }>,
+  currentTitle: string,
+  divisionLabel?: string,
+): Array<{ label: string; href: string }> {
+  const seen = new Set<string>();
+  const normalizedTitle = currentTitle.trim().toLowerCase();
+  const result: Array<{ label: string; href: string }> = [];
+
+  for (const item of related) {
+    if (!seen.has(item.href) && item.label.trim().toLowerCase() !== normalizedTitle) {
+      seen.add(item.href);
+      result.push(item);
+    }
+  }
+
+  if (result.length >= 3) {
+    return result.slice(0, 3);
+  }
+
+  const lower = (divisionLabel ?? "").toLowerCase();
+  const fallbacks: Array<{ label: string; href: string }> =
+    lower.includes("steel") || lower.includes("metal")
+      ? [
+          {
+            label: "Sheet Metal Fabrication",
+            href: "/sheet-metal-components/sheet-metal-fabrication",
+          },
+          {
+            label: "Coils / Processed Steel",
+            href: "/steel-trading/coils-processed-steel",
+          },
+          {
+            label: "Plates & Sheets",
+            href: "/steel-trading/plates-sheets",
+          },
+          {
+            label: "Structural Steel",
+            href: "/steel-trading/structural-steel",
+          },
+        ]
+      : [];
+
+  for (const item of fallbacks) {
+    if (result.length >= 3) break;
+    if (!seen.has(item.href) && item.label.trim().toLowerCase() !== normalizedTitle) {
+      seen.add(item.href);
+      result.push(item);
+    }
+  }
+
+  for (const product of catalog.products) {
+    if (result.length >= 3) break;
+    const href = `/products/${product.slug}`;
+    if (!seen.has(href) && product.name.trim().toLowerCase() !== normalizedTitle) {
+      seen.add(href);
+      result.push({ label: product.name, href });
+    }
+  }
+
+  return result.slice(0, 3);
+}
+
 export function buildProductGuideFromProps(input: BuildProductGuideInput): ProductGuideContent {
   const defaults = getDivisionDefaults(input.divisionLabel);
   const icons: ProductGuideFormatItem["icon"][] = ["boxes", "trays", "pallets", "displays"];
   const primaryImage = input.image || defaults.facilityImage;
+  const resolvedRelated = ensureMinimumRelated(
+    input.related,
+    input.title,
+    input.divisionLabel,
+  );
 
   const topFeatures = input.features.slice(0, 4);
   const pillarFeatures =
@@ -329,7 +397,7 @@ export function buildProductGuideFromProps(input: BuildProductGuideInput): Produ
         input.paragraphs[0] ??
         `Industrial ${input.title.toLowerCase()} engineered for consistent manufacturing quality and repeat supply.`,
       badgeLabel: "Prem Industries India Limited",
-      badgeValue: "1966",
+      badgeValue: "1977",
       badgeCaption: "Established",
     },
     formats: (topFeatures.length > 0
@@ -390,7 +458,7 @@ export function buildProductGuideFromProps(input: BuildProductGuideInput): Produ
       lineAlt: defaults.facilityTitle,
       lineTitle: defaults.facilityTitle,
     },
-    relatedCards: input.related.slice(0, 3).map((item, idx) => ({
+    relatedCards: resolvedRelated.map((item, idx) => ({
       badge: String(idx + 1).padStart(2, "0"),
       category: defaults.eyebrow,
       title: item.label,

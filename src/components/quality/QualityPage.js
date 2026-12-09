@@ -57,6 +57,39 @@ const CORRUGATED_TESTS = [
   },
 ];
 
+const FEATURED_CARDS = [
+  {
+    label: "INFRASTRUCTURE",
+    title: "Manufacturing capabilities built for repeatable quality.",
+    description:
+      "Explore the facilities, machinery and manufacturing systems that support industrial production.",
+    href: "/infrastructure",
+    external: false,
+    img: "/img/consistency-v2/journey-06-sheet-metal-manufacturing-photograph.jpg",
+    alt: "Sheet metal manufacturing photograph",
+  },
+  {
+    label: "RESEARCH & DEVELOPMENT",
+    title: "Innovation in materials and processes.",
+    description:
+      "Our in-house R&D team combines expertise across packaging verticals to improve existing solutions and develop new ones.",
+    href: "/research-and-development",
+    external: false,
+    img: "/img/consistency-v2/journey-07-collaborative-design-team-from-prem-catalogue.jpg",
+    alt: "Collaborative design team imagery from the company catalogue",
+  },
+  {
+    label: "PACKAGING TECHNOLOGY",
+    title: "Precision in packaging production.",
+    description:
+      "Explore the company's packaging equipment, printing capabilities and product development approach.",
+    href: "https://prempackaging.com/packaging-technology",
+    external: true,
+    img: "/img/consistency-v2/journey-02-automated-corrugated-board-production-line.jpg",
+    alt: "5-ply automatic corrugated board line",
+  },
+];
+
 export default function QualityPage({
   title,
   heroImage = "/img/consistency-v2/infrastructure-06-sheet-metal-components-facility.jpg",
@@ -242,6 +275,63 @@ export default function QualityPage({
               </h2>
               <p>Quality checks at the heart of repeatable production.</p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="q-featured q-section">
+        <div className="q-shell">
+          <h2>Featured</h2>
+          <div className="q-featured-grid">
+            {FEATURED_CARDS.map((card) => (
+              <article key={card.label} className="q-feature">
+                {card.external ? (
+                  <a
+                    className="q-feature-visual"
+                    href={card.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <Image
+                      src={card.img}
+                      alt={card.alt}
+                      fill
+                      sizes="(max-width: 650px) 100vw, 33vw"
+                    />
+                    <span className="q-feature-label">{card.label}</span>
+                  </a>
+                ) : (
+                  <Link className="q-feature-visual" href={card.href}>
+                    <Image
+                      src={card.img}
+                      alt={card.alt}
+                      fill
+                      sizes="(max-width: 650px) 100vw, 33vw"
+                    />
+                    <span className="q-feature-label">{card.label}</span>
+                  </Link>
+                )}
+                <div className="q-by">
+                  By <Link href="/">Prem Industries India Limited</Link>
+                </div>
+                <h3>{card.title}</h3>
+                <p>{card.description}</p>
+                {card.external ? (
+                  <a
+                    className="q-button"
+                    href={card.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Read More →
+                  </a>
+                ) : (
+                  <Link className="q-button" href={card.href}>
+                    Read More →
+                  </Link>
+                )}
+              </article>
+            ))}
           </div>
         </div>
       </section>

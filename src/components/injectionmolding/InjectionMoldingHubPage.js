@@ -24,7 +24,7 @@ const injectionFaqs = [
   {
     question: "When was Prem Industries India Limited established?",
     answer:
-      "Established in 1966, Prem Industries India Limited stands as a pioneering force in the realm of product packaging solutions.",
+      "Established in 1977, Prem Industries India Limited stands as a pioneering force in the realm of product packaging solutions.",
   },
   {
     question: "What manufacturing footprint does Prem have?",

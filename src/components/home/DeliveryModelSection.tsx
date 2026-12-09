@@ -82,7 +82,7 @@ export function DeliveryModelSection() {
                         India Limited
                       </p>
                       <div className="pm-delivery-banner-stat">
-                        <strong>1966</strong>
+                        <strong>1977</strong>
                         <span>
                           Established
                           <br />

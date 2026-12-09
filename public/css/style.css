@@ -5950,13 +5950,17 @@ blockquote{
 	min-height: 26px;
 }
 .fn_cs_info_list .icon{
-	width: 30px;
-	height: 30px;
-	border: 2px solid #d4141a;
-	color: #d4141a;
-	display: block;
+	width: 34px;
+	height: 34px;
+	border-radius: 50%;
+	border: 1.5px solid #d4141a;
+	background: rgba(212, 20, 26, 0.14);
+	color: #ffffff;
+	display: flex;
+	align-items: center;
+	justify-content: center;
 	position: absolute;
-	top: 6px;
+	top: 4px;
 	left: 0px;
 }
 .fn_cs_info_list .fn__svg{
