@@ -66,7 +66,7 @@ const LEADERS: LeaderProfile[] = [
   },
   {
     id: "atul-nayyar",
-    name: "Atul Nayyar",
+    name: "Atul Nayar",
     role: "VP - Production",
     groupLabel: "Executive Leadership",
     experienceBadge: "28 years of experience",

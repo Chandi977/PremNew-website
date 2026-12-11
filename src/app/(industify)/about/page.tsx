@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import Image from "next/image";
-import { Award, Cpu, Leaf } from "lucide-react";
+import { Cog, Factory, PackageCheck } from "lucide-react";
 import { Open_Sans, Rubik } from "next/font/google";
 
 import {
@@ -140,7 +140,7 @@ export default function AboutPage() {
                   <li>
                     <div className="item">
                       <span className="icon" aria-hidden="true">
-                        <Award size={16} strokeWidth={2.2} />
+                        <Factory size={20} strokeWidth={1.9} />
                       </span>
                       <h3>Prem Industries India Limited</h3>
                       <p>Established in 1977</p>
@@ -149,7 +149,7 @@ export default function AboutPage() {
                   <li>
                     <div className="item">
                       <span className="icon" aria-hidden="true">
-                        <Cpu size={16} strokeWidth={2.2} />
+                        <Cog size={20} strokeWidth={1.9} />
                       </span>
                       <h3>Advanced Technology Integration</h3>
                       <p></p>
@@ -158,7 +158,7 @@ export default function AboutPage() {
                   <li>
                     <div className="item">
                       <span className="icon" aria-hidden="true">
-                        <Leaf size={16} strokeWidth={2.2} />
+                        <PackageCheck size={20} strokeWidth={1.9} />
                       </span>
                       <h3></h3>
                       <p>

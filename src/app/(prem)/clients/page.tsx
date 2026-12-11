@@ -4,14 +4,12 @@ import { Rubik, Open_Sans } from "next/font/google";
 
 import type { Metadata } from "next";
 
-import { CLIENTS_DATA, CLIENT_COUNT, PARTNERSHIP_HIGHLIGHTS, NETWORK_HIGHLIGHTS } from "@/app/_shared/clients-data";
+import { CLIENTS_DATA } from "@/app/_shared/clients-data";
 import {
   ClientsHero,
+  ClientsInteractiveShowcase,
   PartnershipHighlights,
-  ClientLogoGrid,
-  ClientNetworkSummary,
 } from "@/components/clients";
-import { AboutSectionReveal } from "@/components/about/AboutFirstFold";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 import "./clients.css";
@@ -52,7 +50,14 @@ export const metadata: Metadata = {
     description:
       "Prem Industries clients include B2B procurement teams, OEM programs and industrial buyers across packaging, sheet metal, injection moulding and steel processing.",
     url: "/clients",
-    images: [{ url: "/clients/banner.jpg", width: 1920, height: 363, alt: "Prem Industries client network" }],
+    images: [
+      {
+        url: "/clients/banner.jpg",
+        width: 1920,
+        height: 363,
+        alt: "Prem Industries client network",
+      },
+    ],
     locale: "en_IN",
   },
   twitter: {
@@ -70,7 +75,7 @@ const breadcrumbItems = [
 
 export default function ClientsPage() {
   return (
-    <div className={`clients-page ${rubik.variable} ${openSans.variable}`}>
+    <article className={`clients-page ${rubik.variable} ${openSans.variable}`}>
       <SeoPageScripts
         route={route}
         title="Prem Industries Clients | Industrial Manufacturing Partners"
@@ -78,6 +83,7 @@ export default function ClientsPage() {
         breadcrumbs={breadcrumbItems}
         image="/clients/banner.jpg"
       />
+
       <div className="site-shell-tight">
         <nav aria-label="Breadcrumb" className="clients-breadcrumb">
           <ol>
@@ -90,7 +96,10 @@ export default function ClientsPage() {
                   ) : (
                     <>
                       <Link href={crumb.href}>{crumb.label}</Link>
-                      <span className="clients-breadcrumb-sep" aria-hidden="true">
+                      <span
+                        className="clients-breadcrumb-sep"
+                        aria-hidden="true"
+                      >
                         /
                       </span>
                     </>
@@ -101,32 +110,15 @@ export default function ClientsPage() {
           </ol>
         </nav>
       </div>
+
       <ClientsHero
         heroImage="/clients/banner.jpg"
-        heroImageAlt="Business partners shaking hands"
+        heroImageAlt="Prem Industries business and manufacturing partnership"
       />
-      <PartnershipHighlights highlights={PARTNERSHIP_HIGHLIGHTS} />
-      <section className="clients-section clients-intro" aria-labelledby="clients-showcase-heading">
-        <div className="site-shell-tight">
-          <AboutSectionReveal>
-            <div className="clients-section-head">
-              <h2 id="clients-showcase-heading" className="clients-showcase-heading">
-                Our Clients
-              </h2>
-              <p className="clients-showcase-description">
-                Our client network spans consumer goods, packaging, retail,
-                e-commerce, automotive, consumer appliances, electronics and
-                industrial manufacturing sectors.
-              </p>
-            </div>
-          </AboutSectionReveal>
-          <ClientLogoGrid clients={CLIENTS_DATA} />
-        </div>
-      </section>
-      <ClientNetworkSummary
-        highlights={NETWORK_HIGHLIGHTS}
-        totalClients={CLIENT_COUNT}
-      />
-    </div>
+
+      <ClientsInteractiveShowcase clients={CLIENTS_DATA} />
+
+      <PartnershipHighlights />
+    </article>
   );
 }

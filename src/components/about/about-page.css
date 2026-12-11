@@ -186,6 +186,30 @@
   background-color: #b01015;
 }
 
+.about-page-wrapper .fn_cs_info_list .item {
+  padding-left: 58px;
+}
+
+.about-page-wrapper .fn_cs_info_list .icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid rgba(212, 20, 26, 0.55);
+  background: rgba(212, 20, 26, 0.14);
+  color: #ffffff;
+  top: 2px;
+  transition:
+    background-color 200ms cubic-bezier(0.4, 0, 0.2, 1),
+    border-color 200ms cubic-bezier(0.4, 0, 0.2, 1),
+    transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.about-page-wrapper .fn_cs_info_list .item:hover .icon {
+  background: var(--color-brand-red);
+  border-color: var(--color-brand-red);
+  transform: translateY(-2px);
+}
+
 @media (max-width: 767px) {
   .about-page-wrapper .about-hero-fold .fn_cs_hero_header {
     height: calc(100dvh - var(--pm-hero-offset, 175px));
