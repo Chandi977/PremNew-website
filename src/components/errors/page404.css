@@ -100,6 +100,7 @@
 .page404-btn:hover {
   background: var(--color-brand-navy-deep);
   border-color: var(--color-brand-navy-deep);
+  color: #ffffff;
 }
 
 .page404-btn--secondary {

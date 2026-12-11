@@ -1315,7 +1315,7 @@ a:focus {
 	line-height: 40px;
 	line-height: 42px;
 	padding: 0px 60px 0px 40px;
-	background-color: #081225;
+	background-color: #14254c;
 	color: #fff;
 	font-weight: 500;
 	letter-spacing: .5px;
@@ -1326,7 +1326,7 @@ a:focus {
 }
 .industify_fn_service_list .read_more a:after{
 	border-top: 40px solid transparent;
-	border-right: 20px solid #081225;
+	border-right: 20px solid #14254c;
 	content: '';
 	position: absolute;
 	right: 100%;
@@ -2593,7 +2593,7 @@ a:focus {
 .industify_fn_postlist .read_holder a{
 	display: inline-block;
     border-radius: 3px;
-    background-color: #081225;
+    background-color: #14254c;
     color: #fff;
     text-decoration: none;
     font-size: 14px;
@@ -3138,14 +3138,14 @@ blockquote{
 	float: left;
 	clear: both;
 	position: relative;
-	background-color: #081225;
+	background-color: #14254c;
 }
 .industify_fn_footer .footer_bottom_in{
 	width: 100%;
 	float: left;
 	clear: both;
 	position: relative;
-	background-color: #081225;
+	background-color: #14254c;
 	padding: 61px 60px 63px 0px;
 }
 .industify_fn_footer .bottom_widget{
@@ -5628,7 +5628,7 @@ blockquote{
 .fn_cs_triple_blog_modern .t_footer a{
 	display: inline-block;
 	border-radius: 3px;
-	background-color: #081225;
+	background-color: #14254c;
 	color: #fff;
 	text-decoration: none;
 	font-size: 14px;
@@ -5908,7 +5908,7 @@ blockquote{
 	float: left;
 	clear: both;
 	padding-top: 40px;
-	background-color: #081225;
+	background-color: #14254c;
 }
 .fn_cs_info_list .list{
 	width: 100%;
@@ -6031,9 +6031,9 @@ blockquote{
 	min-width: -webkit-calc(50% - 40px);
 	position: relative;
 	padding-right: 14%;
-	background-color: #081225;
-	padding-top: 150px;
-	padding-bottom: 150px;
+	background-color: #0c1324;
+	padding-top: 130px;
+	padding-bottom: 130px;
 	display: flex;
 	align-items: center;
 	flex-direction: column;
@@ -6046,7 +6046,7 @@ blockquote{
 	left: -3000px;
 	content: '';
 	bottom: 0px;
-	background-color: #081225;
+	background-color: #0c1324;
 }
 .fn_cs_info_rating .middle_part{
 	width: 80px;
@@ -6062,23 +6062,21 @@ blockquote{
 	min-width: -webkit-calc(50% - 40px);
 }
 .fn_cs_info_rating .left_part h3{
-	margin: 0px;
+	margin: 0px 0px 24px 0px !important;
 	padding: 0px;
-	font-size: 24px;
-	line-height: 32px;
-	font-weight: 400;
-	letter-spacing: 0px;
-	color: #eee;
-	margin-bottom: 25px;
+	font-size: 26px;
+	line-height: 1.3;
+	font-weight: 500;
+	letter-spacing: -0.01em;
+	color: #eeeeee;
 }
 .fn_cs_info_rating .left_part p{
-	margin: 0px;
+	margin: 0px 0px 34px 0px !important;
 	padding: 0px;
-	font-size: 14px;
+	font-size: 14.5px;
 	line-height: 1.7;
 	letter-spacing: 0px;
-	margin-bottom: 34px;
-	color: #ccc;
+	color: #cccccc;
 }
 .fn_cs_info_rating .l_video,
 .fn_cs_info_rating .title_holder{
@@ -6109,11 +6107,12 @@ blockquote{
 .fn_cs_info_rating .l_video .icon img,
 .fn_cs_info_rating .l_video .icon svg{
 	position: absolute;
-	width: 8px;
-	height: 8px;
+	width: 9px;
+	height: 9px;
 	left: 50%;
 	top: 50%;
-	margin: -4px 0px 0px -4px;
+	margin: -4.5px 0px 0px -3.5px;
+	filter: brightness(0) invert(1);
 }
 .fn_cs_info_rating .l_video .text{
 	font-weight: 400;
@@ -6125,8 +6124,12 @@ blockquote{
 	white-space: nowrap;
 	overflow: hidden;
 	text-overflow: ellipsis;
-	font-size: 18px;
+	font-size: 17px;
 	max-width: 100%;
+	transition: color .2s ease;
+}
+.fn_cs_info_rating .l_video > span:hover .text{
+	color: #ffffff;
 }
 .fn_cs_info_rating .l_video .text:after{
 	content: '';
@@ -6192,32 +6195,34 @@ blockquote{
 	color: #fff;
 	position: relative;
 }
-.fn_cs_info_rating .rating_holder svg{
+.fn_cs_info_rating .rating_holder svg,
+.fn_cs_info_rating .rating_holder img.fn__svg{
 	width: 36px;
-	height: 36px;
+	height: auto;
+	display: block;
 	position: relative;
-	margin-top: -11px;
+	margin: 2px auto 8px;
+	filter: brightness(0) invert(1);
 }
 .fn_cs_info_rating h3.rating_number{
-	margin: 0px;
+	margin: 0px 0px 5px 0px !important;
 	padding: 0px;
 	font-size: 24px;
+	line-height: 1.1;
 	letter-spacing: -0.25px;
-	font-weight: 500;
-	color: #fff;
+	font-weight: 600;
+	color: #ffffff;
 	position: relative;
-	margin-top: -7px;
-	margin-bottom: 5px;
 }
 .fn_cs_info_rating h3.rating_text{
-	margin: 0px;
+	margin: 0px !important;
 	padding: 0px;
 	font-size: 10px;
-	line-height: 14px;
+	line-height: 13px;
 	text-transform: uppercase;
-	letter-spacing: 0px;
-	font-weight: 400;
-	color: #fff;
+	letter-spacing: 0.04em;
+	font-weight: 500;
+	color: #ffffff;
 }
 .fn_cs_info_rating .r_header{
 	position: absolute;
@@ -7222,7 +7227,7 @@ blockquote{
 	bottom: 0px;
 	z-index: 5;
 	box-shadow: 10px 0px 40px rgba(0,0,0,0.08);
-	background-color: #081225;
+	background-color: #14254c;
 }
 .fn_cs_introduce .title_holder{
 	width: 100%;

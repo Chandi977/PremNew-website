@@ -268,7 +268,7 @@ export default function AboutPage() {
                         alt="svg"
                       />
                     </span>
-                    <span className="text">Behind Every</span>
+                    <span className="text">View Company Promo Video</span>
                   </span>
                 </div>
               </div>
@@ -277,15 +277,17 @@ export default function AboutPage() {
                   <div className="rating_holder">
                     <div className="r_header"></div>
                     <div className="r_footer"></div>
-                    <a href="#"></a>
-                    <img className="fn__svg" src="/svg/stars.svg" alt="svg" />
+                    <a href="#prem-excellence" aria-label="Prem Industries legacy"></a>
+                    <img className="fn__svg" src="/svg/stars.svg" alt="" />
+                    <h3 className="rating_number">50+</h3>
+                    <h3 className="rating_text">Years Legacy</h3>
                   </div>
                   <div
                     className="tagline_holder"
                     style={{ height: "310.969px" }}
                   >
                     <div className="tl_inner">
-                      <span></span>
+                      <span>Prem Industries Since 1977</span>
                     </div>
                   </div>
                 </div>

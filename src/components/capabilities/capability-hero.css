@@ -5,7 +5,7 @@
   overflow: hidden;
   display: flex;
   align-items: stretch;
-  background-color: #081225;
+  background-color: #14254c;
   color: #ffffff;
   --pm-cap-display: var(--font-cap-display, "Rubik", Arial, sans-serif);
   --pm-cap-sans: var(--font-cap-sans, "Open Sans", Arial, sans-serif);
@@ -70,22 +70,23 @@
 .pm-capability-hero h1.pm-cap-hero-title {
   margin: 0;
   font-family: var(--pm-cap-display);
-  font-size: clamp(2.25rem, 4.2vw, 3.8rem);
+  font-size: clamp(2.5rem, 5vw, 3.8rem);
   font-weight: 700;
-  letter-spacing: -0.03em;
-  line-height: 1.08;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  text-transform: none;
   color: #ffffff;
   text-wrap: balance;
 }
 
 .pm-capability-hero p.pm-cap-hero-desc {
   margin: 18px 0 0 0;
-  max-width: 52ch;
+  max-width: 54ch;
   font-family: var(--pm-cap-sans);
-  font-size: clamp(1rem, 1.12vw, 1.125rem);
+  font-size: clamp(1rem, 1.25vw, 1.1875rem);
   font-weight: 400;
   line-height: 1.7;
-  color: rgba(255, 255, 255, 0.9);
+  color: rgba(255, 255, 255, 0.92);
 }
 
 .pm-cap-hero-actions {

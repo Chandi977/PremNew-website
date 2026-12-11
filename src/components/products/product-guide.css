@@ -1,6 +1,6 @@
 .corrugated-guide {
   --ind-navy: #14254c;
-  --ind-navy-deep: #081225;
+  --ind-navy-deep: #14254c;
   --ind-navy-dark: #09132c;
   --ind-red: #d4141a;
   --ind-red-dark: #b01015;
@@ -111,6 +111,7 @@
 
 .ind-circle-btn:hover {
   background: var(--ind-red-dark);
+  color: #ffffff;
   transform: translateY(2px);
 }
 
@@ -221,18 +222,20 @@
 
 /* 3. Split Navy + About-style Ribbon Strip + Product Visual */
 .ind-rating-section {
+  position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1fr) 80px minmax(0, 1fr);
   min-height: 440px;
-  background: #081225;
+  background: #0c1324;
+  margin-top: 10px;
 }
 
 .ind-rating-left {
   display: flex;
   align-items: center;
   justify-content: flex-end;
-  padding: 64px 48px 64px 40px;
-  background: #081225;
+  padding: 72px 56px 72px 40px;
+  background: #0c1324;
 }
 
 .ind-rating-left-inner {
@@ -240,15 +243,15 @@
 }
 
 .ind-rating-left h2 {
-  margin-bottom: 18px;
+  margin-bottom: 20px;
   color: #eeeeee;
   font-size: clamp(1.65rem, 2.35vw, 2.15rem);
   font-weight: 500;
-  line-height: 1.25;
+  line-height: 1.28;
 }
 
 .ind-rating-left p {
-  margin-bottom: 28px;
+  margin-bottom: 32px;
   color: #cccccc;
   font-size: 0.95rem;
   line-height: 1.7;
@@ -260,7 +263,7 @@
   gap: 14px;
   color: #45a2df;
   font-family: "Rubik", Arial, sans-serif;
-  font-size: 1rem;
+  font-size: 1.05rem;
   font-weight: 400;
   text-decoration: none;
   transition: color 180ms ease;
@@ -273,8 +276,12 @@
   transition: border-color 180ms ease;
 }
 
+.ind-video-link:hover {
+  color: #ffffff;
+}
+
 .ind-video-link:hover > span:last-child {
-  border-bottom-color: #45a2df;
+  border-bottom-color: #ffffff;
 }
 
 .ind-video-circle {
@@ -285,17 +292,18 @@
   justify-content: center;
   border: 2px solid #999999;
   border-radius: 50%;
-  color: #999999;
+  color: #ffffff;
   transition: border-color 180ms ease, background-color 180ms ease, color 180ms ease;
 }
 
 .ind-video-link:hover .ind-video-circle {
   border-color: #45a2df;
-  background: rgba(69, 162, 223, 0.14);
+  background: rgba(69, 162, 223, 0.16);
   color: #ffffff;
 }
 
 .ind-rating-strip {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -305,48 +313,60 @@
 }
 
 .ind-strip-ribbon {
+  position: relative;
   width: 100%;
+  margin-top: -10px;
   padding: 16px 8px 24px;
   background: #d4141a;
   text-align: center;
   color: #ffffff;
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 12px), 0 100%);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 14px), 0 100%);
+}
+
+.ind-strip-stars {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 9px;
+  letter-spacing: 2px;
+  line-height: 1;
+  color: #ffffff;
 }
 
 .ind-strip-ribbon strong {
   display: block;
   font-family: "Rubik", Arial, sans-serif;
-  font-size: 1rem;
-  font-weight: 700;
-  line-height: 1.15;
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.1;
+  color: #ffffff;
   white-space: nowrap;
 }
 
-.ind-strip-ribbon span {
+.ind-strip-ribbon span:not(.ind-strip-stars) {
   display: block;
   margin-top: 4px;
-  font-size: 0.58rem;
-  font-weight: 700;
+  font-size: 0.6rem;
+  font-weight: 600;
   letter-spacing: 0.05em;
   text-transform: uppercase;
+  color: #ffffff;
   white-space: nowrap;
 }
 
 .ind-strip-line {
   width: 1px;
-  height: 24px;
+  height: 22px;
   margin: 14px 0 18px;
-  background: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.45);
 }
 
 .ind-strip-vertical {
   writing-mode: vertical-rl;
-  transform: rotate(180deg);
-  font-size: 0.64rem;
-  font-weight: 600;
+  font-size: 0.72rem;
+  font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.45);
+  color: #eeeeee;
   white-space: nowrap;
 }
 
@@ -532,6 +552,7 @@
 
 .ind-sticky-cta:hover {
   background: var(--ind-navy);
+  color: #ffffff;
   transform: translateY(-1px);
 }
 
@@ -896,7 +917,7 @@
   justify-content: center;
   padding: 10px 22px;
   border-radius: 3px;
-  background: #081225;
+  background: #14254c;
   color: var(--ind-white);
   font-family: "Rubik", Arial, sans-serif;
   font-size: 14px;

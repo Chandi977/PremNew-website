@@ -335,6 +335,7 @@
 .bd-cta-link:hover {
   background: var(--color-brand-navy-deep);
   border-color: var(--color-brand-navy-deep);
+  color: #ffffff;
   transform: translateY(-1px);
 }
 

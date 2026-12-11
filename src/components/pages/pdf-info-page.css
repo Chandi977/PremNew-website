@@ -96,11 +96,13 @@ article.pdf-info header.pdf-info-hero h1 {
 }
 
 .pdf-info-hero-panel > p {
-  max-width: 34rem;
+  max-width: 54ch;
   margin-top: 18px;
   color: rgba(255, 255, 255, 0.92);
-  font-size: clamp(1rem, 1.1vw, 1.25rem);
-  line-height: 1.72;
+  font-family: var(--font-sans);
+  font-size: clamp(1rem, 1.25vw, 1.1875rem);
+  font-weight: 400;
+  line-height: 1.7;
 }
 
 /* Shared editorial sections */

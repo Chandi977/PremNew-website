@@ -2,10 +2,14 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import { Open_Sans, Rubik } from "next/font/google";
 
-import { AboutSectionReveal, FirstFoldHero } from "@/components/about/AboutFirstFold";
+import { LEADERS } from "@/app/_shared/leadership-data";
+import {
+  AboutSectionReveal,
+  FirstFoldHero,
+} from "@/components/about/AboutFirstFold";
 
 import "./leadership.css";
 
@@ -23,77 +27,6 @@ const openSans = Open_Sans({
   display: "swap",
 });
 
-interface LeaderProfile {
-  id: string;
-  name: string;
-  role: string;
-  groupLabel: string;
-  experienceBadge: string;
-  experience: string;
-  education: string[];
-  image: string;
-  subjectSide: "left" | "right";
-}
-
-const LEADERS: LeaderProfile[] = [
-  {
-    id: "vishal-goel",
-    name: "Vishal Goel",
-    role: "Managing Director",
-    groupLabel: "Board of Directors",
-    experienceBadge: "24 years of experience",
-    experience:
-      "A strategic leader with 24 years of experience in supply chain management, business transformation, and enterprise value creation, driving sustainable growth, operational efficiency, and financial performance. Achieving $50M+ in export market value, while driving sustainable growth and global business expansion.",
-    education: ["B.Tech in Mechanical Engineering (M.E)"],
-    image: "/leadership/01-vishal-goel-left.png",
-    subjectSide: "left",
-  },
-  {
-    id: "alok-goel",
-    name: "Alok Goel",
-    role: "Director & CEO - Sales",
-    groupLabel: "Board of Directors",
-    experienceBadge: "20 years of industry experience",
-    experience:
-      "20 years of industry experience, combining technical expertise with strategic sales, business development, marketing and operational leadership. Drove $100M+ in business value through high-impact e-commerce and retail projects across leading global marketplaces, including Amazon & Reliance Group.",
-    education: [
-      "B.Tech in Computer Science (C.S)",
-      "PGDBM in Finance / Marketing (IMT GZB)",
-      "GMBA - FDU, USA",
-    ],
-    image: "/leadership/02-alok-goel-right.png",
-    subjectSide: "right",
-  },
-  {
-    id: "atul-nayyar",
-    name: "Atul Nayar",
-    role: "VP - Production",
-    groupLabel: "Executive Leadership",
-    experienceBadge: "28 years of experience",
-    experience:
-      "28 years of experience in injection moulding, sheet metal, and manufacturing operations, specializing in lean manufacturing, production planning, quality management, new plant setup, and team leadership, achieving 25% supply chain cost reduction across plastics, automotive, and electrical industries.",
-    education: [
-      "MBA (Operations)",
-      "PG Dip. in Plastics Technology (CIPET)",
-      "B.Sc. (PCM)",
-    ],
-    image: "/leadership/03-atul-nayyar-left.png",
-    subjectSide: "left",
-  },
-  {
-    id: "harendra-pratap-singh",
-    name: "Harendra Pratap Singh",
-    role: "VP - Technical & Projects",
-    groupLabel: "Executive Leadership",
-    experienceBadge: "32 years of expertise",
-    experience:
-      "32 years of expertise in the flexible packaging industry, specializing in pouching technology, pouch manufacturing and production. Managed diverse, global engineering teams of 56 engineers across 14 countries, developing skills in scaling teams, overseeing complex projects, and managing smooth stakeholder communication.",
-    education: ["B.Tech in Electrical and Electronics Engineering (EEE)"],
-    image: "/leadership/04-harendra-pratap-singh-right.png",
-    subjectSide: "right",
-  },
-];
-
 const breadcrumbs = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
@@ -101,56 +34,63 @@ const breadcrumbs = [
 ];
 
 export default function LeadershipPage() {
-  const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
-  const dialogRef = useRef<HTMLDialogElement>(null);
-  const openerRef = useRef<HTMLButtonElement | null>(null);
-
-  const selectedLeader =
-    selectedIndex !== null ? LEADERS[selectedIndex] : null;
+  const pageRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog) return;
+    const pageEl = pageRef.current;
+    if (!pageEl) return;
 
-    if (selectedIndex !== null) {
-      if (!dialog.open) {
-        dialog.showModal();
-      }
-      dialog.scrollTop = 0;
-    } else if (dialog.open) {
-      dialog.close();
+    const syncNavHeight = () => {
+      const desktopHeader = document.querySelector<HTMLElement>(
+        ".industify_fn_header",
+      );
+      const mobileHeader = document.querySelector<HTMLElement>(
+        ".industify_fn_mobilemenu_wrap",
+      );
+
+      const desktopHeight = desktopHeader
+        ? Math.round(desktopHeader.getBoundingClientRect().height)
+        : 0;
+      const mobileHeight = mobileHeader
+        ? Math.round(mobileHeader.getBoundingClientRect().height)
+        : 0;
+
+      const activeHeight =
+        desktopHeight > 0 ? desktopHeight : mobileHeight > 0 ? mobileHeight : 94;
+
+      pageEl.style.setProperty("--ld-nav-height", `${activeHeight}px`);
+    };
+
+    syncNavHeight();
+
+    const ro =
+      typeof ResizeObserver !== "undefined"
+        ? new ResizeObserver(syncNavHeight)
+        : null;
+
+    const desktopHeader = document.querySelector(".industify_fn_header");
+    const mobileHeader = document.querySelector(".industify_fn_mobilemenu_wrap");
+    if (ro) {
+      if (desktopHeader) ro.observe(desktopHeader);
+      if (mobileHeader) ro.observe(mobileHeader);
     }
-  }, [selectedIndex]);
 
-  const openLeader = (
-    index: number,
-    event: React.MouseEvent<HTMLButtonElement>,
-  ) => {
-    openerRef.current = event.currentTarget;
-    setSelectedIndex(index);
-  };
-
-  const closeModal = () => {
-    setSelectedIndex(null);
-    openerRef.current?.focus();
-  };
-
-  const stepLeader = (delta: number) => {
-    setSelectedIndex((prev) => {
-      if (prev === null) return 0;
-      return (prev + delta + LEADERS.length) % LEADERS.length;
-    });
-  };
+    window.addEventListener("resize", syncNavHeight, { passive: true });
+    return () => {
+      ro?.disconnect();
+      window.removeEventListener("resize", syncNavHeight);
+    };
+  }, []);
 
   return (
     <article
+      ref={pageRef}
       className={`leadership-page ${rubik.variable} ${openSans.variable}`}
     >
       <FirstFoldHero as="header" className="ld-hero" defaultOffset={94}>
         <div className="ld-hero-bg" aria-hidden="true">
           <Image src="/unit/Unit4.png" alt="" fill priority sizes="100vw" />
         </div>
-        <div className="ld-hero-scrim" aria-hidden="true" />
         <div className="ld-hero-shell">
           <div className="ld-hero-inner">
             <h1>Leadership</h1>
@@ -161,35 +101,28 @@ export default function LeadershipPage() {
             </p>
           </div>
         </div>
+        <nav aria-label="Breadcrumb" className="ld-breadcrumb">
+          <ol>
+            {breadcrumbs.map((crumb, index) => {
+              const isLast = index === breadcrumbs.length - 1;
+              return (
+                <li key={crumb.label} className="ld-breadcrumb-item">
+                  {isLast ? (
+                    <span aria-current="page">{crumb.label}</span>
+                  ) : (
+                    <>
+                      <Link href={crumb.href}>{crumb.label}</Link>
+                      <span className="ld-breadcrumb-sep" aria-hidden="true">
+                        &gt;
+                      </span>
+                    </>
+                  )}
+                </li>
+              );
+            })}
+          </ol>
+        </nav>
       </FirstFoldHero>
-
-      <div className="ld-subbar">
-        <div className="ld-shell">
-          <nav aria-label="Breadcrumb" className="ld-breadcrumb">
-            <ol>
-              {breadcrumbs.map((crumb, index) => {
-                const isLast = index === breadcrumbs.length - 1;
-                return (
-                  <li key={crumb.label} className="ld-breadcrumb-item">
-                    {isLast ? (
-                      <span aria-current="page">{crumb.label}</span>
-                    ) : (
-                      <>
-                        <Link href={crumb.href}>{crumb.label}</Link>
-                        <span className="ld-breadcrumb-sep" aria-hidden="true">
-                          &gt;
-                        </span>
-                      </>
-                    )}
-                  </li>
-                );
-              })}
-            </ol>
-          </nav>
-
-          <h2 className="ld-section-heading">Key Leadership</h2>
-        </div>
-      </div>
 
       <main className="ld-bands">
         {LEADERS.map((leader, index) => {
@@ -198,6 +131,7 @@ export default function LeadershipPage() {
             <section
               key={leader.id}
               className={`ld-band ${isReversed ? "ld-band--reverse" : ""}`}
+              style={{ zIndex: index + 1 }}
               aria-labelledby={`leader-${leader.id}`}
             >
               <div className="ld-band-bg">
@@ -209,6 +143,13 @@ export default function LeadershipPage() {
                   priority={index === 0}
                   className="ld-band-bg-img"
                 />
+                <div className="ld-mobile-identity" aria-hidden="true">
+                  <div className="ld-mobile-identity-inner">
+                    <p className="ld-mobile-name">{leader.name}</p>
+                    <p className="ld-mobile-role">{leader.role}</p>
+                    <span className="ld-mobile-divider" />
+                  </div>
+                </div>
               </div>
 
               <div className="ld-band-full">
@@ -216,27 +157,34 @@ export default function LeadershipPage() {
                   <div className="ld-band-inner">
                     <div className="ld-band-card-col">
                       <div className="ld-band-card">
-                        <h3 id={`leader-${leader.id}`} className="ld-band-name">
-                          {leader.name}
-                        </h3>
-                        <p className="ld-band-role">{leader.role}</p>
-                        <span className="ld-band-divider" aria-hidden="true" />
+                        <div className="ld-card-header">
+                          <h3
+                            id={`leader-${leader.id}`}
+                            className="ld-band-name"
+                          >
+                            {leader.name}
+                          </h3>
+                          <p className="ld-band-role">{leader.role}</p>
+                          <span
+                            className="ld-band-divider"
+                            aria-hidden="true"
+                          />
+                        </div>
                         <p className="ld-band-bio">{leader.experience}</p>
                         <p className="ld-band-edu">
                           <strong>Education:</strong>{" "}
                           {leader.education.join(" · ")}
                         </p>
-                        <button
-                          type="button"
+                        <Link
+                          href={`/leadership/${leader.id}`}
                           className="ld-pill-btn"
-                          aria-label={`Read more about ${leader.name}`}
-                          onClick={(event) => openLeader(index, event)}
+                          aria-label={`Read biography of ${leader.name}`}
                         >
                           Read More
                           <span className="ld-pill-arrow" aria-hidden="true">
                             &gt;
                           </span>
-                        </button>
+                        </Link>
                       </div>
                     </div>
                   </div>
@@ -246,87 +194,6 @@ export default function LeadershipPage() {
           );
         })}
       </main>
-
-      <dialog
-        ref={dialogRef}
-        className="ld-dialog"
-        aria-labelledby="ld-dialog-name"
-        onClose={closeModal}
-        onClick={(event) => {
-          if (event.target === dialogRef.current) {
-            closeModal();
-          }
-        }}
-      >
-        <div className="ld-dialog-head">
-          <span>{selectedLeader?.groupLabel ?? "Leadership Profile"}</span>
-          <button
-            type="button"
-            className="ld-dialog-close"
-            aria-label="Close leadership profile"
-            onClick={closeModal}
-          >
-            ×
-          </button>
-        </div>
-
-        {selectedLeader && (
-          <>
-            <div className="ld-dialog-body">
-              <div className="ld-dialog-left">
-                <div className="ld-dialog-portrait">
-                  <Image
-                    src={selectedLeader.image}
-                    alt={`${selectedLeader.name}, ${selectedLeader.role}`}
-                    fill
-                    sizes="250px"
-                    className={`ld-band-photo ld-band-photo--${selectedLeader.subjectSide}`}
-                  />
-                </div>
-                <span className="ld-dialog-badge">
-                  {selectedLeader.experienceBadge}
-                </span>
-              </div>
-
-              <div className="ld-dialog-content">
-                <span className="ld-dialog-role">{selectedLeader.role}</span>
-                <h2 id="ld-dialog-name">{selectedLeader.name}</h2>
-
-                <div className="ld-dialog-block">
-                  <h3>Industry Experience</h3>
-                  <p>{selectedLeader.experience}</p>
-                </div>
-
-                <div className="ld-dialog-block">
-                  <h3>Education</h3>
-                  <ul className="ld-edu-list">
-                    {selectedLeader.education.map((degree) => (
-                      <li key={degree}>{degree}</li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            <div className="ld-dialog-foot">
-              <button
-                type="button"
-                className="ld-nav-btn"
-                onClick={() => stepLeader(-1)}
-              >
-                ← Previous
-              </button>
-              <button
-                type="button"
-                className="ld-nav-btn"
-                onClick={() => stepLeader(1)}
-              >
-                Next →
-              </button>
-            </div>
-          </>
-        )}
-      </dialog>
     </article>
   );
 }

@@ -31,8 +31,11 @@
 }
 
 .quality-page h1 {
-  font-size: clamp(44px, 4.6vw, 70px);
+  font-size: clamp(2.5rem, 5vw, 3.8rem);
   font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  text-transform: none;
 }
 
 .quality-page h2 {
@@ -180,10 +183,13 @@
 }
 
 .q-hero p {
-  max-width: 540px;
-  margin-top: 19px;
-  font-size: 17px;
-  color: #f0f1f5;
+  max-width: 54ch;
+  margin-top: 18px;
+  font-family: var(--font-sans);
+  font-size: clamp(1rem, 1.25vw, 1.1875rem);
+  font-weight: 400;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.92);
 }
 
 .q-hero-actions {
@@ -200,6 +206,7 @@
 
 .q-hero .q-button:hover {
   background: #a91519;
+  color: #ffffff;
 }
 
 .q-crumb {
@@ -912,10 +919,6 @@
 
   .q-hero-inner {
     padding-block: 62px 88px;
-  }
-
-  .q-hero p {
-    font-size: 15px;
   }
 
   .q-hero-actions {

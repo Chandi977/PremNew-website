@@ -191,7 +191,6 @@ export default function GrowthAndInvestmentPage() {
             sizes="100vw"
             className="gi-cover-image"
           />
-          <div className="gi-hero-scrim" />
         </div>
         <div className="gi-shell gi-hero-grid">
           <div className="gi-hero-copy">

@@ -3,7 +3,7 @@
   background: #ffffff;
   color: var(--color-brand-navy);
   --color-brand-navy: #14254c;
-  --color-brand-navy-deep: #081225;
+  --color-brand-navy-deep: #14254c;
   --color-brand-red: #d4141a;
   --color-brand-slate: #53545a;
   --color-brand-surface: #f6f8fc;
@@ -160,10 +160,11 @@
 .pkg-hero-heading {
   color: var(--color-brand-white);
   font-family: var(--font-display);
-  font-size: clamp(2.15rem, 3.8vw, 3.1rem);
+  font-size: clamp(2.5rem, 5vw, 3.8rem);
   font-weight: 700;
-  letter-spacing: -0.025em;
-  line-height: 1.08;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  text-transform: none;
   margin-bottom: 10px;
 }
 
@@ -177,9 +178,11 @@
 }
 
 .pkg-hero-lede {
-  color: rgba(255, 255, 255, 0.88);
-  font-size: 0.9375rem;
-  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.92);
+  font-family: var(--font-sans);
+  font-size: clamp(1rem, 1.25vw, 1.1875rem);
+  font-weight: 400;
+  line-height: 1.7;
 }
 
 .pkg-hero-actions {
@@ -211,6 +214,7 @@
 .pkg-hero-cta:hover {
   background: #b01015;
   border-color: #b01015;
+  color: #ffffff;
 }
 
 .pkg-hero-cta-secondary {
@@ -877,6 +881,7 @@
 
 .pkg-cta-bar-btn:hover {
   background: #b01015;
+  color: #ffffff;
 }
 
 @media (max-width: 980px) {

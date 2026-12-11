@@ -153,15 +153,14 @@ export function ProductGuide({
 
         <div className="ind-rating-strip" aria-hidden="true">
           <div className="ind-strip-ribbon">
+            <span className="ind-strip-stars">★ ★ ★</span>
             <strong>{guide.splitBanner.stripValue}</strong>
             <span>{guide.splitBanner.stripLabel}</span>
           </div>
           <div className="ind-strip-line" />
-          {guide.splitBanner.stripVertical ? (
-            <div className="ind-strip-vertical">
-              {guide.splitBanner.stripVertical}
-            </div>
-          ) : null}
+          <div className="ind-strip-vertical">
+            {guide.splitBanner.stripVertical || "PREM INDUSTRIES INDIA LIMITED"}
+          </div>
         </div>
 
         <div

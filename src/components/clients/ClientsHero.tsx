@@ -23,7 +23,6 @@ export function ClientsHero({ heroImage, heroImageAlt }: ClientsHeroProps) {
         className="clients-hero-image"
         priority
       />
-      <div className="clients-hero-scrim" aria-hidden="true" />
 
       <div className="site-shell-tight clients-hero-inner">
         <div className="clients-hero-content">

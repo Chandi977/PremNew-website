@@ -6,7 +6,7 @@ import { siteConfig } from "@/app/_shared/site";
 
 const title = "Leadership | Prem Industries India Limited";
 const description =
-  "Meet the leadership team guiding Prem Industries India Limited — Vishal Goel, Alok Goel, Atul Nayyar, and Harendra Pratap Singh.";
+  "Meet the leadership team guiding Prem Industries India Limited — Vishal Goel, Alok Goel, Atul Nayar, Harendra Pratap Singh, Shri Prakash Singh, Kapil Kushwaha, Vishesh Bansal, and Anil Kumar Singh.";
 
 export const metadata: Metadata = {
   title,
@@ -35,7 +35,7 @@ export default function LeadershipRoutePage() {
           { label: "About Us", href: "/about" },
           { label: "Leadership", href: "/leadership" },
         ]}
-        image="/leadership/vishal-goel.jpg"
+        image="/leadership/S_01.png"
       />
       <LeadershipPage />
     </>

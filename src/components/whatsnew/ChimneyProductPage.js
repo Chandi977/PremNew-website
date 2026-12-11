@@ -205,7 +205,7 @@ export default function ChimneyProductPage() {
           "--hero-scroll-factor": 0.45,
         }}
       >
-        <div className="hero-card">
+        <header className="hero-card">
           <p className="label">What&apos;s New</p>
 
           <h1 className="display-title">Kitchen Chimney OEM & ODM</h1>
@@ -304,7 +304,7 @@ export default function ChimneyProductPage() {
               Explore More
             </a>
           </div>
-        </div>
+        </header>
       </section>
 
       <section className="product-section-wrap">
@@ -461,17 +461,18 @@ export default function ChimneyProductPage() {
           width: 100%;
           height: auto;
           min-height: 0;
-          padding-top: var(--nav-offset);
+          padding-top: 0;
           background: #000000;
-          overflow: visible;
+          overflow: hidden;
         }
 
         .hero-card {
           position: relative;
           top: auto;
           width: 100%;
-          height: calc(100vh - var(--nav-offset));
-          min-height: calc(100vh - var(--nav-offset));
+          height: calc(100vh - var(--pm-global-hero-offset, 140px));
+          height: calc(100dvh - var(--pm-global-hero-offset, 140px));
+          min-height: max(620px, calc(100dvh - var(--pm-global-hero-offset, 140px)));
           overflow: hidden;
           border-radius: 0;
           border: none;
@@ -566,9 +567,9 @@ export default function ChimneyProductPage() {
 
         .left-copy-panel {
           position: absolute;
-          left: clamp(16px, 3vw, 44px);
-          top: clamp(160px, 28vh, 320px);
-          width: min(30vw, 360px);
+          left: clamp(24px, 3vw, 48px);
+          top: clamp(140px, 22vh, 220px);
+          width: min(26vw, 380px);
           z-index: 9;
         }
 
@@ -626,23 +627,24 @@ export default function ChimneyProductPage() {
           position: absolute;
           left: 0;
           right: 0;
-          bottom: 254px;
+          bottom: 0;
           z-index: 11;
           pointer-events: none;
         }
 
         .gallery-corner {
           position: absolute;
-          width: min(320px, 26vw);
+          bottom: 32px;
+          width: min(300px, 24vw);
           pointer-events: auto;
         }
 
         .gallery-corner.left {
-          left: 36px;
+          left: clamp(24px, 3vw, 48px);
         }
 
         .gallery-corner.right {
-          right: 36px;
+          right: clamp(24px, 3vw, 48px);
         }
 
         .gallery-card {
@@ -884,10 +886,10 @@ export default function ChimneyProductPage() {
 
         .detail-panel {
           position: absolute;
-          right: clamp(14px, 2.5vw, 42px);
-          top: clamp(150px, 22vh, 220px);
-          width: min(32vw, 360px);
-          max-width: 360px;
+          right: clamp(24px, 3vw, 48px);
+          top: clamp(140px, 22vh, 220px);
+          width: min(26vw, 380px);
+          max-width: 380px;
           text-align: center;
           z-index: 10;
         }
@@ -981,11 +983,11 @@ export default function ChimneyProductPage() {
 
         .details-strip-wrap {
           padding-top: 0;
-          padding-bottom: 26px;
+          padding-bottom: 48px;
         }
 
         .product-section-wrap {
-          padding-bottom: 70px;
+          padding-bottom: 48px;
         }
 
         .details-strip,
@@ -995,27 +997,28 @@ export default function ChimneyProductPage() {
           background: linear-gradient(180deg, #0c111c 0%, #000000 100%);
           border: none;
           border-top: none;
-          padding: 28px 36px 32px;
+          padding: 40px clamp(20px, 3vw, 40px) 44px;
         }
 
         .details-strip {
-          max-width: 1240px;
+          max-width: 1280px;
           width: 100%;
           margin: 0 auto;
           display: grid;
-          gap: 22px;
+          gap: 32px;
         }
 
         .showcase-top {
           display: grid;
           grid-template-columns: minmax(280px, 1fr) minmax(300px, 1fr);
-          gap: 22px;
-          align-items: stretch;
+          gap: 36px;
+          align-items: center;
         }
 
         .showcase-top-image {
           position: relative;
-          min-height: 270px;
+          aspect-ratio: 16 / 10;
+          min-height: 260px;
           border-radius: 6px;
           overflow: hidden;
         }
@@ -1045,21 +1048,21 @@ export default function ChimneyProductPage() {
         .showcase-top-copy h3 {
           margin: 0 0 10px;
           text-align: left;
-          font-size: clamp(30px, 3.1vw, 42px);
+          font-size: clamp(28px, 2.8vw, 40px);
           letter-spacing: -0.01em;
           text-transform: none;
-          line-height: 1.1;
+          line-height: 1.12;
           color: #ffffff;
-          max-width: 540px;
+          max-width: 100%;
           text-wrap: balance;
         }
 
         .showcase-top-copy p {
           margin: 0;
           color: #d0def3;
-          font-size: 13px;
-          line-height: 1.7;
-          max-width: 520px;
+          font-size: 13.5px;
+          line-height: 1.72;
+          max-width: 58ch;
         }
 
         .showcase-btn {
@@ -1129,8 +1132,9 @@ export default function ChimneyProductPage() {
         .skills-box p {
           margin: 10px 0 0;
           color: #bacbe4;
-          font-size: 12px;
-          line-height: 1.6;
+          font-size: 12.5px;
+          line-height: 1.65;
+          max-width: 56ch;
         }
 
         .skill-list {
@@ -1189,10 +1193,10 @@ export default function ChimneyProductPage() {
         .stat-value {
           margin: 0;
           color: #ffffff;
-          font-size: clamp(28px, 2.6vw, 40px);
+          font-size: clamp(20px, 1.8vw, 28px);
           font-weight: 800;
           letter-spacing: -0.01em;
-          line-height: 1.08;
+          line-height: 1.18;
           text-transform: none;
           text-wrap: balance;
         }
@@ -1375,6 +1379,7 @@ export default function ChimneyProductPage() {
         .category-section-shell {
           padding-top: 26px;
           padding-bottom: 26px;
+          padding-inline: 0;
         }
 
         .category-section-shell .category-list-wrap {
@@ -1565,7 +1570,9 @@ export default function ChimneyProductPage() {
           margin-top: 12px;
           border-top: 1px solid rgba(130, 154, 189, 0.24);
           padding-top: 18px;
-          max-width: 1140px;
+          max-width: 1280px;
+          width: 100%;
+          padding-inline: clamp(20px, 3vw, 40px);
           margin-left: auto;
           margin-right: auto;
         }

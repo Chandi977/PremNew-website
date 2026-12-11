@@ -11,7 +11,7 @@
   --font-roboto: var(--font-roboto-ui, "Roboto"), sans-serif;
 
   --color-brand-navy: #14254c;
-  --color-brand-navy-deep: #081225;
+  --color-brand-navy-deep: #14254c;
   --color-brand-red: #d4141a;
   --color-brand-slate: #53545a;
   --color-brand-surface: #f6f8fc;
@@ -1009,6 +1009,7 @@ body.preloader_loaded {
 }
 .contact_left a:hover {
   background-color: #b31a1a !important;
+  color: #ffffff !important;
 }
 
 /* Contact info / unit cards — light instead of dark */
@@ -1066,7 +1067,7 @@ body.preloader_loaded {
 
 @layer components {
   .prem-footer {
-    background-color: var(--color-brand-navy-deep, #081225);
+    background-color: var(--color-brand-navy-deep, #14254c);
     color: var(--color-brand-white, #ffffff);
     position: relative;
   }

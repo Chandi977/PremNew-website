@@ -3,7 +3,7 @@
   background: #ffffff;
   color: var(--color-brand-navy);
   --color-brand-navy: #14254c;
-  --color-brand-navy-deep: #081225;
+  --color-brand-navy-deep: #14254c;
   --color-brand-red: #d4141a;
   --color-brand-slate: #53545a;
   --color-brand-border: #d9e1f0;
@@ -153,18 +153,20 @@
 
 .about-page-wrapper .about-hero-fold .fn_cs_hero_header .title_holder h1 {
   font-family: var(--font-display);
-  font-size: clamp(2.5rem, 4.5vw, 3.6rem);
+  font-size: clamp(2.5rem, 5vw, 3.8rem);
   font-weight: 700;
-  letter-spacing: -0.035em;
-  line-height: 1.08;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  text-transform: none;
   color: #ffffff;
   margin: 0 0 18px;
 }
 
 .about-page-wrapper .about-hero-fold .fn_cs_hero_header .title_holder p {
   font-family: var(--font-sans);
-  font-size: 1rem;
-  line-height: 1.72;
+  font-size: clamp(1rem, 1.25vw, 1.1875rem);
+  font-weight: 400;
+  line-height: 1.7;
   color: rgba(255, 255, 255, 0.92);
 }
 
@@ -184,6 +186,7 @@
 
 .about-page-wrapper .about-hero-fold .fn_cs_hero_header .btn_holder a.discover:hover {
   background-color: #b01015;
+  color: #ffffff;
 }
 
 .about-page-wrapper .fn_cs_info_list .item {

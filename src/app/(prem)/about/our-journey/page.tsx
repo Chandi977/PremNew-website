@@ -101,7 +101,6 @@ export default function OurJourneyPage() {
               sizes="100vw"
             />
           </div>
-          <div className="oj-hero-scrim" aria-hidden="true" />
           <div className="oj-hero-slash" aria-hidden="true" />
 
           <div className="oj-shell">

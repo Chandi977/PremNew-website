@@ -153,7 +153,6 @@ export function CareerPageClient() {
             sizes="100vw"
           />
         </motion.div>
-        <div className="career-hero-scrim" aria-hidden="true" />
 
         <div className="career-shell career-hero-inner">
           <div className="career-hero-text">
@@ -371,10 +370,14 @@ export function CareerPageClient() {
 
           <div className="career-feature-strip" aria-hidden="true">
             <div className="career-feature-ribbon">
+              <span className="career-feature-stars">★ ★ ★</span>
               <strong>4</strong>
-              <span>UNITS</span>
+              <span>MFG. UNITS</span>
             </div>
             <div className="career-feature-line" />
+            <div className="career-feature-vertical">
+              PREM INDUSTRIES INDIA LIMITED
+            </div>
           </div>
 
           <figure className="career-feature-media">

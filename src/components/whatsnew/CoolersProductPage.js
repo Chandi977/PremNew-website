@@ -86,23 +86,21 @@ export default function CoolersProductPage() {
   const selectedHeroCard = heroCards[activeHeroCard];
   return (
     <>
-      <section className="coolers-page">
-        <div className="hero">
-          <p className="hero-label">OEM Air Cooler Manufacturing</p>
-          <h1>OEM Air Cooler Manufacturing & Cooler Components</h1>
+      <div className="coolers-page">
+        <header className="hero">
+          <p className="hero-label">What&apos;s New</p>
+          <h1>Coolers</h1>
 
           <div className="hero-left">
             <p className="hero-kicker">
-              Injection-Moulded Cooler Components for OEM Programs
+              Precision Injection-Moulded Cooler Components — Built for Scale
             </p>
-            <h2>Cooler Components & OEM Air Cooler Programs</h2>
+            <h2>Engineered for Performance</h2>
             <p>
-              Prem Industries India Limited is expanding into the cooler and
-              OEM segment, building on verified manufacturing capability in
-              plastic injection moulding and sheet metal components for
-              consumer-durable products. Positioned for appliance brands and
-              OEM buyers needing injection-moulded cooler components or
-              complete cooler program development.
+              Prem Industries India Limited has unlocked a new level of
+              innovation with advanced injection moulding capabilities from 160
+              tons to 3000 tons, enabling high-performance coolers and complete
+              cooler components with unmatched precision and consistency.
             </p>
           </div>
 
@@ -141,10 +139,10 @@ export default function CoolersProductPage() {
               </button>
             ))}
           </div>
-        </div>
+        </header>
 
         <section className="surface-section">
-          <h2>OEM Air Cooler Manufacturing & Cooler Components</h2>
+          <h2>Complete Cooler Component Manufacturing Under One Roof</h2>
           <div className="chips-row">
             {componentScopeTop.map((item) => (
               <div key={item} className="chip">
@@ -174,7 +172,7 @@ export default function CoolersProductPage() {
             ))}
           </div>
 
-          <h2 className="mt scope-title">Cooler Component Scope for OEM Programs</h2>
+          <h2 className="mt scope-title">Complete Component Scope</h2>
           <p className="subtext scope-subtext">
             Prem Industries supports OEM air cooler programs with
             injection-moulded plastic cooler bodies, front grills, louvers,
@@ -211,7 +209,7 @@ export default function CoolersProductPage() {
         </section>
 
         <CertificationsSection bgColor="#0c1424" />
-      </section>
+      </div>
 
       <style jsx>{`
         @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
@@ -236,9 +234,9 @@ export default function CoolersProductPage() {
 
         .hero {
           position: relative;
-          padding: 46px 36px 20px;
-          height: calc(100vh - var(--nav-offset));
-          min-height: calc(100vh - var(--nav-offset));
+          padding: 46px 36px 24px;
+          min-height: max(660px, calc(100vh - var(--nav-offset)));
+          min-height: max(660px, calc(100dvh - var(--nav-offset)));
           background:
             radial-gradient(
               circle at center,
@@ -251,7 +249,7 @@ export default function CoolersProductPage() {
 
         .hero-label {
           position: absolute;
-          top: 36px;
+          top: 28px;
           right: 38px;
           margin: 0;
           color: rgba(218, 230, 252, 0.8);
@@ -263,33 +261,33 @@ export default function CoolersProductPage() {
 
         .hero h1 {
           position: absolute;
-          top: 36%;
+          top: 34%;
           left: 50%;
           transform: translate(-50%, -50%);
           width: 100%;
           margin: 0;
           text-align: center;
-          font-size: clamp(72px, 13vw, 136px);
-          line-height: 0.9;
+          font-size: clamp(72px, 11vw, 144px);
+          line-height: 0.92;
           letter-spacing: 0.02em;
           font-family: inherit;
           color: rgba(231, 240, 255, 0.96);
           text-transform: none;
-          text-wrap: balance;
+          z-index: 2;
         }
 
         .hero-left {
           position: absolute;
           left: 36px;
-          top: 160px;
-          width: min(320px, 32vw);
+          top: 108px;
+          width: min(300px, 26vw);
           z-index: 4;
         }
 
         .hero-kicker {
-          margin: 0 0 12px;
-          font-size: 13px;
-          line-height: 1.5;
+          margin: 0 0 10px;
+          font-size: 12px;
+          line-height: 1.45;
           color: #c7d8fa;
           letter-spacing: 0.04em;
           text-transform: uppercase;
@@ -298,19 +296,21 @@ export default function CoolersProductPage() {
 
         .hero-left h2 {
           margin: 0;
-          font-size: 50px;
-          line-height: 1.02;
-          letter-spacing: 0.01em;
+          font-size: clamp(30px, 2.8vw, 42px);
+          line-height: 1.08;
+          letter-spacing: -0.01em;
           font-family: inherit;
           text-transform: none;
           color: #f1f6ff;
+          overflow-wrap: normal;
+          word-break: normal;
           text-wrap: balance;
         }
 
         .hero-left p:last-child {
-          margin: 14px 0 0;
+          margin: 12px 0 0;
           font-size: 13px;
-          line-height: 1.8;
+          line-height: 1.7;
           color: #b7c9e8;
           font-family: inherit;
         }
@@ -318,9 +318,9 @@ export default function CoolersProductPage() {
         .hero-image-wrap {
           position: absolute;
           left: 50%;
-          top: 108px;
-          width: 260px;
-          height: 430px;
+          top: 84px;
+          width: 220px;
+          height: 360px;
           transform: translateX(-50%) rotate(-14deg);
           z-index: 3;
           filter: drop-shadow(0 24px 40px rgba(0, 0, 0, 0.48));
@@ -362,17 +362,17 @@ export default function CoolersProductPage() {
 
         .hero-right {
           position: absolute;
-          right: 42px;
-          top: 174px;
-          width: min(320px, 32vw);
+          right: 36px;
+          top: 116px;
+          width: min(300px, 26vw);
           text-align: center;
           z-index: 4;
         }
 
         .hero-right h3 {
           margin: 0;
-          font-size: 27px;
-          line-height: 1.12;
+          font-size: clamp(20px, 1.85vw, 26px);
+          line-height: 1.18;
           color: #eff4ff;
           font-family: inherit;
           text-transform: none;
@@ -457,12 +457,13 @@ export default function CoolersProductPage() {
         .hero-cards {
           position: absolute;
           left: 50%;
-          bottom: 12px;
+          bottom: 20px;
           transform: translateX(-50%);
           width: min(980px, calc(100% - 72px));
           display: grid;
           grid-template-columns: repeat(3, minmax(0, 1fr));
           gap: 10px;
+          z-index: 5;
         }
 
         .hero-card {
@@ -812,30 +813,31 @@ export default function CoolersProductPage() {
           }
 
           .hero h1 {
-            top: 30%;
-            font-size: clamp(58px, 8.8vw, 94px);
+            top: 32%;
+            width: 100%;
+            font-size: clamp(64px, 9.5vw, 118px);
             line-height: 0.92;
           }
 
           .hero-left {
-            top: 128px;
+            top: 96px;
             left: 24px;
-            width: min(300px, 30vw);
+            width: min(270px, 26vw);
           }
 
           .hero-left h2 {
-            font-size: clamp(34px, 2.8vw, 44px);
+            font-size: clamp(22px, 2vw, 28px);
           }
 
           .hero-right {
-            top: 142px;
+            top: 104px;
             right: 24px;
-            width: min(300px, 30vw);
+            width: min(270px, 26vw);
           }
 
           .hero-image-wrap {
-            top: 94px;
-            width: 220px;
+            top: 80px;
+            width: 200px;
             height: 356px;
           }
 
@@ -878,9 +880,10 @@ export default function CoolersProductPage() {
             left: auto;
             transform: none;
             width: auto;
+            max-width: 100%;
             margin: 0;
-            font-size: clamp(62px, 12vw, 100px);
-            line-height: 0.94;
+            font-size: clamp(28px, 6vw, 44px);
+            line-height: 1.1;
             text-align: center;
           }
 
@@ -975,7 +978,7 @@ export default function CoolersProductPage() {
           }
 
           .hero h1 {
-            font-size: clamp(54px, 17vw, 88px);
+            font-size: clamp(26px, 7vw, 38px);
           }
 
           .hero-left,
@@ -1051,7 +1054,7 @@ export default function CoolersProductPage() {
           }
 
           .hero h1 {
-            font-size: clamp(48px, 22vw, 74px);
+            font-size: clamp(24px, 7.2vw, 34px);
           }
 
           .hero-left h2,
@@ -1160,7 +1163,7 @@ export default function CoolersProductPage() {
 
         @media (max-width: 400px) {
           .hero h1 {
-            font-size: clamp(42px, 16vw, 60px);
+            font-size: clamp(22px, 7vw, 30px);
           }
 
           .hero-left h2 {

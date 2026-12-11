@@ -95,17 +95,23 @@ export default function WhyChoosePremChimneys() {
         className="pointer-events-none absolute -right-[12%] bottom-[-28%] h-[32rem] w-[32rem] rounded-full bg-[radial-gradient(circle_at_center,rgba(111,126,154,0.16)_0%,rgba(111,126,154,0)_72%)] blur-2xl"
       />
 
-      <div className="site-shell-tight relative z-10">
-        <div className="grid items-start gap-[clamp(1.4rem,2vw,2.4rem)] xl:grid-cols-[minmax(0,0.95fr)_minmax(20rem,0.85fr)] 2xl:grid-cols-[minmax(0,0.92fr)_minmax(22rem,0.88fr)]">
-          <div className="max-w-[42rem]">
+      <div
+        className="relative z-10 mx-auto w-full"
+        style={{
+          maxWidth: "1280px",
+          paddingInline: "clamp(20px, 3vw, 40px)",
+        }}
+      >
+        <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-14">
+          <div className="w-full">
             <h2
               id="why-choose-prem-chimneys"
-              className="max-w-[11ch] font-display text-[clamp(2rem,4.3vw,4.15rem)] font-medium uppercase leading-[0.9] tracking-[-0.055em] text-slate-50"
+              className="font-display text-[clamp(2rem,4.3vw,4.15rem)] font-medium uppercase leading-[0.94] tracking-[-0.04em] text-slate-50"
             >
               Why Choose Prem Chimneys
             </h2>
 
-            <p className="mt-[clamp(0.55rem,0.8vw,0.85rem)] max-w-[32rem] text-[clamp(0.92rem,0.98vw,1.02rem)] leading-[1.65] text-slate-400">
+            <p className="mt-[clamp(0.55rem,0.8vw,0.85rem)] text-[clamp(0.92rem,0.98vw,1.02rem)] leading-[1.65] text-slate-400">
               Leading the way in innovation and quality
             </p>
 

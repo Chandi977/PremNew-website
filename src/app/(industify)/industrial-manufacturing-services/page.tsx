@@ -165,7 +165,7 @@ export default function Page() {
                       <span className="icon">
                         <img className="fn__svg" src="/svg/play-video.svg" alt="svg" />
                       </span>
-                      <span className="text">Explore this related manufacturing page</span>
+                      <span className="text">View Company Promo Video</span>
                     </span>
                   </div>
                 </div>
@@ -174,13 +174,15 @@ export default function Page() {
                        <div className="rating_holder">
                          <div className="r_header"></div>
                         <div className="r_footer"></div>
-                        <a href="#"></a>
-                        <img className="fn__svg" src="/svg/stars.svg" alt="svg" />
-
-
+                        <a href="#contract-manufacturing" aria-label="Prem Industries manufacturing units"></a>
+                        <img className="fn__svg" src="/svg/stars.svg" alt="" />
+                        <h3 className="rating_number">4</h3>
+                        <h3 className="rating_text">Mfg. Units</h3>
                        </div>
                     <div className="tagline_holder">
-                        <div className="tl_inner"></div>
+                        <div className="tl_inner">
+                          <span>Prem Industries India Limited</span>
+                        </div>
                     </div>
                   </div>
                  </div>
