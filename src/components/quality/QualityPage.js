@@ -174,19 +174,30 @@ export default function QualityPage({
 
       <section className="q-excellence">
         <div className="q-excellence-copy">
-          <h2>Excellence in every process.</h2>
-          <p>
-            Our quality teams bring together professional testing instruments,
-            in-house laboratory facilities and process controls. Regular
-            product-quality analysis helps align manufacturing output with
-            customer expectations.
-          </p>
-          <a href="#testing" className="q-round-link">
-            <span className="q-circle" aria-hidden="true">
-              →
-            </span>{" "}
-            Explore our quality process
-          </a>
+          <div className="q-excellence-copy-inner">
+            <h2>Excellence in every process.</h2>
+            <p>
+              Our quality teams bring together professional testing instruments,
+              in-house laboratory facilities and process controls. Regular
+              product-quality analysis helps align manufacturing output with
+              customer expectations.
+            </p>
+            <a href="#testing" className="q-excellence-link">
+              <span className="q-excellence-circle" aria-hidden="true">
+                →
+              </span>
+              <span>Explore our quality process</span>
+            </a>
+          </div>
+        </div>
+        <div className="q-excellence-strip" aria-hidden="true">
+          <div className="q-ribbon">
+            <span className="q-ribbon-stars">★ ★ ★</span>
+            <strong>ISO</strong>
+            <span>CERTIFIED</span>
+          </div>
+          <div className="q-strip-line" />
+          <div className="q-strip-vertical">PREM QUALITY ASSURANCE</div>
         </div>
         <figure className="q-excellence-photo">
           <Image
@@ -196,9 +207,6 @@ export default function QualityPage({
             sizes="(max-width: 650px) 100vw, 48vw"
           />
         </figure>
-        <div className="q-ribbon" aria-hidden="true">
-          ★★★
-        </div>
       </section>
 
       <section className="q-shell q-section" id="testing">

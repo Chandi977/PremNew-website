@@ -187,7 +187,7 @@ export default function Page() {
                   </div>
                  </div>
                  <div className="right_part">
-                  <div className="o_img" data-bg-img="/img/about/rating_bg.jpg" style={{ backgroundImage: "url('/img/about/rating_bg.jpg')" }}></div>
+                  <div className="o_img" data-bg-img="/about/office-.webp" style={{ backgroundImage: "url('about/office-.webp')" }}></div>
                   <div className="o_color"></div>
                  </div>
                 </div>

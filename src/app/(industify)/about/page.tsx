@@ -295,8 +295,8 @@ export default function AboutPage() {
               <div className="right_part">
                 <div
                   className="o_img"
-                  data-bg-img="/img/about/rating_bg.jpg"
-                  style={{ backgroundImage: "url('/about/value.jpg')" }}
+                  data-bg-img="about/office-.webp"
+                  style={{ backgroundImage: "url('/about/office-.webp')" }}
                 ></div>
                 <div className="o_color"></div>
               </div>
