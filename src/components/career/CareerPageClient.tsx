@@ -146,7 +146,7 @@ export function CareerPageClient() {
           transition={{ duration: 0.9, ease: EASE_OUT }}
         >
           <Image
-            src="/img/consistency-v2/journey-02-automated-corrugated-board-production-line.jpg"
+            src="/Carrers/care papes.webp"
             alt="Manufacturing floor at Prem Industries"
             fill
             priority
@@ -161,7 +161,7 @@ export function CareerPageClient() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.08, ease: EASE_OUT }}
             >
-              Careers at <span>Prem</span>
+              CAREERS AT <span>PREM</span>
             </motion.h1>
             <span className="career-hero-rule" aria-hidden="true" />
             <motion.p
@@ -223,7 +223,7 @@ export function CareerPageClient() {
           </div>
           <figure className="career-cut">
             <Image
-              src="/img/consistency-v2/research-10-quality-specialists-inspecting-packaging.jpg"
+              src="/quality/dispatch-approval.webp"
               alt="Quality and production specialists inspecting packaging at Prem Industries"
               width={900}
               height={660}
@@ -290,7 +290,7 @@ export function CareerPageClient() {
           <div className="career-paths-media">
             <figure className="career-cut">
               <Image
-                src="/img/consistency-v2/infrastructure-17-warehouse-and-quality.jpg"
+                src="/quality/dispatch-approval.webp"
                 alt="Manufacturing and warehouse operations at Prem Industries"
                 width={800}
                 height={678}
@@ -300,7 +300,7 @@ export function CareerPageClient() {
             </figure>
             <figure className="career-media-second">
               <Image
-                src="/img/consistency-v2/research-05-prem-quality-testing-laboratory.jpg"
+                src="/quality/hero-inspection.webp"
                 alt="Quality testing laboratory at Prem Industries"
                 width={800}
                 height={444}
@@ -382,7 +382,7 @@ export function CareerPageClient() {
 
           <figure className="career-feature-media">
             <Image
-              src="/img/consistency-v2/research-07-specialist-operating-quality-testing-equipment.jpg"
+              src="/quality/in-process-testing.webp"
               alt="Specialist operating quality testing equipment at Prem Industries"
               fill
               sizes="(max-width: 650px) 100vw, 48vw"

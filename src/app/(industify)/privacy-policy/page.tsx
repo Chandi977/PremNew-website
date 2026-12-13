@@ -23,7 +23,7 @@ export default function Page() {
           { label: "Privacy Policy", href: "/privacy-policy" },
         ]}
       />
-          <div className="prem-asset-banner" style={{ backgroundImage: "url('/privacy/banner.jpg')" }}>
+          <div className="prem-asset-banner" style={{ backgroundImage: "url('/privacy/banner.webp')" }}>
             <div className="prem-asset-inner"><h1>Privacy Policy</h1></div>
           </div>
 

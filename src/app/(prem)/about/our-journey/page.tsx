@@ -4,7 +4,7 @@ import { CalendarDays, Factory, Layers, Users } from "lucide-react";
 import { Open_Sans, Rubik } from "next/font/google";
 
 import SeoPageScripts from "@/components/common/SeoPageScripts";
-import { buildPageMetadata } from "@/app/_shared/seo";
+import { buildPageMetadata } from "@/components/common/seo";
 
 import "./our-journey.css";
 
@@ -232,7 +232,7 @@ export default function OurJourneyPage() {
             <div className="oj-split-grid">
               <div className="oj-split-media oj-split-media--left-accent">
                 <Image
-                  src="/our-journey-ui-images/02-legacy-of-trust.webp"
+                  src="/our-journey-ui-images/Industrial Workshop.webp"
                   alt="Vintage Prem Industries manufacturing workshop"
                   fill
                   sizes="(max-width: 960px) 100vw, 50vw"
@@ -272,7 +272,7 @@ export default function OurJourneyPage() {
               </div>
               <div className="oj-split-media oj-split-media--right-accent">
                 <Image
-                  src="/our-journey-ui-images/03-culture-of-innovation.webp"
+                  src="/our-journey-ui-images/Factory Roll Line Operation.webp"
                   alt="Prem Industries engineer operating automated production machinery"
                   fill
                   sizes="(max-width: 960px) 100vw, 50vw"
@@ -282,26 +282,7 @@ export default function OurJourneyPage() {
           </div>
         </section>
 
-        <section className="oj-stats-sec" aria-label="Prem Industries by numbers">
-          <div className="oj-shell">
-            <div className="oj-stats-grid">
-              {JOURNEY_STATS.map(({ value, label, Icon }) => (
-                <div className="oj-stat-item" key={label}>
-                  <Icon
-                    className="oj-stat-icon"
-                    size={30}
-                    strokeWidth={1.6}
-                    aria-hidden="true"
-                  />
-                  <div>
-                    <span className="oj-stat-value">{value}</span>
-                    <span className="oj-stat-label">{label}</span>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+       
 
         <section
           className="oj-road-ahead"
@@ -309,7 +290,7 @@ export default function OurJourneyPage() {
         >
           <div className="oj-road-ahead-bg">
             <Image
-              src="/our-journey-ui-images/04-road-ahead-full-resolution-reference.webp"
+              src="/our-journey-ui-images/roadto ahead.webp"
               alt="Looking ahead toward future industrial growth"
               fill
               sizes="100vw"

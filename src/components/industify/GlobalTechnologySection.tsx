@@ -10,7 +10,7 @@ const capabilities = [
     description:
       "Automatic register and viscosity control support repeatable output on Prem Industries' computerised rotogravure line.",
     image:
-      "/img/consistency-v2/infrastructure-10-9-colour-computerised-rotogravure-machine.jpg",
+      "/unit/Unit1.webp",
     alt: "Computerised rotogravure production line at Prem Industries",
     href: "/infrastructure",
     linkLabel: "Explore infrastructure",
@@ -20,7 +20,7 @@ const capabilities = [
     description:
       "Tool-room machining and technical support help maintain moulds and tools for ongoing manufacturing requirements.",
     image:
-      "/img/consistency-v2/research-04-tool-room-machining-equipment.jpg",
+      "/quality/process-control.webp",
     alt: "Tool-room machining equipment used for manufacturing support",
     href: "/research-and-development",
     linkLabel: "Explore research and development",
@@ -30,7 +30,7 @@ const capabilities = [
     description:
       "Internal laboratories, testing equipment and specialist teams support consistent packaging and industrial manufacturing quality.",
     image:
-      "/img/consistency-v2/research-05-prem-quality-testing-laboratory.jpg",
+      "/quality/hero-inspection.webp",
     alt: "Prem Industries quality-testing laboratory",
     href: "/quality",
     linkLabel: "Explore quality capabilities",

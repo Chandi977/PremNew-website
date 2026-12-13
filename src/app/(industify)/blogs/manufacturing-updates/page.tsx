@@ -59,7 +59,7 @@ export default function Page() {
                   <div className="industify_fn_blog_single">
 
                     <div className="img_holder">
-                      <img src="/img/blog/2.jpg" alt="" />
+                      <img src="/home/sector-packagingsector.webp" alt="" />
                     </div>
 
                     <div className="desc_holder">
@@ -73,7 +73,7 @@ export default function Page() {
                       <p>Prem Industries India Limited participated in  at , presenting packaging and manufacturing capability to food and hospitality buyers.</p>
                       <blockquote>Explore recent exhibitions, event highlights, and business updates from Prem Industries India Limited. The section brings together event participation, exhibition highlights, and official references linked to those updates.</blockquote>
                       <p>
-                        <img className="alignleft" src="/img/widget/1.jpg" alt="" /></p>
+                        <img className="alignleft" src="/home/about-img.webp" alt="" /></p>
                       <p>Coverage of exhibitions, trade fairs, and industry-facing participation by Prem Industries India Limited.</p>
                       <p>Practical updates around packaging, manufacturing, buyer engagement, and ongoing business activity.</p>
                       <p>Prem Industries India Limited participated in  at , presenting packaging and manufacturing capability to food and hospitality buyers.</p>

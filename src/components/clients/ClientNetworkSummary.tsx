@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
-import type { NetworkHighlight } from "@/app/_shared/clients-data";
+import type { NetworkHighlight } from "@/components/clients/ClientDirectoryData";
 import { AboutSectionReveal } from "@/components/about/AboutFirstFold";
 
 interface ClientNetworkSummaryProps {

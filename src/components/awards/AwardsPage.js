@@ -26,21 +26,21 @@ const CERTIFICATIONS = [
     title: "ISO 14001:2015",
     sub: "Environmental management systems",
     desc: "Certificate of registration for environmental management systems and responsible manufacturing operations across Prem Industries India Limited.",
-    img: "/injectionmolding/injectionCertificate1.png",
+    img: "/injectionmolding/injectionCertificate1.webp",
     kind: "certification",
   },
   {
     title: "ISO 22000:2018",
     sub: "Food safety management systems",
     desc: "INTERCERT certificate of registration for food safety management systems applicable to flexible and food-grade packaging manufacturing.",
-    img: "/injectionmolding/injectionCertificate2.png",
+    img: "/injectionmolding/injectionCertificate2.webp",
     kind: "certification",
   },
   {
     title: "ISO 9001:2015",
     sub: "Quality management systems",
     desc: "Certificate of registration for quality management systems, supporting consistent processes, traceable workflows and customer requirements.",
-    img: "/injectionmolding/injectionCertificate3.png",
+    img: "/injectionmolding/injectionCertificate3.webp",
     kind: "certification",
   },
   {
@@ -54,7 +54,7 @@ const CERTIFICATIONS = [
     title: "EPR Registration",
     sub: "Extended Producer Responsibility (UPPCB)",
     desc: "Registration Certificate for Producer (Regn. No. PR-28-UTT-03-AAMCP3572F-23) issued by the Uttar Pradesh Pollution Control Board under Rule 13(2) of the Plastic Waste Management Rules, 2016.",
-    img: "/certificate/EPR.png",
+    img: "/certificate/EPR-1.webp",
     pdf: "/certificate/EPR.pdf",
     kind: "certification",
   },
@@ -65,42 +65,42 @@ const AWARDS = [
     title: "Symphony Quality Excellence Award",
     sub: "Sym-Bandh · Ahmedabad (2024)",
     desc: "Honoured by Symphony with the Quality Excellence Award on 23 August 2024 in recognition of dedication, quality performance and manufacturing contribution.",
-    img: "/awards/1.png",
+    img: "/awards/1.webp",
     kind: "award",
   },
   {
     title: "Haier Strategic Partner",
     sub: "Haier North Industrial Park (2022)",
     desc: "Recognised by Haier North Industrial Park as a Strategic Partner at the Haier Annual Business Partners Meet 2022.",
-    img: "/awards/2.png",
+    img: "/awards/2.webp",
     kind: "award",
   },
   {
     title: "Veeta Day Certificate of Appreciation",
     sub: "Highly Commendable Vendor (2023–2024)",
     desc: "Awarded by Veeta Day in recognition of consistent quality supplies and reliable service support for operations.",
-    img: "/awards/3.png",
+    img: "/awards/3.webp",
     kind: "award",
   },
   {
     title: "Grofers Annual Vendor Meet",
     sub: "Distinguished Partnership (2019)",
     desc: "Presented at the Grofers Annual Vendor Meet 2019 in appreciation of reliable and distinguished supply partnership.",
-    img: "/awards/4.png",
+    img: "/awards/4.webp",
     kind: "award",
   },
   {
     title: "I.A.M.A. Membership Certificate",
     sub: "Industrial Area Manufacturers' Association",
     desc: "Recognised member of the Industrial Area Manufacturers' Association (Regd.), Bulandshahr Road Industrial Area, Ghaziabad.",
-    img: "/awards/5.png",
+    img: "/awards/5.webp",
     kind: "award",
   },
   {
     title: "Good Morning Certificate of Appreciation",
     sub: "Highly Commendable Vendor (2023–2024)",
     desc: "Presented by Good Morning in recognition of outstanding support, consistent quality supplies and services.",
-    img: "/awards/6.png",
+    img: "/awards/6.webp",
     kind: "award",
   },
 ];
@@ -112,7 +112,7 @@ const FEATURED_CARDS = [
     description:
       "Explore our quality assurance standards, in-house laboratory testing and documented inspection controls.",
     href: "/quality",
-    img: "/img/consistency-v2/research-05-prem-quality-testing-laboratory.jpg",
+    img: "/quality/hero-inspection.webp",
     alt: "Prem quality-control laboratory",
   },
   {
@@ -121,7 +121,7 @@ const FEATURED_CARDS = [
     description:
       "Explore the facilities, machinery and manufacturing systems that support industrial production.",
     href: "/infrastructure",
-    img: "/img/consistency-v2/journey-06-sheet-metal-manufacturing-photograph.jpg",
+    img: "/sheetmetal/press-new.webp",
     alt: "Sheet metal manufacturing photograph",
   },
   {
@@ -130,13 +130,13 @@ const FEATURED_CARDS = [
     description:
       "Discover the OEMs, consumer brands and industrial leaders we supply across India.",
     href: "/clients",
-    img: "/img/consistency-v2/journey-07-collaborative-design-team-from-prem-catalogue.jpg",
+    img: "/about/office-.webp",
     alt: "Collaborative design team imagery from the company catalogue",
   },
 ];
 
 export default function AwardsPage({
-  heroImage = "/awards/awards-banner.jpg",
+  heroImage = "/awards/awards-banner.webp",
   heroImageAlt = "Prem Industries Awards and Recognition",
   breadcrumbs = [
     { label: "Home", href: "/" },

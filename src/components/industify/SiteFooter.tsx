@@ -14,13 +14,7 @@ import {
   MapPin,
 } from "lucide-react";
 
-import { pdfCopy } from "@/app/_shared/pdf-copy";
-import { siteUiCopy } from "@/app/_shared/site-ui-copy";
-
 import "./site-footer.css";
-
-const ui = siteUiCopy.footer;
-const { phone, website } = pdfCopy;
 
 const COMPANY_DESCRIPTION =
   "Established in 1977, Prem Industries India Limited is a diversified manufacturing group delivering innovative packaging, injection moulding, sheet metal and engineering solutions across industries.";
@@ -60,9 +54,9 @@ const SOCIAL_LINKS: Array<{
 
 const contactRows = [
   {
-    label: ui.phoneLabel,
-    value: phone,
-    href: `tel:${phone.replace(/\s+/g, "")}`,
+    label: "Phone:",
+    value: "+91-84472 47227",
+    href: "tel:+918447247227",
     icon: <PhoneIcon size={16} strokeWidth={2} aria-hidden="true" />,
     external: false,
   },
@@ -74,14 +68,14 @@ const contactRows = [
     external: false,
   },
   {
-    label: ui.websiteLabel,
-    value: website,
-    href: `https://${website}`,
+    label: "Website:",
+    value: "www.premindustries.in",
+    href: "https://www.premindustries.in",
     icon: <Globe size={16} strokeWidth={2} aria-hidden="true" />,
     external: true,
   },
   {
-    label: ui.locationLabel,
+    label: "Location:",
     value: "Ghaziabad, Uttar Pradesh, India",
     href: undefined,
     icon: <MapPin size={16} strokeWidth={2} aria-hidden="true" />,

@@ -156,7 +156,7 @@ export default function Infrastructure() {
         <div className="press-infra-media">
           <div className="press-infra-image">
             <Image
-              src="/sheetmetal/5.jpg.jpeg"
+              src="/sheetmetal/5.jpg.webp"
               alt="Press shop infrastructure"
               fill
               sizes="(max-width: 900px) 100vw, 40vw"

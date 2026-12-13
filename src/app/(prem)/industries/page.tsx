@@ -5,7 +5,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Rubik, Open_Sans } from "next/font/google";
 
-import { buildPageMetadata } from "@/app/_shared/seo";
+import { buildPageMetadata } from "@/components/common/seo";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 import "@/styles/prem-unified.css";
@@ -32,7 +32,7 @@ export const metadata = buildPageMetadata({
   title: "Industries We Support | Prem Industries India Limited",
   description:
     "Prem Industries serves OEM, industrial and high-volume commercial buyers across six core markets. Each industry maps customer requirements to the relevant Prem business, manufacturing capability, and application across packaging, sheet metal, injection moulding and steel processing.",
-  image: "/sheetmetal/about.jpg",
+  image: "/sheetmetal/about.webp",
   imageAlt: "Prem Industries India Limited manufacturing facility",
 });
 
@@ -43,7 +43,7 @@ const featuredIndustries = [
     ctaLabel: "Explore Injection Moulding",
     description:
       "Plastic components for home appliances, consumer electronics, and durable goods through injection moulding and OEM/ODM programs.",
-    image: "/img/products/home-cooler.jpeg",
+    image: "/whatsnew/coolers/cooler.webp",
     imageAlt:
       "Consumer durables and appliance components at Prem Industries India Limited",
   },
@@ -53,7 +53,7 @@ const featuredIndustries = [
     ctaLabel: "Explore Packaging Solutions",
     description:
       "Corrugated boxes, mailers, tapes, and protective packaging for fulfilment, retail, and e-commerce supply chains.",
-    image: "/img/products/home-hero-packaging.jpg",
+    image: "/home/hero-packaging.webp",
     imageAlt: "Corrugated packaging boxes at Prem Industries India Limited",
   },
 ];
@@ -65,7 +65,7 @@ const coreIndustries = [
     ctaLabel: "Explore Sheet Metal",
     description:
       "Precision sheet metal components, press shop parts, and fabrication for automotive and mobility OEM supply chains.",
-    image: "/img/products/sheet-press.jpg",
+    image: "/sheetmetal/press-new.webp",
     imageAlt:
       "Sheet metal pressing for automotive components at Prem Industries India Limited",
   },
@@ -75,7 +75,7 @@ const coreIndustries = [
     ctaLabel: "Explore Packaging",
     description:
       "Flexible laminates, pouches, cartons, and food-safe packaging for fast-moving consumer goods and food brands.",
-    image: "/img/products/paper-cups-and-plates.jpg",
+    image: "/home/hero-retail.webp",
     imageAlt:
       "Food-safe packaging boxes, cups, and plates at Prem Industries India Limited",
     imagePosition: "92% center",
@@ -86,7 +86,7 @@ const coreIndustries = [
     ctaLabel: "Explore Moulding Capabilities",
     description:
       "Housings, enclosures, and components for electronics and electrical equipment through injection moulding and sheet metal fabrication.",
-    image: "/img/products/injection-line.webp",
+    image: "/home/hero-packaging.webp",
     imageAlt:
       "Injection moulding line for electronics components at Prem Industries India Limited",
   },
@@ -96,7 +96,7 @@ const coreIndustries = [
     ctaLabel: "Explore Steel & Fabrication",
     description:
       "Structural steel, fabricated components, and industrial parts for infrastructure, construction, and engineering projects.",
-    image: "/img/products/sheet-weld.jpg",
+    image: "/sheetmetal/fabrication-process.webp",
     imageAlt:
       "Sheet metal fabrication and welding for infrastructure at Prem Industries India Limited",
   },
@@ -117,7 +117,7 @@ export default function IndustriesPage() {
         title="Industries We Support | Prem Industries India Limited"
         description="Prem Industries serves OEM, industrial and high-volume commercial buyers across six core markets. Each industry maps customer requirements to the relevant Prem business, manufacturing capability, and application across packaging, sheet metal, injection moulding and steel processing."
         breadcrumbs={breadcrumbItems}
-        image="/sheetmetal/about.jpg"
+        image="/sheetmetal/about.webp"
       />
       <nav aria-label="Breadcrumb" className="pm-unified-breadcrumb">
         <div className="pm-unified-shell">
@@ -149,7 +149,7 @@ export default function IndustriesPage() {
       <header className="industries-hero pm-unified-hero">
         <div className="pm-unified-hero-media">
           <Image
-            src="/sheetmetal/about.jpg"
+            src="/sheetmetal/about.webp"
             alt="Prem Industries India Limited manufacturing facility"
             fill
             priority

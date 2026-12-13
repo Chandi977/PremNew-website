@@ -4,6 +4,7 @@ import { AboutSection, DivisionCardsSection } from "@/components/home/HomeSectio
 import { DeliveryModelSection } from "@/components/home/DeliveryModelSection";
 import { WhatsNewSection } from "@/components/home/WhatsNewSection";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
+import "@/components/common/faq-section.css";
 
 export const metadata: Metadata = {
   title: "Industrial Manufacturing Company in India | Prem Industries",
@@ -51,23 +52,49 @@ export default function Home() {
         description="Prem Industries is an industrial manufacturing company in India and an OEM manufacturing company in India, delivering integrated manufacturing solutions across packaging, sheet metal, injection moulding, steel processing and OEM contract manufacturing."
         breadcrumbs={[{ label: "Home", href: "/" }]}
         image="/home/PremHero.mp4"
+        faq={{
+          title: "Frequently Asked Questions — Prem Industries India Limited",
+          items: [
+            {
+              question: "What manufacturing divisions does Prem Industries India Limited operate?",
+              answer:
+                "Prem Industries India Limited operates across four integrated business areas: industrial and custom packaging (corrugated boxes, offset folding cartons, flexible laminates, rigid boxes, labels and tapes), sheet metal fabrication and press shop components, plastic injection moulding (160T to 3000T), and processed steel trading (PPGI, PPGL, Galvalume, stainless steel, coils and structural steel).",
+            },
+            {
+              question: "Where are Prem Industries manufacturing units located?",
+              answer:
+                "We operate four specialized manufacturing units spanning 4,75,000 square feet across Ghaziabad, Greater Noida and Dadri in Uttar Pradesh (Delhi NCR), supported by six warehousing locations covering 1,00,000 square feet in North India.",
+            },
+            {
+              question: "Does Prem Industries support OEM, ODM and contract manufacturing programs?",
+              answer:
+                "Yes. Established in 1977, Prem Industries partners with OEMs, consumer durable brands, automotive suppliers, FMCG companies and e-commerce leaders for high-volume contract manufacturing, custom tooling, in-house mould maintenance and turnkey ODM assemblies including air coolers and kitchen chimneys.",
+            },
+            {
+              question: "What quality certifications and testing facilities do you maintain?",
+              answer:
+                "Our operations are ISO 9001:2015 and FSC certified, backed by dedicated in-house quality testing laboratories, documented process controls, dimensional inspection equipment and trained quality specialists across every production stage.",
+            },
+            {
+              question: "Can Prem Industries handle both low-volume prototyping and high-volume recurring orders?",
+              answer:
+                "Yes. Our vertically integrated facilities and in-house tool room are structured to support initial prototyping, sampling and pilot runs as well as scalable, just-in-time recurring production schedules for enterprise supply chains.",
+            },
+            {
+              question: "How does Prem Industries approach sustainability in manufacturing?",
+              answer:
+                "We prioritize recyclable materials, waste reduction and energy efficiency across our packaging, plastics and metal programs. A 0.5 MW solar power plant is already operational, and we are working toward 100% carbon-free electrical generation by 2030.",
+            },
+          ],
+        }}
       />
       <div className="pm-legacy-part">
-
             <div className="industify_slider_alpha" data-desc-show="yes" data-category-show="yes" data-nav-types="square" data-autoplay-switch="enabled" data-autoplay-time="8000" data-effect="fade" data-progress="enabled" data-box-pos="cr" data-img-effect="enabled" data-text-effect="enabled">
-
-
               <div className="owl_control">
                 <div className="fn_prev"><span><span className="a"></span><span className="b"></span><span className="c"></span></span></div>
                 <div className="fn_next"><span><span className="a"></span><span className="b"></span><span className="c"></span></span></div>
               </div>
-
-
-
               <div className="swiper-pagination"></div>
-
-
-
               <div className="swiper-wrapper">
                 <div className="swiper-slide">
                   <div className="item">
@@ -91,7 +118,7 @@ export default function Home() {
 
                 <div className="swiper-slide">
                   <div className="item">
-                    <div className="img_holder has-slider-video"><video className="slider-media" autoPlay muted loop playsInline preload="metadata" aria-hidden="true"><source src="/home/Ecom.webm" type="video/webm" /></video></div>
+                    <div className="img_holder has-slider-video"><video className="slider-media" muted loop playsInline preload="none" aria-hidden="true"><source src="/home/Ecom.webm" type="video/webm" /></video></div>
                     <div className="title_holder">
                       <div className="inner">
                         <div className="in">
@@ -111,7 +138,7 @@ export default function Home() {
 
                 <div className="swiper-slide">
                   <div className="item">
-                    <div className="img_holder has-slider-video"><video className="slider-media" autoPlay muted loop playsInline preload="metadata" aria-hidden="true"><source src="/sheetmetal/Comp%201_1.mp4" type="video/mp4" /></video></div>
+                    <div className="img_holder has-slider-video"><video className="slider-media" muted loop playsInline preload="none" aria-hidden="true"><source src="/sheetmetal/Comp%201_1.mp4" type="video/mp4" /></video></div>
                     <div className="title_holder">
                       <div className="inner">
                         <div className="in">
@@ -131,7 +158,7 @@ export default function Home() {
 
                 <div className="swiper-slide">
                   <div className="item">
-                    <div className="img_holder has-slider-video"><video className="slider-media" autoPlay muted loop playsInline preload="metadata" aria-hidden="true"><source src="/injectionmolding/hero.webm" type="video/webm" /></video></div>
+                    <div className="img_holder has-slider-video"><video className="slider-media" muted loop playsInline preload="none" aria-hidden="true"><source src="/injectionmolding/hero.webm" type="video/webm" /></video></div>
                     <div className="title_holder">
                       <div className="inner">
                         <div className="in">
@@ -175,7 +202,7 @@ export default function Home() {
 
 
 
-            <div className="testimonial_section" data-bg-img="/home/Sustainability.jpg" style={{ backgroundImage: "url('/img/testimonial/bg.jpg')" }}>
+            <div className="testimonial_section" data-bg-img="/home/Sustainability.webp" style={{ backgroundImage: "url('/home/Sustainability.webp')" }}>
 
               <div className="overlay"></div>
 
@@ -183,7 +210,7 @@ export default function Home() {
               <div className="fn_cs_single_testimonial">
                 <div className="container">
                   <div className="inner">
-                    <img className="fn__svg" src="/svg/quotes.svg" alt="svg" />
+                    <img className="fn__svg" src="/svg/quotes.svg" alt="" width={40} height={40} loading="lazy" />
                     <div className="content_holder">
                       <p></p>
                       <h3>Integrated Manufacturing Capability</h3>
@@ -214,9 +241,9 @@ export default function Home() {
                      <li>
                       <div className="item">
                        <div className="img_holder">
-                        <img src="/sheetmetal/press-new.jpg" alt="Sheet Metal Components" />
-                        <div className="abs_img" data-bg-img="/sheetmetal/press-new.jpg" style={{ backgroundImage: "url('/sheetmetal/press-new.jpg')" }}></div>
-                        <a href="/case-studies/sheet-metal-automotive-bracket-line"></a>
+                        <img src="/sheetmetal/press-new.webp" alt="Sheet Metal Components" width={560} height={375} loading="lazy" />
+                        <div className="abs_img" data-bg-img="/sheetmetal/press-new.webp" style={{ backgroundImage: "url('/sheetmetal/press-new.webp')" }}></div>
+                        <a href="/case-studies/sheet-metal-automotive-bracket-line" aria-label="View Sheet Metal Components Case Study"></a>
                        </div>
                        <div className="title_holder">
                         <h3><a href="/case-studies/sheet-metal-automotive-bracket-line">Sheet Metal Components</a></h3>
@@ -225,7 +252,7 @@ export default function Home() {
                            <a href="/case-studies/sheet-metal-automotive-bracket-line">
                             <span className="text">View Case Study</span>
                             <span className="arrow">
-                             <img className="fn__svg" src="/svg/arrow-r.svg" alt="svg" />
+                             <img className="fn__svg" src="/svg/arrow-r.svg" alt="" width={16} height={16} loading="lazy" />
                             </span>
                            </a>
                         </p>
@@ -235,9 +262,9 @@ export default function Home() {
                      <li>
                       <div className="item">
                        <div className="img_holder">
-                        <img src="/injectionmolding/injection.webp" alt="Injection Moulding" />
+                        <img src="/injectionmolding/injection.webp" alt="Injection Moulding" width={560} height={375} loading="lazy" />
                         <div className="abs_img" data-bg-img="/injectionmolding/injection.webp" style={{ backgroundImage: "url('/injectionmolding/injection.webp')" }}></div>
-                        <a href="/case-studies/injection-molding-appliance-housing"></a>
+                        <a href="/case-studies/injection-molding-appliance-housing" aria-label="View Injection Moulding Case Study"></a>
                        </div>
                        <div className="title_holder">
                         <h3><a href="/case-studies/injection-molding-appliance-housing">Injection Moulding</a></h3>
@@ -246,7 +273,7 @@ export default function Home() {
                            <a href="/case-studies/injection-molding-appliance-housing">
                             <span className="text">View Case Study</span>
                             <span className="arrow">
-                             <img className="fn__svg" src="/svg/arrow-r.svg" alt="svg" />
+                             <img className="fn__svg" src="/svg/arrow-r.svg" alt="" width={16} height={16} loading="lazy" />
                             </span>
                            </a>
                         </p>
@@ -256,9 +283,9 @@ export default function Home() {
                      <li>
                       <div className="item">
                        <div className="img_holder">
-                        <img src="/sheetmetal/slitting-1.jpg" alt="Coil Processing" />
-                        <div className="abs_img" data-bg-img="/sheetmetal/slitting-1.jpg" style={{ backgroundImage: "url('/sheetmetal/slitting-1.jpg')" }}></div>
-                        <a href="/case-studies/coil-processing-fast-turnaround"></a>
+                        <img src="/sheetmetal/slitting-1.webp" alt="Coil Processing" width={560} height={375} loading="lazy" />
+                        <div className="abs_img" data-bg-img="/sheetmetal/slitting-1.webp" style={{ backgroundImage: "url('/sheetmetal/slitting-1.webp')" }}></div>
+                        <a href="/case-studies/coil-processing-fast-turnaround" aria-label="View Coil Processing Case Study"></a>
                        </div>
                        <div className="title_holder">
                         <h3><a href="/case-studies/coil-processing-fast-turnaround">Coil Processing</a></h3>
@@ -267,7 +294,7 @@ export default function Home() {
                            <a href="/case-studies/coil-processing-fast-turnaround">
                             <span className="text">View Case Study</span>
                             <span className="arrow">
-                             <img className="fn__svg" src="/svg/arrow-r.svg" alt="svg" />
+                             <img className="fn__svg" src="/svg/arrow-r.svg" alt="" width={16} height={16} loading="lazy" />
                             </span>
                            </a>
                         </p>
@@ -277,9 +304,9 @@ export default function Home() {
                      <li>
                       <div className="item">
                        <div className="img_holder">
-                        <img src="/clients/banner.jpg" alt="Our Clients" />
-                        <div className="abs_img" data-bg-img="/clients/banner.jpg" style={{ backgroundImage: "url('/clients/banner.jpg')" }}></div>
-                        <a href="/clients"></a>
+                        <img src="/clients/banner.webp" alt="Our Clients" width={560} height={375} loading="lazy" />
+                        <div className="abs_img" data-bg-img="/clients/banner.webp" style={{ backgroundImage: "url('/clients/banner.webp')" }}></div>
+                        <a href="/clients" aria-label="View Our Clients"></a>
                        </div>
                        <div className="title_holder">
                         <h3><a href="/clients">Our Clients</a></h3>
@@ -288,7 +315,7 @@ export default function Home() {
                            <a href="/clients">
                             <span className="text">View Clients</span>
                             <span className="arrow">
-                             <img className="fn__svg" src="/svg/arrow-r.svg" alt="svg" />
+                             <img className="fn__svg" src="/svg/arrow-r.svg" alt="" width={16} height={16} loading="lazy" />
                             </span>
                            </a>
                         </p>
@@ -300,96 +327,113 @@ export default function Home() {
                 </div>
                </div>
             </div>
-
-
-
-
-            <div className="blog_section">
-
-              <div className="overlay" data-bg-img="/img/blog/map.png" style={{ backgroundImage: "url('/img/blog/map.png')" }}></div>
-
-
-              <div className="fn_cs_main_title">
-                <div className="container">
-                  <div className="title_holder">
-                    <h3>Featured  </h3>
-                  </div>
-                </div>
-              </div>
-
-
-
-              <div className="fn_cs_triple_blog_modern fn_alpha">
-                 <div className="container">
-                  <div className="inner">
-
-                   <ul>
-                    <li>
-                       <div className="item">
-                        <div className="img_holder" data-bg-img="/aahar/AaharBanner2026.jpeg" style={{ backgroundImage: "url('/aahar/AaharBanner2026.jpeg')" }}>
-                         <div className="time">
-                          <span></span>
-
-                          <h5>Recent Event</h5>
-                          <h5></h5>
-                         </div>
-                         <a href="/blogs/aahar-2026-delhi"></a>
-                         <img src="/img/thumb/370-250.jpg" alt="" />
-                        </div>
-                        <div className="title_holder">
-                         <p className="t_header">By <a href="#">Prem Industries India Limited At New Delhi</a><a href="#"></a></p>
-                         <h3><a href="/blogs/aahar-2026-delhi">Prem Industries India Limited combines decades of operational experience with modern production systems to support OEM sourcing, industrial manufacturing, and supply continuity for growing businesses.</a></h3>
-                         <p className="t_footer"><a href="/blogs/aahar-2026-delhi">Read More</a></p>
-                        </div>
-                       </div>
-                    </li>
-                    <li>
-                       <div className="item">
-                        <div className="img_holder" data-bg-img="/home/sector-packagingsector.jpg" style={{ backgroundImage: "url('/home/sector-packagingsector.jpg')" }}>
-                         <div className="time">
-                          <span></span>
-
-                          <h5>Manufacturing Sectors</h5>
-                          <h5></h5>
-                         </div>
-                         <a href="/blogs/manufacturing-updates"></a>
-                         <img src="/img/thumb/370-250.jpg" alt="" />
-                        </div>
-                        <div className="title_holder">
-                         <p className="t_header">By <a href="#">Prem Industries India Limited</a><a href="#"></a></p>
-                         <h3><a href="/blogs/manufacturing-updates">Packaging, Steel, Retail, Construction, Sheet Metal & Injection Moulding Sectors</a></h3>
-                         <p className="t_footer"><a href="/blogs/manufacturing-updates">Read More</a></p>
-                        </div>
-                       </div>
-                    </li>
-                    <li>
-                       <div className="item">
-                        <div className="img_holder" data-bg-img="/home/Innovation.jpg" style={{ backgroundImage: "url('/home/Innovation.jpg')" }}>
-                         <div className="time">
-                          <span></span>
-
-                          <h5>Read The Full Coverage</h5>
-                          <h5>View All Blogs</h5>
-                         </div>
-                         <a href="/career"></a>
-                         <img src="/img/thumb/370-250.jpg" alt="" />
-                        </div>
-                        <div className="title_holder">
-                         <p className="t_header">By <a href="#">Established in 1977</a> <a href="#">Advanced Technology Integration</a></p>
-                         <h3><a href="/career">Protecting your products with innovative solutions.</a></h3>
-                         <p className="t_footer"><a href="/career">Read More</a></p>
-                        </div>
-                       </div>
-                    </li>
-                   </ul>
-
-                  </div>
-                 </div>
-              </div>
-
-
-            </div>
       </div>
+
+      <section className="pm-faq-section" id="home-faq" aria-labelledby="home-faq-title">
+        <div className="pm-faq-shell">
+          <div className="pm-faq-header">
+            <span className="pm-faq-eyebrow">Common Questions</span>
+            <h2 id="home-faq-title" className="pm-faq-heading">
+              Frequently
+              <br />
+              Asked Questions
+            </h2>
+          </div>
+
+          <div className="pm-faq-list">
+              <details className="pm-faq-item" open>
+                <summary>
+                  What manufacturing divisions does Prem Industries India Limited operate?
+                </summary>
+                <div className="pm-faq-answer">
+                  <p>
+                    Prem Industries India Limited operates across four integrated
+                    business areas: industrial and custom packaging (corrugated
+                    boxes, offset folding cartons, flexible laminates, rigid
+                    boxes, labels and tapes), sheet metal fabrication and press
+                    shop components, plastic injection moulding (160T to 3000T),
+                    and processed steel trading (PPGI, PPGL, Galvalume, stainless
+                    steel, coils and structural steel).
+                  </p>
+                </div>
+              </details>
+
+              <details className="pm-faq-item">
+                <summary>
+                  Where are Prem Industries manufacturing units located?
+                </summary>
+                <div className="pm-faq-answer">
+                  <p>
+                    We operate four specialized manufacturing units spanning
+                    4,75,000 square feet across Ghaziabad, Greater Noida and
+                    Dadri in Uttar Pradesh (Delhi NCR), supported by six
+                    warehousing locations covering 1,00,000 square feet in North
+                    India.
+                  </p>
+                </div>
+              </details>
+
+              <details className="pm-faq-item">
+                <summary>
+                  Does Prem Industries support OEM, ODM and contract manufacturing programs?
+                </summary>
+                <div className="pm-faq-answer">
+                  <p>
+                    Yes. Established in 1977, Prem Industries partners with OEMs,
+                    consumer durable brands, automotive suppliers, FMCG companies
+                    and e-commerce leaders for high-volume contract
+                    manufacturing, custom tooling, in-house mould maintenance and
+                    turnkey ODM assemblies including air coolers and kitchen
+                    chimneys.
+                  </p>
+                </div>
+              </details>
+
+              <details className="pm-faq-item">
+                <summary>
+                  What quality certifications and testing facilities do you maintain?
+                </summary>
+                <div className="pm-faq-answer">
+                  <p>
+                    Our operations are ISO 9001:2015 and FSC certified, backed by
+                    dedicated in-house quality testing laboratories, documented
+                    process controls, dimensional inspection equipment and
+                    trained quality specialists across every production stage.
+                  </p>
+                </div>
+              </details>
+
+              <details className="pm-faq-item">
+                <summary>
+                  Can Prem Industries handle both low-volume prototyping and high-volume recurring orders?
+                </summary>
+                <div className="pm-faq-answer">
+                  <p>
+                    Yes. Our vertically integrated facilities and in-house tool
+                    room are structured to support initial prototyping, sampling
+                    and pilot runs as well as scalable, just-in-time recurring
+                    production schedules for enterprise supply chains.
+                  </p>
+                </div>
+              </details>
+
+              <details className="pm-faq-item">
+                <summary>
+                  How does Prem Industries approach sustainability in manufacturing?
+                </summary>
+                <div className="pm-faq-answer">
+                  <p>
+                    We prioritize recyclable materials, waste reduction and
+                    energy efficiency across our packaging, plastics and metal
+                    programs. A 0.5 MW solar power plant is already operational,
+                    and we are working toward 100% carbon-free electrical
+                    generation by 2030.
+                  </p>
+                </div>
+              </details>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

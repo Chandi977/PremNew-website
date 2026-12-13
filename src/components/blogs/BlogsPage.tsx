@@ -12,7 +12,7 @@ import {
 } from "@/components/prem-consistency/ScrollDrivenMotion";
 import "@/styles/prem-consistency-v2.css";
 
-import { BLOG_ARTICLES } from "@/app/_shared/blog-articles";
+import { BLOG_ARTICLES } from "@/components/blogs/BlogArticleData";
 import { BlogsJournalClient, type BlogArticle } from "./BlogsJournalClient";
 import "./blogs.css";
 
@@ -39,7 +39,7 @@ const articles: BlogArticle[] = [
     category: "Events & exhibitions",
     dateLabel: "10–14 March 2026",
     sortDate: "2026-03-14",
-    image: "/aahar/AaharBanner2026.jpeg",
+    image: "/aahar/AaharBanner2026.webp",
     alt: "Prem Industries India Limited at AAHAR 2026, New Delhi",
     href: "/blogs/aahar-2026-delhi",
   },
@@ -51,7 +51,7 @@ const articles: BlogArticle[] = [
     category: "Manufacturing",
     dateLabel: "4 Apr 2025",
     sortDate: "2025-04-04",
-    image: "/img/products/home-hero-packaging.jpg",
+    image: "/home/hero-packaging.webp",
     alt: "Prem Industries manufacturing floor",
     href: "/blogs/manufacturing-updates",
   },
@@ -82,7 +82,7 @@ export default function BlogsPage() {
         ]}
         title="Blogs & Insights"
         lede="Explore industry perspectives, product innovations and stories from across Prem Industries."
-        image="/img/consistency-v2/journey-01-greater-noida-manufacturing-facility-from-company-catalogue.jpg"
+        image="/unit/Unit3.webp"
         alt="Prem Industries manufacturing and packaging facility"
         primaryHref="#blogs-journal"
         primaryLabel="Explore articles"
@@ -104,7 +104,7 @@ export default function BlogsPage() {
             <div className="blogs-featured-media">
               <div className="blogs-featured-frame">
                 <Image
-                  src="/aahar/AaharBanner2026.jpeg"
+                  src="/aahar/AaharBanner2026.webp"
                   alt="AAHAR 2026 — Event announcement artwork"
                   fill
                   sizes="(max-width: 980px) 100vw, 48vw"

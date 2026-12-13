@@ -10,6 +10,7 @@ import {
   FirstFoldHero,
 } from "@/components/about/AboutFirstFold";
 import "./contact.css";
+import "@/components/common/faq-section.css";
 
 const rubik = Rubik({
   subsets: ["latin"],
@@ -56,7 +57,7 @@ const MANUFACTURING_UNITS = [
     city: "Ghaziabad",
     address:
       "C-209, Bulandshahar Road, NH-24, near Silver City Mall, Industrial Area, Ghaziabad, Uttar Pradesh 201009",
-    image: "/unit/Unit1.png",
+    image: "/unit/Unit1.webp",
     alt: "Unit 1 Flexible packaging facility in Ghaziabad",
     directionsUrl:
       "https://www.google.com/maps/search/?api=1&query=C-209+Bulandshahar+Road+Industrial+Area+Ghaziabad+Uttar+Pradesh+201009",
@@ -67,7 +68,7 @@ const MANUFACTURING_UNITS = [
     city: "Ghaziabad",
     address:
       "Plot No. 22/13 to 22/16, South Side GT Road Industrial Area, Ghaziabad, Uttar Pradesh 201009",
-    image: "/unit/Unit-2.jpg.jpeg",
+    image: "/unit/Unit-2.webp",
     alt: "Unit 2 Offset printing facility in Ghaziabad",
     directionsUrl:
       "https://www.google.com/maps/search/?api=1&query=Plot+22+13+South+Side+GT+Road+Industrial+Area+Ghaziabad+Uttar+Pradesh+201009",
@@ -78,7 +79,7 @@ const MANUFACTURING_UNITS = [
     city: "Greater Noida",
     address:
       "Plot No. 32, Ecotech-12, Greater Noida, Gautam Buddha Nagar, Uttar Pradesh 201306",
-    image: "/unit/Unit3.png",
+    image: "/unit/Unit3.webp",
     alt: "Unit 3 Corrugation facility in Greater Noida",
     directionsUrl:
       "https://www.google.com/maps/search/?api=1&query=Plot+32+Ecotech+12+Greater+Noida+Uttar+Pradesh+201306",
@@ -89,7 +90,7 @@ const MANUFACTURING_UNITS = [
     city: "Dadri",
     address:
       "Opposite Shiv Nadar University, Dadri Bypass Road, Village Chithera, Dadri, Gautam Buddha Nagar, Uttar Pradesh 203207",
-    image: "/unit/Unit4.png",
+    image: "/unit/Unit4.webp",
     alt: "Unit 4 Sheet metal components facility in Dadri",
     caption: "Architect's rendering, company profile",
     directionsUrl:
@@ -174,7 +175,7 @@ export default function ContactPage() {
           transition={{ duration: 0.9, ease: EASE_OUT }}
         >
           <Image
-            src="/contact/banner.jpg"
+            src="/contact/banner.webp"
             alt="Manufacturing facility at Prem Industries"
             fill
             priority
@@ -497,6 +498,100 @@ export default function ContactPage() {
                 </div>
               </motion.article>
             ))}
+          </div>
+        </section>
+      </AboutSectionReveal>
+
+      <AboutSectionReveal>
+        <section
+          className="pm-faq-section"
+          id="contact-faq"
+          aria-labelledby="contact-faq-title"
+        >
+          <div className="pm-faq-shell">
+            <div className="pm-faq-header">
+              <span className="pm-faq-eyebrow">Enquiry Support</span>
+              <h2 id="contact-faq-title" className="pm-faq-heading">
+                Frequently
+                <br />
+                Asked Questions
+              </h2>
+            </div>
+
+            <div className="pm-faq-list">
+                <details className="pm-faq-item" open>
+                  <summary>
+                    What details should I include when submitting an RFQ or enquiry?
+                  </summary>
+                  <div className="pm-faq-answer">
+                    <p>
+                      To help our engineering and sales teams respond accurately,
+                      please include your product category (packaging, sheet
+                      metal, injection moulding, or processed steel), material
+                      grade or ply requirements, approximate dimensions or CAD
+                      drawings, expected order quantity, and target delivery
+                      location.
+                    </p>
+                  </div>
+                </details>
+
+                <details className="pm-faq-item">
+                  <summary>
+                    How quickly does the Prem Industries team respond to enquiries?
+                  </summary>
+                  <div className="pm-faq-answer">
+                    <p>
+                      Our B2B enquiry desk reviews incoming emails and calls
+                      during business hours and typically responds within one
+                      business day with next steps, technical clarification, or
+                      a quotation timeline.
+                    </p>
+                  </div>
+                </details>
+
+                <details className="pm-faq-item">
+                  <summary>
+                    Can I request product samples or prototypes before placing a bulk order?
+                  </summary>
+                  <div className="pm-faq-answer">
+                    <p>
+                      Yes. We support structural sampling for packaging,
+                      prototype fabrication for sheet metal components, and trial
+                      runs for injection moulded parts so you can validate fit,
+                      finish, and performance prior to full-scale production.
+                    </p>
+                  </div>
+                </details>
+
+                <details className="pm-faq-item">
+                  <summary>
+                    How do I schedule a plant visit or quality audit at one of your units?
+                  </summary>
+                  <div className="pm-faq-answer">
+                    <p>
+                      Because our four manufacturing units across Ghaziabad,
+                      Greater Noida, and Dadri specialize in different
+                      divisions, please call or email our team in advance with
+                      your preferred date and division of interest so we can
+                      confirm the right facility and arrange your visit.
+                    </p>
+                  </div>
+                </details>
+
+                <details className="pm-faq-item">
+                  <summary>
+                    Do you supply across India and support export packaging or OEM shipments?
+                  </summary>
+                  <div className="pm-faq-answer">
+                    <p>
+                      Yes. Backed by six warehousing locations in North India
+                      and established logistics partners, we deliver pan-India
+                      for domestic supply chains and support export-grade
+                      packaging and OEM component dispatches.
+                    </p>
+                  </div>
+                </details>
+            </div>
           </div>
         </section>
       </AboutSectionReveal>

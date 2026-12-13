@@ -7,7 +7,7 @@ import {
   SECTOR_SHOWCASES,
   type ClientItem,
   type ClientSectorId,
-} from "@/app/_shared/clients-data";
+} from "@/components/clients/ClientDirectoryData";
 
 interface SectorSpotlightProps {
   clients: ClientItem[];

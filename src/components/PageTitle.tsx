@@ -7,7 +7,7 @@ export function PageTitle({ title, crumbs }: { title: string; crumbs: Crumb[] })
     <section className="relative overflow-hidden bg-bg-dark text-ink-invert">
       <div
         className="absolute inset-0 bg-cover bg-center opacity-20"
-        style={{ backgroundImage: "url('/img/slider/2.jpg')" }}
+        style={{ backgroundImage: "url('/home/hero-packaging.webp')" }}
         aria-hidden="true"
       />
       <div className="absolute inset-0 bg-gradient-to-r from-bg-dark via-bg-dark/90 to-bg-dark/70" aria-hidden="true" />

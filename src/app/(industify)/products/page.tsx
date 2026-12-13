@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 
-import { siteConfig } from "@/app/_shared/site";
-
 import ProductsPage from "@/components/products/ProductsPage";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
@@ -21,12 +19,12 @@ export function generateMetadata(): Metadata {
     alternates: { canonical: "/products" },
     openGraph: {
       type: "website",
-      siteName: siteConfig.name,
+      siteName: "Prem Industries India Limited",
       title: "Products | Prem Industries",
       description:
         "Prem Industries manufactures packaging, sheet metal components, plastic injection moulding products and processed steel across vertically integrated facilities in North India.",
       url: "/products",
-      locale: siteConfig.locale,
+      locale: "en_IN",
     },
     twitter: {
       card: "summary_large_image",

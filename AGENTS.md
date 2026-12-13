@@ -40,3 +40,16 @@ Every agent working on frontend or UI tasks MUST read and follow all six `.openc
 - Do NOT generate generic AI-designed or "vibe-coded" UI
 - Preserve existing functionality: business logic, API integrations, routing, SEO metadata, structured data, forms, accessibility, authentication
 - The existing website's approved visual identity is the primary source of truth
+
+## Static Website Content Architecture
+
+These rules apply to predefined, static website presentation content and reconcile with the component-reuse guidance above by keeping reusable runtime behaviour separate from independently editable page content.
+
+1. All predefined visible page content must be authored directly in JSX.
+2. Do not store static presentation content in external data files.
+3. Do not use generic props-based templates for independently editable static pages.
+4. Do not render predefined static cards, paragraphs or lists using array mapping.
+5. Use explicit route directories for predefined pages.
+6. Allow duplication of static markup when it improves independent editability.
+7. Preserve shared functional components, runtime state, framework configuration and operational utilities.
+8. Preserve the existing design system, functionality and SEO.

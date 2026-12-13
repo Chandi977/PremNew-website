@@ -201,7 +201,7 @@
   clear: both;
   padding: 76px 0;
   background-color: #ffffff;
-  background-image: url("/img/about/bg-repeater.png");
+  background-image: none;
   background-repeat: repeat;
   color: #14254c;
   font-family: var(--font-inter-ui, "Inter"), Arial, sans-serif;

@@ -24,19 +24,19 @@ const SLIDE_DURATION_MS = 11000;
 const heroSlides = [
   {
     id: "slide-1",
-    image: "/sustainability/banner-desktop-1.jpg",
+    image: "/sustainability/banner-desktop-1.webp",
     alt: "Solar energy and clean manufacturing power",
     title: "400MW Solar Plant Installed",
   },
   {
     id: "slide-2",
-    image: "/sustainability/banner-desktop-2.jpg",
+    image: "/sustainability/banner-desktop-2.webp",
     alt: "Zero water discharge and circular water management",
     title: "Zero Water Discharge",
   },
   {
     id: "slide-3",
-    image: "/sustainability/banner-desktop-3.png",
+    image: "/sustainability/banner-desktop-3.webp",
     alt: "Plastic recycling and Extended Producer Responsibility",
     title: "Plastic Recycling & EPR",
   },
@@ -48,7 +48,7 @@ const storySections = [
     heading: "400MW Solar Plant Installed",
     intro:
       "We generate clean and renewable energy to power our manufacturing operations — with 400MW currently installed and planning to scale to 500MW by 2030.",
-    image: "/sustainability/tab-1-1.jpg",
+    image: "/sustainability/tab-1-1.webp",
     imageAlt: "Clean solar power generation and renewable energy",
     subheading: "Scaling Clean Energy to 500MW by 2030",
     body: "With 400MW of solar power capacity installed across our operations, Prem Industries is planning to expand to 500MW by 2030. By powering our manufacturing lines with renewable electricity, we steadily reduce our operational carbon footprint.",
@@ -60,7 +60,7 @@ const storySections = [
     heading: "Zero Water Discharge",
     intro:
       "All our facilities eliminate all liquid waste by employing pretreatment, filtration, evaporation, and crystallization.",
-    image: "/sustainability/tab-2-1.jpg",
+    image: "/sustainability/tab-2-1.webp",
     imageAlt: "Zero water discharge and closed-loop water recovery",
     subheading: "Pretreatment, Filtration, Evaporation & Crystallization",
     body: "Every manufacturing facility operates a closed-loop liquid waste elimination system combining pretreatment, filtration, evaporation, and crystallization — ensuring zero liquid discharge and responsible water stewardship across all units.",
@@ -72,7 +72,7 @@ const storySections = [
     heading: "Plastic Recycling & Extended Producer Responsibility",
     intro:
       "We have a dedicated plastic recycling unit to reduce waste and minimize our carbon footprint, paired with Extended Producer Responsibility validated under Central Pollution Control Board guidelines.",
-    image: "/sustainability/tab-3-1.jpg",
+    image: "/sustainability/tab-3-1.webp",
     imageAlt: "Plastic recycling unit and CPCB-validated EPR accountability",
     subheading: "Dedicated Plastic Recycling Unit & CPCB-Validated EPR",
     body: "Our dedicated plastic recycling unit recovers and reprocesses waste to reduce landfill dependency and lower emissions. Validated under Central Pollution Control Board (CPCB) guidelines, our Extended Producer Responsibility (EPR) framework ensures transparent product lifecycle accountability — supported by FSC, Sedex, BRCS Packaging Materials, GMP, cGMP, ISO 22000:2018, ISO 14001:2015, and ISO 9001:2015 standards.",
@@ -520,7 +520,7 @@ export function SustainabilityView({ title }: SustainabilityPageProps) {
                 <ColumnAnimationSingle className="sus-bt-img-wrap">
                   <div className="sus-bt-img-box">
                     <Image
-                      src="/sustainability/power-the-future.png"
+                      src="/sustainability/power-the-future.webp"
                       alt="Our Commitment to Sustainability"
                       fill
                       sizes="(max-width: 768px) 100vw, 400px"

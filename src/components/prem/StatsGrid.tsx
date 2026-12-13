@@ -50,7 +50,7 @@ export function StatsGrid() {
 
         <div className="growth-image">
           <img
-            src="/img/about/right.jpg"
+            src="/about/vision.webp"
             alt="Prem Industries manufacturing facility - industrial operations"
             width={800}
             height={600}

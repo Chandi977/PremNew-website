@@ -52,7 +52,7 @@ export default function Page() {
           { label: "Services", href: "/services" },
           { label: "Packaging Solutions", href: "/packaging" },
         ]}
-        image="/img/service/single/9.jpg"
+        image="/injectionmolding/injection.webp"
       />
       <div className="industify_fn_pagetitle">
             <div className="container">
@@ -86,7 +86,7 @@ export default function Page() {
                   <div className="industify_fn_service_single">
 
                     <div className="img_holder">
-                      <img src="/img/service/single/9.jpg" alt="" />
+                      <img src="/injectionmolding/injection.webp" alt="" />
                     </div>
 
                     <div className="desc_holder">

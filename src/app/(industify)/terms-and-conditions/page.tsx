@@ -23,7 +23,7 @@ export default function Page() {
           { label: "Terms &amp; Conditions", href: "/terms-and-conditions" },
         ]}
       />
-          <div className="prem-asset-banner" style={{ backgroundImage: "url('/terms-and-conditions/banner.jpg')" }}>
+          <div className="prem-asset-banner" style={{ backgroundImage: "url('/terms-and-conditions/banner.webp')" }}>
             <div className="prem-asset-inner"><h1>Terms &amp; Conditions</h1></div>
           </div>
 

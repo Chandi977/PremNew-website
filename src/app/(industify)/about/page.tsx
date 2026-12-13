@@ -64,7 +64,7 @@ export default function AboutPage() {
           { label: "Home", href: "/" },
           { label: "About Us", href: "/about" },
         ]}
-        image="/about/vision.jpg"
+        image="/about/hero.webp"
       />
       <AboutLegacyBehavior />
       <FirstFoldHero as="div" className="about-hero-fold" defaultOffset={138}>
@@ -121,9 +121,9 @@ export default function AboutPage() {
             <div className="bg_holder">
               <div
                 className="o_img"
-                data-bg-img="/about/vision.jpg"
+                data-bg-img="/about/hero.webp"
                 style={{
-                  backgroundImage: "url('/about/vision.jpg')",
+                  backgroundImage: "url('/about/hero.webp')",
                   backgroundSize: "cover",
                   backgroundPosition: "center",
                   backgroundRepeat: "no-repeat",
@@ -210,11 +210,11 @@ export default function AboutPage() {
               <div className="about-page-media about-page-media--facility">
                 <div className="about-page-media-inner">
                   <Image
-                    src="/sheetmetal/about.jpg"
+                    src="/unit/Unit4.webp"
                     alt="Aerial view of Prem Industries India Limited manufacturing unit with solar rooftop"
                     fill
                     priority
-                    sizes="(max-width: 980px) 100vw, 46vw"
+                    sizes="(max-width: 980px) 100vw, 55vw"
                     className="about-page-image about-page-image--center"
                   />
                 </div>
@@ -462,15 +462,15 @@ export default function AboutPage() {
                     <div className="item">
                       <div className="img_holder">
                         <img
-                          src="/sheetmetal/fabrication-process.jpg"
+                          src="/about/OEM&IndustrialPartnerships.webp"
                           alt="OEM and industrial partnerships"
                         />
                         <div
                           className="abs_img"
-                          data-bg-img="/sheetmetal/fabrication-process.jpg"
+                          data-bg-img="/about/OEM&IndustrialPartnerships.webp"
                           style={{
                             backgroundImage:
-                              "url('/sheetmetal/fabrication-process.jpg')",
+                              "url('/about/OEM&IndustrialPartnerships.webp')",
                           }}
                         ></div>
                         <a href="/case-studies/sheet-metal-automotive-bracket-line"></a>
@@ -505,15 +505,15 @@ export default function AboutPage() {
                     <div className="item">
                       <div className="img_holder">
                         <img
-                          src="/injectionmolding/machine.png"
+                          src="/about/InjectionMouldingProductionWorkflow.webp"
                           alt="Precision injection moulding"
                         />
                         <div
                           className="abs_img"
-                          data-bg-img="/injectionmolding/machine.png"
+                          data-bg-img="/about/InjectionMouldingProductionWorkflow.webp"
                           style={{
                             backgroundImage:
-                              "url('/injectionmolding/machine.png')",
+                              "url('/about/InjectionMouldingProductionWorkflow.webp')",
                           }}
                         ></div>
                         <a href="/case-studies/injection-molding-appliance-housing"></a>
@@ -548,13 +548,13 @@ export default function AboutPage() {
                     <div className="item">
                       <div className="img_holder">
                         <img
-                          src="/about/about.jpg"
+                          src="/about/about.webp"
                           alt="Prem Industries established in 1977"
                         />
                         <div
                           className="abs_img"
-                          data-bg-img="/about/about.jpg"
-                          style={{ backgroundImage: "url('/about/about.jpg')" }}
+                          data-bg-img="/about/about.webp"
+                          style={{ backgroundImage: "url('/about/about.webp')" }}
                         ></div>
                         <a href="/case-studies/coil-processing-fast-turnaround"></a>
                       </div>
@@ -618,7 +618,7 @@ export default function AboutPage() {
                 <div className="img_wrap">
                   <span></span>
                   <img
-                    src="/sheetmetal/press-new.jpg"
+                    src="/sheetmetal/press-new.webp"
                     alt="Prem Industries manufacturing support"
                   />
                 </div>
@@ -635,36 +635,14 @@ export default function AboutPage() {
               Prem Industries India Limited brings packaging, injection moulding
               and sheet metal manufacturing together in one process-led group.
             </p>
-            <div className="prem-asset-grid">
-              <figure className="prem-asset-card">
-                <img
-                  src="/about/prem-group.png"
-                  alt="Prem Industries group companies"
-                  loading="lazy"
-                />
-              </figure>
-              <figure className="prem-asset-card">
-                <img
-                  src="/home/hero.png"
-                  alt="Prem Industries leadership office"
-                  loading="lazy"
-                />
-              </figure>
-              <figure className="prem-asset-card">
-                <img
-                  src="/sheetmetal/sustainability.jpg"
-                  alt="Sustainable manufacturing at Prem Industries"
-                  loading="lazy"
-                />
-              </figure>
-              <figure className="prem-asset-card">
-                <img
-                  src="/sheetmetal/infrastructure/bg.jpg"
-                  alt="Prem Industries production facility"
-                  loading="lazy"
-                />
-              </figure>
-            </div>
+            <figure className="about-group-capabilities-figure">
+              <img
+                src="/about/One%20Group,%20Many%20Capabilities.webp"
+                alt="Prem Industries capabilities across flexible laminates, corrugated boxes, paper bags, speciality tapes, injection moulding, sheet metal, and OEM/ODM"
+                loading="lazy"
+                className="about-group-capabilities-img"
+              />
+            </figure>
           </div>
         </div>
       </div>

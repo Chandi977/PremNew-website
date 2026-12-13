@@ -22,8 +22,8 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import { useRef, useState, useEffect, useCallback } from "react";
-import { motionTokens } from "@/app/_shared/motion-tokens";
-import { prefersReducedMotion } from "@/app/_shared/animation-utils";
+import { motionTokens } from "@/components/motion/motion-tokens";
+import { prefersReducedMotion } from "@/components/motion/animation-utils";
 
 interface Slide {
   id: string;

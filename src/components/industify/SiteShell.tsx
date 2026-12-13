@@ -3,14 +3,13 @@
 import { usePathname } from "next/navigation";
 import { useEffect, useLayoutEffect, useState } from "react";
 
-import { siteConfig } from "@/app/_shared/site";
-
 import { AutoReveal } from "./AutoReveal";
 import { GlobalFirstFoldSync } from "./GlobalFirstFoldSync";
 import { IndustifyFooter } from "./SiteFooter";
 import { IndustifyHeader } from "./SiteHeader";
 
-const { stylesheets, scripts: legacyScripts, scriptVersion } = siteConfig.legacyShell;
+const legacyScripts = ["jquery.js", "justified.js", "waypoints.js", "countto.js", "magnific-popup.js", "kenburnsy.js", "isotope.js", "lightgallery.js", "swiper.js", "parallax.js", "owl-carousel.js", "init.js"] as const;
+const scriptVersion = "ver=7";
 
 // Legacy scripts must load in dependency order:
 // 1. jquery.js first (every plugin depends on it)
@@ -66,28 +65,59 @@ function loadLegacyScriptsInOrder() {
   return legacyScriptsPromise;
 }
 
-function resumeHomeHeroMedia() {
-  window.dispatchEvent(new Event("industify:route-ready"));
+function muteVideoElement(video: HTMLVideoElement) {
+  video.muted = true;
+  video.defaultMuted = true;
+  video.volume = 0;
+  video.setAttribute("muted", "");
+  video.playsInline = true;
+}
+
+function playActiveHomeVideos() {
+  const allHomeVideos = document.querySelectorAll<HTMLVideoElement>(
+    ".industify_slider_alpha video, main video",
+  );
+  allHomeVideos.forEach(muteVideoElement);
 
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
   const activeVideos = document.querySelectorAll<HTMLVideoElement>(
     ".industify_slider_alpha .swiper-slide-active .slider-media",
   );
+  const activeSet = new Set(activeVideos);
+
+  if (activeVideos.length > 0) {
+    document
+      .querySelectorAll<HTMLVideoElement>(".industify_slider_alpha .slider-media")
+      .forEach((video) => {
+        if (!activeSet.has(video) && !video.paused) {
+          video.pause();
+        }
+      });
+  }
+
   const videos = activeVideos.length
     ? activeVideos
     : document.querySelectorAll<HTMLVideoElement>(
-        ".industify_slider_alpha .slider-media",
+        ".industify_slider_alpha .swiper-slide:first-child .slider-media",
       );
 
   videos.forEach((video) => {
-    video.muted = true;
-    video.defaultMuted = true;
-    video.playsInline = true;
-    void video.play().catch(() => {
-      // The poster remains a valid fallback if the browser blocks autoplay.
-    });
+    if (video.preload === "none") {
+      video.preload = "metadata";
+    }
+    muteVideoElement(video);
+    if (video.paused) {
+      void video.play().catch(() => {
+        // The poster remains a valid fallback if the browser blocks autoplay.
+      });
+    }
   });
+}
+
+function resumeHomeHeroMedia() {
+  window.dispatchEvent(new Event("industify:route-ready"));
+  playActiveHomeVideos();
 }
 
 export default function IndustifySiteShell({
@@ -141,19 +171,37 @@ export default function IndustifySiteShell({
     window.addEventListener("pageshow", handlePageShow);
     document.addEventListener("visibilitychange", handleVisibilityChange);
 
+    const sliderWrapper = document.querySelector(
+      ".industify_slider_alpha .swiper-wrapper",
+    );
+    const slideObserver =
+      sliderWrapper && typeof MutationObserver !== "undefined"
+        ? new MutationObserver(() => {
+            playActiveHomeVideos();
+          })
+        : null;
+    if (sliderWrapper && slideObserver) {
+      slideObserver.observe(sliderWrapper, {
+        subtree: true,
+        attributes: true,
+        attributeFilter: ["class"],
+      });
+    }
+
     return () => {
       window.cancelAnimationFrame(routeFrame);
       window.cancelAnimationFrame(mediaFrame);
       window.removeEventListener("pageshow", handlePageShow);
       document.removeEventListener("visibilitychange", handleVisibilityChange);
+      slideObserver?.disconnect();
     };
   }, [legacyScriptsLoaded, pathname]);
 
   return (
     <>
-      {stylesheets.map((href) => (
-        <link key={href} type="text/css" rel="stylesheet" href={href} />
-      ))}
+      <link rel="preload" as="style" href="/css/base.css?ver=3" />
+      <link rel="preload" as="style" href="/css/style.css?ver=3" />
+      <link type="text/css" rel="stylesheet" href="/css/industify-shell.css" />
       {/* Legacy scripts are injected sequentially above (jquery → plugins → swiper → init).
           Once they have finished loading the legacy markup is safe to hydrate. */}
       <div className="industify_fn_wrapper_all">

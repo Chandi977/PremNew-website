@@ -206,6 +206,12 @@
   max-width: 54ch;
 }
 
+@media (max-width: 640px) {
+  .gi-hero-visual .gi-cover-image {
+    object-position: 70% 50%;
+  }
+}
+
 /* ===== 2. Investing in our manufacturing future ===== */
 .gi-future {
   background: var(--color-brand-white);

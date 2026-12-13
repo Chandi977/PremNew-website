@@ -65,7 +65,7 @@ const FEATURED_CARDS = [
       "Explore the facilities, machinery and manufacturing systems that support industrial production.",
     href: "/infrastructure",
     external: false,
-    img: "/img/consistency-v2/journey-06-sheet-metal-manufacturing-photograph.jpg",
+    img: "/sheetmetal/press-new.webp",
     alt: "Sheet metal manufacturing photograph",
   },
   {
@@ -75,7 +75,7 @@ const FEATURED_CARDS = [
       "Our in-house R&D team combines expertise across packaging verticals to improve existing solutions and develop new ones.",
     href: "/research-and-development",
     external: false,
-    img: "/img/consistency-v2/journey-07-collaborative-design-team-from-prem-catalogue.jpg",
+    img: "/about/office-.webp",
     alt: "Collaborative design team imagery from the company catalogue",
   },
   {
@@ -85,14 +85,14 @@ const FEATURED_CARDS = [
       "Explore the company's packaging equipment, printing capabilities and product development approach.",
     href: "https://prempackaging.com/packaging-technology",
     external: true,
-    img: "/img/consistency-v2/journey-02-automated-corrugated-board-production-line.jpg",
+    img: "/home/hero-packaging.webp",
     alt: "5-ply automatic corrugated board line",
   },
 ];
 
 export default function QualityPage({
   title,
-  heroImage = "/img/consistency-v2/infrastructure-06-sheet-metal-components-facility.jpg",
+  heroImage = "/unit/Unit4.webp",
   heroImageAlt = "Prem Industries sheet metal manufacturing floor",
   breadcrumbs = [
     { label: "Home", href: "/" },
@@ -201,7 +201,7 @@ export default function QualityPage({
         </div>
         <figure className="q-excellence-photo">
           <Image
-            src="/img/consistency-v2/research-04-tool-room-machining-equipment.jpg"
+            src="/quality/process-control.webp"
             alt="Prem Industries in-house tool room and machining equipment"
             fill
             sizes="(max-width: 650px) 100vw, 48vw"
@@ -223,7 +223,7 @@ export default function QualityPage({
           <div className="q-photo-stack">
             <figure className="q-major">
               <Image
-                src="/img/consistency-v2/research-05-prem-quality-testing-laboratory.jpg"
+                src="/quality/hero-inspection.webp"
                 alt="Prem company catalogue photograph of quality-control laboratory"
                 fill
                 sizes="(max-width: 650px) 100vw, 44vw"
@@ -231,7 +231,7 @@ export default function QualityPage({
             </figure>
             <figure className="q-minor">
               <Image
-                src="/img/consistency-v2/research-07-specialist-operating-quality-testing-equipment.jpg"
+                src="/quality/in-process-testing.webp"
                 alt="Laboratory specialist operating quality testing equipment"
                 fill
                 sizes="(max-width: 650px) 50vw, 22vw"
@@ -239,7 +239,7 @@ export default function QualityPage({
             </figure>
             <figure className="q-minor">
               <Image
-                src="/img/consistency-v2/research-10-quality-specialists-inspecting-packaging.jpg"
+                src="/quality/dispatch-approval.webp"
                 alt="Prem quality team inspecting packaging"
                 fill
                 sizes="(max-width: 650px) 50vw, 22vw"
@@ -264,7 +264,7 @@ export default function QualityPage({
       <section className="q-statement">
         <div className="q-statement-bg" aria-hidden="true">
           <Image
-            src="/img/consistency-v2/infrastructure-17-warehouse-and-quality.jpg"
+            src="/quality/dispatch-approval.webp"
             alt=""
             fill
             sizes="100vw"

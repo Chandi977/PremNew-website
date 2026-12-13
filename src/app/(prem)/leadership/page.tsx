@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 
 import LeadershipPage from "@/components/leadership/LeadershipPage";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
-import { siteConfig } from "@/app/_shared/site";
 
 const title = "Leadership | Prem Industries India Limited";
 const description =
@@ -12,13 +11,13 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: {
-    canonical: `${siteConfig.url}/leadership`,
+    canonical: "https://premindustries.in/leadership",
   },
   openGraph: {
     title,
     description,
-    url: `${siteConfig.url}/leadership`,
-    siteName: siteConfig.name,
+    url: "https://premindustries.in/leadership",
+    siteName: "Prem Industries India Limited",
     type: "website",
   },
 };
@@ -35,7 +34,7 @@ export default function LeadershipRoutePage() {
           { label: "About Us", href: "/about" },
           { label: "Leadership", href: "/leadership" },
         ]}
-        image="/leadership/S_01.png"
+        image="/leadership/S_01.webp"
       />
       <LeadershipPage />
     </>

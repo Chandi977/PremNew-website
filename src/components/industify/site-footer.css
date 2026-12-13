@@ -75,8 +75,12 @@
 }
 
 .prem-footer .footer-logo-link {
-  display: block;
+  display: inline-flex;
+  align-items: center;
   width: fit-content;
+  background: #ffffff;
+  padding: 10px 14px;
+  border-radius: 4px;
 }
 
 .prem-footer .footer-logo {
@@ -381,7 +385,48 @@
 
 @media (max-width: 767px) {
   .prem-footer-inner {
-    padding-block: 40px 28px;
+    padding: 36px 20px 24px;
+  }
+
+  .prem-footer-columns {
+    row-gap: 0;
+  }
+
+  .prem-footer .brand-col {
+    margin-bottom: 24px;
+  }
+
+  .prem-footer .footer-brand {
+    gap: 14px;
+  }
+
+  .prem-footer .footer-logo-link {
+    padding: 8px 12px;
+  }
+
+  .prem-footer .footer-logo {
+    width: 132px;
+  }
+
+  .prem-footer .footer-contact {
+    gap: 6px;
+  }
+
+  .prem-footer .footer-contact-row {
+    align-items: center;
+    min-height: 36px;
+  }
+
+  .prem-footer .accordion-button {
+    min-height: 46px;
+    padding: 10px 4px 10px 0;
+    font-size: 15px;
+  }
+
+  .prem-footer-bottom {
+    margin-top: 20px;
+    padding-top: 18px;
+    gap: 12px;
   }
 
   .nav-group-desktop {
@@ -390,6 +435,12 @@
 
   .nav-group-mobile {
     display: block;
+  }
+}
+
+@media (max-width: 360px) {
+  .prem-footer-inner {
+    padding-inline: 16px;
   }
 }
 

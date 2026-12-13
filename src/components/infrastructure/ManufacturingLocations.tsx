@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 
 import { manufacturingLocations } from "./data";
-import { mapsHref } from "@/app/_shared/pages/locations";
 
 // Leaflet will be dynamically imported to avoid SSR issues
 let L: any = null;
@@ -14,9 +13,9 @@ async function loadLeaflet() {
   L = module.default || module;
   if (L?.Icon?.Default) {
     L.Icon.Default.mergeOptions({
-      iconUrl: "/leaflet/marker-icon.png",
-      iconRetinaUrl: "/leaflet/marker-icon-2x.png",
-      shadowUrl: "/leaflet/marker-shadow.png",
+      iconUrl: "/leaflet/marker-icon.webp",
+      iconRetinaUrl: "/leaflet/marker-icon-2x.webp",
+      shadowUrl: "/leaflet/marker-shadow.webp",
     });
   }
 }
@@ -145,3 +144,7 @@ export function ManufacturingLocations() {
     </section>
   );
 }
+function mapsHref(address: string) {
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
+}
+

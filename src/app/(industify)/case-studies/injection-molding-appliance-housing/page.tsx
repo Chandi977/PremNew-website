@@ -26,43 +26,43 @@ export default function Page() {
           { label: "Case Studies", href: "/case-studies" },
           { label: "Injection Moulding Appliance Housing", href: "/case-studies/injection-molding-appliance-housing" },
         ]}
-        image="/img/portfolio/single/2/1.jpg"
+        image="/unit/Unit3.webp"
       />
       <div className="industify_fn_portfolio_single">
 
 
             <div className="fn_cs_justified_wrap">
               <div className="fn_cs_justified fn_cs_lightgallery" data-height="380" data-gutter="5">
-                <a className="lightbox" href="" data-src="/img/portfolio/single/2/1.jpg">
-                  <img src="/img/portfolio/single/2/1.jpg" alt="" />
+                <a className="lightbox" href="" data-src="/unit/Unit3.webp">
+                  <img src="/unit/Unit3.webp" alt="" />
                   <span className="plus"></span>
                 </a>
-                <a className="lightbox" href="" data-src="/img/portfolio/single/2/2.jpg">
-                  <img src="/img/portfolio/single/2/2.jpg" alt="" />
+                <a className="lightbox" href="" data-src="/unit/Unit4.webp">
+                  <img src="/unit/Unit4.webp" alt="" />
                   <span className="plus"></span>
                 </a>
-                <a className="lightbox" href="" data-src="/img/portfolio/single/2/3.jpg">
-                  <img src="/img/portfolio/single/2/3.jpg" alt="" />
+                <a className="lightbox" href="" data-src="/quality/hero-inspection.webp">
+                  <img src="/quality/hero-inspection.webp" alt="" />
                   <span className="plus"></span>
                 </a>
-                <a className="lightbox" href="" data-src="/img/portfolio/single/2/4.jpg">
-                  <img src="/img/portfolio/single/2/4.jpg" alt="" />
+                <a className="lightbox" href="" data-src="/home/Innovation.webp">
+                  <img src="/home/Innovation.webp" alt="" />
                   <span className="plus"></span>
                 </a>
-                <a className="lightbox" href="" data-src="/img/portfolio/single/2/5.jpg">
-                  <img src="/img/portfolio/single/2/5.jpg" alt="" />
+                <a className="lightbox" href="" data-src="/home/hero-packaging.webp">
+                  <img src="/home/hero-packaging.webp" alt="" />
                   <span className="plus"></span>
                 </a>
-                <a className="lightbox" href="" data-src="/img/portfolio/single/2/6.jpg">
-                  <img src="/img/portfolio/single/2/6.jpg" alt="" />
+                <a className="lightbox" href="" data-src="/sheetmetal/press-new.webp">
+                  <img src="/sheetmetal/press-new.webp" alt="" />
                   <span className="plus"></span>
                 </a>
-                <a className="lightbox" href="" data-src="/img/portfolio/single/2/7.jpg">
-                  <img src="/img/portfolio/single/2/7.jpg" alt="" />
+                <a className="lightbox" href="" data-src="/injectionmolding/injection.webp">
+                  <img src="/injectionmolding/injection.webp" alt="" />
                   <span className="plus"></span>
                 </a>
-                <a className="lightbox" href="" data-src="/img/portfolio/single/2/8.jpg">
-                  <img src="/img/portfolio/single/2/8.jpg" alt="" />
+                <a className="lightbox" href="" data-src="/sheetmetal/slitting-1.webp">
+                  <img src="/sheetmetal/slitting-1.webp" alt="" />
                   <span className="plus"></span>
                 </a>
               </div>

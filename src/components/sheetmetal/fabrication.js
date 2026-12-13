@@ -27,7 +27,7 @@ export default function FabricationProcess() {
 
       <div className="mx-auto" style={{ maxWidth: 1200 }}>
         <Image
-          src="/sheetmetal/fabrication-process.jpg"
+          src="/sheetmetal/fabrication-process.webp"
           alt="SHEET METAL FABRICATION PROCESS"
           priority
           className="h-auto w-full"

@@ -235,7 +235,7 @@ export function OurJourneyClient({
             aria-hidden="true"
           >
             <Image
-              src="/img/products/home-hero-packaging.jpg"
+              src="/home/hero-packaging.webp"
               alt="Prem Industries manufacturing floor and corrugation production line"
               fill
               priority
@@ -357,7 +357,7 @@ export function OurJourneyClient({
               transition={{ duration: 0.55, ease: EASE_OUT }}
             >
               <Image
-                src="/sheetmetal/best.jpg"
+                src="/sheetmetal/best.webp"
                 alt="Aerial view of Prem Industries manufacturing unit"
                 fill
                 sizes="(max-width: 900px) 100vw, 48vw"
@@ -499,7 +499,7 @@ export function OurJourneyClient({
       <section className="oj-cta" aria-labelledby="oj-cta-title">
         <div className="oj-cta-bg" aria-hidden="true">
           <Image
-            src="/sheetmetal/best.jpg"
+            src="/sheetmetal/best.webp"
             alt=""
             fill
             sizes="100vw"

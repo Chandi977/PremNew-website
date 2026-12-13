@@ -1,0 +1,206 @@
+/* Prem Industries — Centered Pill FAQ Section */
+.pm-faq-section {
+  background: #f6f7fb;
+  padding-block: clamp(64px, 7vw, 96px);
+  color: #14254c;
+  font-family: "Open Sans", Arial, sans-serif;
+}
+
+.pm-faq-shell {
+  width: 100%;
+  max-width: 860px;
+  margin-inline: auto;
+  padding-inline: 24px;
+  box-sizing: border-box;
+}
+
+.pm-faq-header {
+  text-align: center;
+  margin-bottom: clamp(32px, 4vw, 48px);
+}
+
+.pm-faq-eyebrow {
+  display: block;
+  margin: 0 0 12px;
+  color: #53545a;
+  font-family: "Rubik", Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.pm-faq-heading {
+  margin: 0;
+  color: #14254c;
+  font-family: "Rubik", Arial, sans-serif;
+  font-size: clamp(2.1rem, 4.2vw, 3.1rem);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.14;
+}
+
+.pm-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pm-faq-item {
+  background: #edf0f7;
+  border: 1px solid #e4e8f3;
+  border-radius: 36px;
+  transition:
+    background-color 200ms ease,
+    border-color 200ms ease,
+    border-radius 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.pm-faq-item[open] {
+  background: #ffffff;
+  border-color: #e6eaf3;
+  border-radius: 22px;
+  box-shadow: 0 6px 24px rgba(20, 37, 76, 0.045);
+}
+
+.pm-faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  min-height: 64px;
+  padding: 12px 14px 12px 28px;
+  color: #14254c;
+  font-family: "Rubik", Arial, sans-serif;
+  font-size: 15.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+  list-style: none;
+}
+
+.pm-faq-item[open] summary {
+  padding-top: 22px;
+  padding-bottom: 10px;
+}
+
+.pm-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.pm-faq-item summary:focus-visible {
+  outline: 2px solid #d4141a;
+  outline-offset: 2px;
+  border-radius: 22px;
+}
+
+.pm-faq-item summary::after {
+  content: "+";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #14254c;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1;
+  flex-shrink: 0;
+  box-shadow: 0 1px 4px rgba(20, 37, 76, 0.06);
+  transition:
+    background-color 200ms ease,
+    color 200ms ease;
+}
+
+.pm-faq-item[open] summary::after {
+  content: "×";
+  background: #edf0f7;
+  color: #14254c;
+  box-shadow: none;
+}
+
+.pm-faq-answer {
+  padding: 0 76px 24px 28px;
+}
+
+.pm-faq-answer p {
+  margin: 0;
+  color: #53545a;
+  font-size: 14.5px;
+  line-height: 1.68;
+}
+
+@media (max-width: 640px) {
+  .pm-faq-section {
+    padding-block: 48px 52px;
+  }
+
+  .pm-faq-shell {
+    padding-inline: 20px;
+  }
+
+  .pm-faq-header {
+    text-align: left;
+    margin-bottom: 24px;
+  }
+
+  .pm-faq-heading {
+    font-size: 1.75rem;
+    line-height: 1.16;
+  }
+
+  .pm-faq-list {
+    gap: 10px;
+  }
+
+  .pm-faq-item {
+    border-radius: 22px;
+  }
+
+  .pm-faq-item[open] {
+    border-radius: 18px;
+  }
+
+  .pm-faq-item summary {
+    min-height: 52px;
+    padding: 12px 12px 12px 18px;
+    font-size: 14.5px;
+  }
+
+  .pm-faq-item[open] summary {
+    padding-top: 16px;
+    padding-bottom: 8px;
+  }
+
+  .pm-faq-item summary::after {
+    width: 34px;
+    height: 34px;
+    font-size: 18px;
+  }
+
+  .pm-faq-answer {
+    padding: 0 18px 18px;
+  }
+
+  .pm-faq-answer p {
+    font-size: 14px;
+    line-height: 1.64;
+  }
+}
+
+@media (max-width: 360px) {
+  .pm-faq-shell {
+    padding-inline: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pm-faq-item,
+  .pm-faq-item summary::after {
+    transition: none;
+  }
+}

@@ -29,7 +29,7 @@ const detailItems = [
 
 const heroSlides = [
   {
-    image: "/whatsnew/chimneys/1.jpeg",
+    image: "/whatsnew/chimneys/1.webp",
     leftTag: "Kitchen Chimney OEM & ODM Programs",
     leftTitle:
       "Modern Kitchen Chimney Manufacturing for OEM and ODM Programs",
@@ -40,7 +40,7 @@ const heroSlides = [
     copy: "For OEM customers, the brand defines the product specification, branding, packaging and market requirements while Prem Industries executes the approved design and production program.",
   },
   {
-    image: "/whatsnew/chimneys/2.jpeg",
+    image: "/whatsnew/chimneys/2.webp",
     leftTag: "Kitchen Chimney OEM & ODM Programs",
     leftTitle:
       "Modern Kitchen Chimney Manufacturing for OEM and ODM Programs",
@@ -51,7 +51,7 @@ const heroSlides = [
     copy: "ODM programs can begin one step earlier, with Prem Industries participating in product definition, component selection, design refinement, tooling and production preparation.",
   },
   {
-    image: "/whatsnew/chimneys/3.png",
+    image: "/whatsnew/chimneys/3.webp",
     leftTag: "Kitchen Chimney OEM & ODM Programs",
     leftTitle:
       "Modern Kitchen Chimney Manufacturing for OEM and ODM Programs",
@@ -75,35 +75,35 @@ const chimneyCategories = [
     subtitle: "OEM product architecture",
     description:
       "Mounted directly above the cooktop with strong suction and broad smoke capture for daily Indian cooking. Product dimensions, finish and control interface to be confirmed per program.",
-    image: "/whatsnew/chimneys/1.jpeg",
+    image: "/whatsnew/chimneys/1.webp",
   },
   {
     title: "Island Chimneys",
     subtitle: "OEM product architecture",
     description:
       "Ceiling-hung models for island counters, delivering 360° visual appeal with balanced airflow performance. Model scope and specifications to be validated per program.",
-    image: "/whatsnew/chimneys/2.jpeg",
+    image: "/whatsnew/chimneys/2.webp",
   },
   {
     title: "Inclined Glass Chimneys",
     subtitle: "OEM product architecture",
     description:
       "Angled glass design improves headroom and offers efficient extraction with touch-friendly operation. Design scope to be agreed for each ODM program.",
-    image: "/whatsnew/chimneys/inclinedchimney.png",
+    image: "/whatsnew/chimneys/inclinedchimney.webp",
   },
   {
     title: "Straight-Line Chimneys",
     subtitle: "OEM product architecture",
     description:
       "Slim silhouette for contemporary interiors where space efficiency and clean lines are priorities. Size and styling to be confirmed during program development.",
-    image: "/whatsnew/chimneys/4.png",
+    image: "/whatsnew/chimneys/4.webp",
   },
   {
     title: "Built-in / Integrated",
     subtitle: "OEM product architecture",
     description:
       "Concealed installation for seamless modular kitchens while maintaining reliable odor and smoke control. Integration requirements to be reviewed per program.",
-    image: "/whatsnew/chimneys/5.jpeg",
+    image: "/whatsnew/chimneys/5.webp",
   },
 ];
 
@@ -350,7 +350,7 @@ export default function ChimneyProductPage() {
           <div className="showcase-top">
             <div className="showcase-top-image">
               <Image
-                src="/whatsnew/chimneys/7.jpeg"
+                src="/whatsnew/chimneys/7.webp"
                 alt="Chimney manufacturing and quality control"
                 fill
                 className="showcase-image"
@@ -419,7 +419,7 @@ export default function ChimneyProductPage() {
 
           <div className="showcase-banner">
             <Image
-              src="/whatsnew/chimneys/chimneyLandscape.png"
+              src="/whatsnew/chimneys/chimneyLandscape.webp"
               alt="Kitchen chimney production and installation"
               fill
               className="showcase-banner-image"

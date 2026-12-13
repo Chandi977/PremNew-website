@@ -11,7 +11,7 @@ export function SustainableInfrastructure() {
           <div className="infra-sustainable-media">
             <div className="infra-sustainable-media-wrap">
               <Image
-                src="/sheetmetal/sustainability.jpg"
+                src="/sheetmetal/sustainability.webp"
                 alt="Solar infrastructure at Prem Industries manufacturing facility"
                 fill
                 sizes="(max-width: 960px) 100vw, 50vw"

@@ -14,9 +14,9 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { useIntersectionObserver, prefersReducedMotion, revealVariants } from "@/app/_shared/animation-utils";
-import { motionTokens } from "@/app/_shared/motion-tokens";
-import { useReduceMotionEffect } from "@/app/_shared/animation-utils";
+import { useIntersectionObserver, prefersReducedMotion, revealVariants } from "@/components/motion/animation-utils";
+import { motionTokens } from "@/components/motion/motion-tokens";
+import { useReduceMotionEffect } from "@/components/motion/animation-utils";
 
 interface RevealProps {
   /** Animation variant: up, left, right, fade, maskReveal, diagonal */

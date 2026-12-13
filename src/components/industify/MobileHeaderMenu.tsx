@@ -22,7 +22,7 @@ import {
   type NavChild,
   type NavItem,
   type NavLink,
-} from "@/app/_shared/navigation";
+} from "@/components/industify/navigation";
 import { NavAnchor } from "./NavAnchor";
 import { SiteSearch } from "./SiteSearch";
 

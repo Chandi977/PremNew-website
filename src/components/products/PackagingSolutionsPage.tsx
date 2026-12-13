@@ -47,49 +47,49 @@ const portfolioProducts = [
   {
     title: "Corrugated Boxes",
     href: "/products/corrugated-boxes",
-    image: "/Products/PremPackagingProducts/CORRUGATED BOXES.png",
+    image: "/Products/PremPackagingProducts/CORRUGATED BOXES.webp",
     alt: "Corrugated boxes manufactured at Prem Industries",
   },
   {
     title: "Flexible Laminates & Pouches",
     href: "/products/flexible-laminates-pouches",
-    image: "/Products/PremPackagingProducts/FLEXIBLE LAMINATES & POUCHES.png",
+    image: "/Products/PremPackagingProducts/FLEXIBLE LAMINATES & POUCHES.webp",
     alt: "Flexible laminates and pouches",
   },
   {
     title: "Offset Printed Cartons / Folding Cartons",
     href: "/products/offset-printed-cartons-folding-cartons",
-    image: "/Products/PremPackagingProducts/OFFSET PRINTED CARTONS.png",
+    image: "/Products/PremPackagingProducts/OFFSET PRINTED CARTONS.webp",
     alt: "Offset printed cartons and folding cartons",
   },
   {
     title: "Retort Packaging",
     href: "/products/retort-packaging",
-    image: "/Products/PremPackagingProducts/RETORT PACKAGING.png",
+    image: "/Products/PremPackagingProducts/RETORT PACKAGING.webp",
     alt: "Retort packaging pouches",
   },
   {
     title: "Luxury Rigid Boxes",
     href: "/products/rigid-boxes",
-    image: "/Products/PremPackagingProducts/RIGID BOXES.png",
+    image: "/Products/PremPackagingProducts/RIGID BOXES.webp",
     alt: "Luxury rigid boxes",
   },
   {
     title: "Paper Mailer Bags",
     href: "/products/paper-mailer-bags",
-    image: "/Products/PremPackagingProducts/PAPER MAILER BAGS.png",
+    image: "/Products/PremPackagingProducts/PAPER MAILER BAGS.webp",
     alt: "Paper mailer bags",
   },
   {
     title: "BOPP & Paper Tapes",
     href: "/products/packpro-tapes",
-    image: "/Products/PremPackagingProducts/PACKPRO TAPES.png",
+    image: "/Products/PremPackagingProducts/PACKPRO TAPES.webp",
     alt: "BOPP and paper tapes",
   },
   {
     title: "Label Stock",
     href: "/products/rollabel-labels",
-    image: "/Products/PremPackagingProducts/ROLLABEL LABELS.png",
+    image: "/Products/PremPackagingProducts/ROLLABEL LABELS.webp",
     alt: "Label stock rolls",
   },
 ];
@@ -121,25 +121,25 @@ const qualityControls = [
   {
     title: "Process Control",
     subtitle: "In-line monitoring & standards",
-    image: "/quality/process-control.jpg",
+    image: "/quality/process-control.webp",
     alt: "Process control inspection at Prem Industries",
   },
   {
     title: "Material Inspection",
     subtitle: "Raw material verification",
-    image: "/quality/material-inspection.jpg",
+    image: "/quality/material-inspection.webp",
     alt: "Raw material quality inspection",
   },
   {
     title: "In-Process Testing",
     subtitle: "Dimensional & strength checks",
-    image: "/quality/in-process-testing.jpg",
+    image: "/quality/in-process-testing.webp",
     alt: "In-process quality testing",
   },
   {
     title: "Dispatch Approval",
     subtitle: "Final batch verification",
-    image: "/quality/dispatch-approval.jpg",
+    image: "/quality/dispatch-approval.webp",
     alt: "Final dispatch quality approval",
   },
 ];
@@ -149,14 +149,14 @@ const packagingUnits = [
     location: "Ghaziabad, Uttar Pradesh",
     description:
       "Integrated packaging facility for corrugated boxes, printed cartons, laminates and pouches, serving a wide range of industries.",
-    image: "/unit/Unit1.png",
+    image: "/unit/Unit1.webp",
     alt: "Prem Industries Unit 1 packaging facility in Ghaziabad, Uttar Pradesh",
   },
   {
     location: "Greater Noida, Uttar Pradesh",
     description:
       "Advanced manufacturing facility with printing, converting and finishing capabilities for high-quality and value-added packaging.",
-    image: "/unit/Unit3.png",
+    image: "/unit/Unit3.webp",
     alt: "Prem Industries Unit 3 packaging facility in Greater Noida, Uttar Pradesh",
   },
 ];
@@ -250,7 +250,7 @@ export function PackagingSolutionsPage() {
         </div>
         <div className="pkg-hero-media">
           <Image
-            src="/img/products/home-hero-packaging.jpg"
+            src="/home/hero-packaging.webp"
             alt="Prem Packaging manufacturing facility and corrugated production line"
             fill
             priority
@@ -292,7 +292,7 @@ export function PackagingSolutionsPage() {
         <div className="pkg-shell pkg-overview-grid">
           <div className="pkg-overview-media">
             <Image
-              src="/unit/Unit1.png"
+              src="/unit/Unit1.webp"
               alt="Prem Industries Unit 1 packaging manufacturing facility in Ghaziabad"
               fill
               sizes="(max-width: 980px) 100vw, 48vw"
@@ -417,7 +417,7 @@ export function PackagingSolutionsPage() {
             </div>
             <div className="pkg-cap-media">
               <Image
-                src="/sheetmetal/about.jpg"
+                src="/sheetmetal/about.webp"
                 alt="Integrated packaging manufacturing machinery at Prem Industries"
                 fill
                 sizes="(max-width: 900px) 100vw, 52vw"

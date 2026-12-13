@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 
 import AwardsPage from "@/components/awards/AwardsPage";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
-import { siteConfig } from "@/app/_shared/site";
 
 const title = "Awards & Certifications | Prem Industries India Limited";
 const description =
@@ -12,13 +11,13 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: {
-    canonical: `${siteConfig.url}/awards`,
+    canonical: "https://premindustries.in/awards",
   },
   openGraph: {
     title,
     description,
-    url: `${siteConfig.url}/awards`,
-    siteName: siteConfig.name,
+    url: "https://premindustries.in/awards",
+    siteName: "Prem Industries India Limited",
     type: "website",
   },
 };
@@ -35,7 +34,7 @@ export default function AwardsRoutePage() {
           { label: "Capabilities", href: "/infrastructure" },
           { label: "Awards & Certifications", href: "/awards" },
         ]}
-        image="/awards/awards-banner.jpg"
+        image="/awards/awards-banner.webp"
       />
       <AwardsPage />
     </>

@@ -26,7 +26,7 @@ export default function Page() {
           { label: "Services", href: "/services" },
           { label: "Shearing Machine", href: "/shearing-machine" },
         ]}
-        image="/img/service/single/5.jpg"
+        image="/quality/hero-inspection.webp"
       />
       <div className="industify_fn_pagetitle">
             <div className="container">
@@ -60,7 +60,7 @@ export default function Page() {
                   <div className="industify_fn_service_single">
 
                     <div className="img_holder">
-                      <img src="/img/service/single/5.jpg" alt="" />
+                      <img src="/quality/hero-inspection.webp" alt="" />
                     </div>
 
                     <div className="desc_holder">

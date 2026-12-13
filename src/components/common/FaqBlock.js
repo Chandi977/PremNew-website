@@ -1,10 +1,6 @@
 "use client";
 import { useState } from "react";
 
-import { siteUiCopy } from "@/app/_shared/site-ui-copy";
-
-const ui = siteUiCopy.common;
-
 export default function FaqBlock({ title, intro, faqs, embedded = false }) {
   const [openQuestion, setOpenQuestion] = useState(faqs[0]?.question ?? null);
   const [searchQuery, setSearchQuery] = useState("");
@@ -26,7 +22,7 @@ export default function FaqBlock({ title, intro, faqs, embedded = false }) {
       <div className="flex h-full flex-col rounded-[1.5rem] bg-white px-4 py-4 shadow-[0_18px_40px_rgba(15,23,42,0.06)] sm:px-5 sm:py-5">
         <div className="min-h-[82px] sm:min-h-[90px]">
           <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-brand-slate">
-            {ui.support}
+            Support
           </p>
           <h2
             className="mt-2 font-display text-[1.2rem] font-black uppercase leading-tight text-brand-navy sm:text-[1.35rem]"
@@ -99,10 +95,10 @@ export default function FaqBlock({ title, intro, faqs, embedded = false }) {
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(255,255,255,0.2),transparent_34%),radial-gradient(circle_at_bottom_right,rgba(255,255,255,0.12),transparent_30%)]" />
         <div className="relative mx-auto max-w-3xl text-center">
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-white/75">
-            {ui.helpCenter}
+            Help Center
           </p>
           <h2 className="mt-4 font-display text-4xl font-black leading-[1.02] !text-white sm:text-[2.8rem]">
-            {ui.helpHeading}
+            How can we help you?
           </h2>
           {intro ? (
             <p className="mx-auto mt-4 max-w-2xl text-[15px] leading-[1.6] text-white/88 sm:text-[16px] sm:leading-[1.65]">
@@ -139,8 +135,8 @@ export default function FaqBlock({ title, intro, faqs, embedded = false }) {
                 type="search"
                 value={searchQuery}
                 onChange={(event) => setSearchQuery(event.target.value)}
-                placeholder={ui.searchFaqs}
-                aria-label={`${ui.searchPrefix}${title}`}
+                placeholder="Search FAQs"
+                aria-label={`Search ${title}`}
                 className="block h-[60px] w-full rounded-full bg-white pl-16 pr-16 text-left text-[15px] leading-none text-brand-navy shadow-[0_12px_28px_rgba(9,18,41,0.18)] outline-none placeholder:text-brand-navy/60 sm:h-[62px] sm:pl-[4.5rem] sm:pr-[4.5rem]"
               />
               {searchQuery ? (
@@ -149,7 +145,7 @@ export default function FaqBlock({ title, intro, faqs, embedded = false }) {
                   onClick={() => setSearchQuery("")}
                   className="absolute right-4 top-1/2 inline-flex h-9 -translate-y-1/2 items-center justify-center rounded-full px-2 text-[10px] font-semibold uppercase tracking-[0.12em] text-brand-navy/70 transition hover:text-brand-navy sm:right-5 sm:px-3 sm:text-xs"
                 >
-                  {ui.clear}
+                  Clear
                 </button>
               ) : (
                 <span
@@ -185,12 +181,12 @@ export default function FaqBlock({ title, intro, faqs, embedded = false }) {
 
       <div className="grid gap-10 px-6 py-8 sm:px-8 sm:py-10 lg:grid-cols-[minmax(240px,0.36fr)_minmax(0,0.64fr)] lg:gap-14 lg:px-12 lg:py-12">
         <div className="lg:pt-2">
-          <p className="text-sm font-semibold text-brand-slate">{ui.support}</p>
+          <p className="text-sm font-semibold text-brand-slate">Support</p>
           <h3 className="mt-2 font-display text-4xl font-black uppercase leading-none text-brand-navy">
-            {ui.faqs}
+            FAQs
           </h3>
           <p className="mt-5 max-w-[280px] text-[16px] leading-[1.65] text-brand-slate">
-            {ui.faqIntro}
+            Have questions? We&apos;ve got answers. Explore the most common questions, process details, and support guidance in one place.
           </p>
         </div>
 
@@ -238,10 +234,10 @@ export default function FaqBlock({ title, intro, faqs, embedded = false }) {
           ) : (
             <div className="py-6">
               <p className="font-display text-[1.02rem] font-bold text-brand-navy sm:text-[1.12rem]">
-                {ui.noFaqs}
+                No matching FAQs found.
               </p>
               <p className="mt-2 max-w-xl text-[15px] leading-7 text-brand-slate sm:text-[16px] sm:leading-7">
-                {ui.tryKeywords}
+                Try a different keyword like quality, tooling, production, or materials.
               </p>
             </div>
           )}

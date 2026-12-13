@@ -15,7 +15,7 @@ import {
   AboutSectionReveal,
   FirstFoldHero,
 } from "@/components/about/AboutFirstFold";
-import { motionTokens } from "@/app/_shared/motion-tokens";
+import { motionTokens } from "@/components/motion/motion-tokens";
 
 import "./growth-and-investment.css";
 
@@ -49,17 +49,17 @@ const goelTurnover = [
 
 const dadriGallery = [
   {
-    src: "/sheetmetal/best.jpg",
+    src: "/sheetmetal/best.webp",
     alt: "Prem Industries Unit 4 integrated manufacturing facility exterior in Dadri",
     label: "Unit 4 facility exterior",
   },
   {
-    src: "/unit/Unit4.png",
+    src: "/unit/Unit4.webp",
     alt: "Aerial view of Prem Industries Unit 4 manufacturing complex in Dadri",
     label: "Aerial view of Dadri campus",
   },
   {
-    src: "/sheetmetal/5.jpg.jpeg",
+    src: "/sheetmetal/5.jpg.webp",
     alt: "Inside Prem Industries Unit 4 press shop floor",
     label: "Unit 4 press shop floor",
   },
@@ -184,7 +184,7 @@ export default function GrowthAndInvestmentPage() {
       <FirstFoldHero as="header" className="gi-hero" defaultOffset={20}>
         <div className="gi-hero-visual" aria-hidden="true">
           <Image
-            src="/unit/Unit4.png"
+            src="/growth&investment/invest.webp"
             alt="Aerial view of Prem Industries manufacturing unit"
             fill
             priority
@@ -256,7 +256,7 @@ export default function GrowthAndInvestmentPage() {
               <AboutSectionReveal delay={0.1}>
                 <div className="gi-future-media">
                   <Image
-                    src="/sheetmetal/press-new.jpg"
+                    src="/growth&investment/culiding capacity .webp"
                     alt="Press shop production line at Prem Industries"
                     fill
                     sizes="(max-width: 960px) 100vw, 50vw"
@@ -600,7 +600,7 @@ export default function GrowthAndInvestmentPage() {
               <AboutSectionReveal delay={0.1}>
                 <div className="gi-capacity-media">
                   <Image
-                    src="/unit/Unit4.png"
+                    src="/growth&investment/building capacity.webp"
                     alt="Aerial view of Prem Industries manufacturing unit"
                     fill
                     sizes="(max-width: 960px) 100vw, 52vw"

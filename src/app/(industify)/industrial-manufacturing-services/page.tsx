@@ -44,7 +44,7 @@ export default function Page() {
                 </div>
                </div>
                <div className="bg_holder">
-                <div className="o_img" data-bg-img="/img/hero.jpg" style={{ backgroundImage: "url('/img/hero.jpg')" }}></div>
+                <div className="o_img" data-bg-img="/home/PremHero.webp" style={{ backgroundImage: "url('/home/PremHero.webp')" }}></div>
                 <div className="o_color"></div>
                </div>
           </div>
@@ -270,8 +270,8 @@ export default function Page() {
                       <li>
                         <div className="item">
                           <div className="img_holder">
-                            <img src="/img/thumb/560-375.jpg" alt="" />
-                            <div className="abs_img" data-bg-img="/img/portfolio/1.jpg" style={{ backgroundImage: "url('/img/portfolio/1.jpg')" }}><a href="/case-studies/sheet-metal-automotive-bracket-line"></a></div>
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='375'/%3E" alt="" />
+                            <div className="abs_img" data-bg-img="/home/hero-packaging.webp" style={{ backgroundImage: "url('/home/hero-packaging.webp')" }}><a href="/case-studies/sheet-metal-automotive-bracket-line"></a></div>
                           </div>
                           <div className="title_holder">
                             <h3><a href="/case-studies/sheet-metal-automotive-bracket-line">Our manufacturing services are designed to support recurring orders, changing schedules, and continuous supply expectations.</a></h3>
@@ -290,8 +290,8 @@ export default function Page() {
                       <li>
                         <div className="item">
                           <div className="img_holder">
-                            <img src="/img/thumb/560-375.jpg" alt="" />
-                            <div className="abs_img" data-bg-img="/img/portfolio/2.jpg" style={{ backgroundImage: "url('/img/portfolio/2.jpg')" }}><a href="/case-studies/injection-molding-appliance-housing"></a></div>
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='375'/%3E" alt="" />
+                            <div className="abs_img" data-bg-img="/sheetmetal/press-new.webp" style={{ backgroundImage: "url('/sheetmetal/press-new.webp')" }}><a href="/case-studies/injection-molding-appliance-housing"></a></div>
                           </div>
                           <div className="title_holder">
                             <h3><a href="/case-studies/injection-molding-appliance-housing">Prem Industries provides world-class packaging solutions such as corrugated boxes, luxury boxes, flexible laminates, mono cartons, e-commerce packaging, and outer cartons. Our mission is to provide a company with tailor-made solutions as well as the flexibility to fill orders of all sizes and to consistently provide a superior product to our customers.</a></h3>
@@ -310,8 +310,8 @@ export default function Page() {
                       <li>
                         <div className="item">
                           <div className="img_holder">
-                            <img src="/img/thumb/560-375.jpg" alt="" />
-                            <div className="abs_img" data-bg-img="/img/portfolio/3.jpg" style={{ backgroundImage: "url('/img/portfolio/3.jpg')" }}><a href="/case-studies/coil-processing-fast-turnaround"></a></div>
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='375'/%3E" alt="" />
+                            <div className="abs_img" data-bg-img="/injectionmolding/injection.webp" style={{ backgroundImage: "url('/injectionmolding/injection.webp')" }}><a href="/case-studies/coil-processing-fast-turnaround"></a></div>
                           </div>
                           <div className="title_holder">
                             <h3><a href="/case-studies/coil-processing-fast-turnaround">Prem Industries provides world-class packaging solutions such as corrugated boxes, luxury boxes, flexible laminates, mono cartons, e-commerce packaging, and outer cartons. Our mission is to provide a company with tailor-made solutions as well as the flexibility to fill orders of all sizes and to consistently provide a superior product to our customers.</a></h3>
@@ -341,7 +341,7 @@ export default function Page() {
 
           <div className="blog_section">
 
-            <div className="overlay" data-bg-img="/img/blog/map.png" style={{ backgroundImage: "url('/img/blog/map.png')" }}></div>
+            <div className="overlay" ></div>
 
 
             <div className="fn_cs_main_title">
@@ -361,7 +361,7 @@ export default function Page() {
                  <ul>
                   <li>
                      <div className="item">
-                      <div className="img_holder" data-bg-img="/img/blog/1.jpg" style={{ backgroundImage: "url('/img/blog/1.jpg')" }}>
+                      <div className="img_holder" data-bg-img="/aahar/AaharBanner2026.webp" style={{ backgroundImage: "url('/aahar/AaharBanner2026.webp')" }}>
                        <div className="time">
                         <span></span>
 
@@ -369,7 +369,7 @@ export default function Page() {
                         <h5></h5>
                        </div>
                        <a href="/blogs/aahar-2026-delhi"></a>
-                       <img src="/img/thumb/370-250.jpg" alt="" />
+                       <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='370' height='250'/%3E" alt="" />
                       </div>
                       <div className="title_holder">
                        <p className="t_header">By <a href="#">02 Scalable industrial support</a>03 Execution built for long-term programs<a href="#"></a></p>
@@ -380,7 +380,7 @@ export default function Page() {
                   </li>
                   <li>
                      <div className="item">
-                      <div className="img_holder" data-bg-img="/img/blog/2.jpg" style={{ backgroundImage: "url('/img/blog/2.jpg')" }}>
+                      <div className="img_holder" data-bg-img="/home/sector-packagingsector.webp" style={{ backgroundImage: "url('/home/sector-packagingsector.webp')" }}>
                        <div className="time">
                         <span></span>
 
@@ -388,7 +388,7 @@ export default function Page() {
                         <h5></h5>
                        </div>
                        <a href="/blogs/manufacturing-updates"></a>
-                       <img src="/img/thumb/370-250.jpg" alt="" />
+                       <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='370' height='250'/%3E" alt="" />
                       </div>
                       <div className="title_holder">
                        <p className="t_header">By <a href="#">Quick action</a>Discuss Industrial Requirement View Industrial Solutions WhatsApp<a href="#">More Internal Service Links</a></p>
@@ -399,7 +399,7 @@ export default function Page() {
                   </li>
                   <li>
                      <div className="item">
-                      <div className="img_holder" data-bg-img="/img/blog/3.jpg" style={{ backgroundImage: "url('/img/blog/3.jpg')" }}>
+                      <div className="img_holder" data-bg-img="/home/Innovation.webp" style={{ backgroundImage: "url('/home/Innovation.webp')" }}>
                        <div className="time">
                         <span></span>
 
@@ -407,7 +407,7 @@ export default function Page() {
                         <h5></h5>
                        </div>
                        <a href="/career"></a>
-                       <img src="/img/thumb/370-250.jpg" alt="" />
+                       <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='370' height='250'/%3E" alt="" />
                       </div>
                       <div className="title_holder">
                        <p className="t_header">By <a href="#">Explore this related manufacturing page</a>Explore Third Party Manufacturing India<a href="#">Explore this related manufacturing page</a></p>

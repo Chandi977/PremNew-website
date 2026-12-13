@@ -3,10 +3,6 @@
 import { useEffect, useState } from "react";
 import { ArrowUp } from "lucide-react";
 
-import { siteUiCopy } from "@/app/_shared/site-ui-copy";
-
-const ui = siteUiCopy.common;
-
 export default function ScrollTopButton() {
   const [isVisible, setIsVisible] = useState(false);
 
@@ -50,7 +46,7 @@ export default function ScrollTopButton() {
     <button
       type="button"
       onClick={scrollToTop}
-      aria-label={ui.scrollToTop}
+      aria-label="Scroll to top"
       className={`fixed bottom-5 right-4 z-70 inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-brand-navy text-white shadow-[0_16px_32px_rgba(8,20,50,0.28)] transition duration-200 hover:bg-brand-red max-[640px]:bottom-4 max-[640px]:right-3 ${
         isVisible
           ? "pointer-events-auto translate-y-0 opacity-100"

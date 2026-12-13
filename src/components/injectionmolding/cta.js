@@ -9,7 +9,7 @@ export default function InjectionCtaSection() {
       <div className="cta-wrap">
         <div className="cta-image">
           <Image
-            src="/injectionmolding/machines/850Ton.png"
+            src="/injectionmolding/machines/850Ton.webp"
             alt="Injection moulding tool"
             fill
             sizes="(max-width: 900px) 100vw, 30vw"

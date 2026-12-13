@@ -11,10 +11,8 @@ import {
   type NavChild,
   type NavGroup,
   type NavLink,
-} from "@/app/_shared/navigation";
-import { pdfCopy } from "@/app/_shared/pdf-copy";
-import { siteSearchItems } from "@/app/_shared/search";
-import { siteUiCopy } from "@/app/_shared/site-ui-copy";
+} from "@/components/industify/navigation";
+import { siteSearchItems } from "@/components/industify/search";
 
 import "./site-header.css";
 
@@ -36,7 +34,7 @@ const MEGA_META: Record<
     description:
       "Founded in 1977, building diversified manufacturing excellence across India.",
     feature: {
-      image: "/about/vision.jpg",
+      image: "/about/vision.webp",
       alt: "Prem Industries leadership and vision",
       label: "Explore Our Journey",
       href: "/about/our-journey",
@@ -48,7 +46,7 @@ const MEGA_META: Record<
       "From corrugated, flexible and rigid packaging to custom injection moulding, precision sheet metal fabrication, steel trading and group enterprises.",
     feature: {
       image:
-        "/img/consistency-v2/journey-02-automated-corrugated-board-production-line.jpg",
+        "/home/hero-packaging.webp",
       alt: "Automated corrugated packaging production line",
       label: "Explore All Businesses",
       href: "/products",
@@ -60,7 +58,7 @@ const MEGA_META: Record<
       "Four specialised units, in-house R&D, tooling and disciplined quality systems.",
     feature: {
       image:
-        "/img/consistency-v2/infrastructure-17-warehouse-and-quality.jpg",
+        "/quality/dispatch-approval.webp",
       alt: "Prem Industries manufacturing and warehousing infrastructure",
       label: "Explore Infrastructure",
       href: "/infrastructure",
@@ -72,7 +70,7 @@ const MEGA_META: Record<
       "News, exhibitions, product catalogues and customer case studies.",
     feature: {
       image:
-        "/img/consistency-v2/research-05-prem-quality-testing-laboratory.jpg",
+        "/quality/hero-inspection.webp",
       alt: "Prem Industries quality testing and research laboratory",
       label: "Latest News & Updates",
       href: "/blogs",
@@ -302,20 +300,20 @@ export function SiteHeaderClient() {
             <div className="pm-nav-utility-left">
               <a
                 href="tel:+918447247227"
-                aria-label={`Call Prem Industries at ${pdfCopy.phone}`}
+                aria-label="Call Prem Industries at +91-84472 47227"
               >
                 <PhoneIcon size={15} />
-                <span>{pdfCopy.phone}</span>
+                <span>+91-84472 47227</span>
               </a>
               <span className="pm-nav-utility-sep" aria-hidden="true">
                 |
               </span>
               <a
-                href={`https://${pdfCopy.website}`}
+                href="https://www.premindustries.in"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                {pdfCopy.website}
+                www.premindustries.in
               </a>
             </div>
             <div
@@ -364,7 +362,7 @@ export function SiteHeaderClient() {
             >
               <Image
                 src="/logo.png"
-                alt={siteUiCopy.common.logoAlt}
+                alt="Prem Industries India Limited"
                 width={88}
                 height={75}
                 priority
@@ -784,7 +782,7 @@ export function SiteHeaderClient() {
             onClick={() => setDrawerOpen(false)}
           />
           <aside
-            className="pm-mobile-drawer"
+            className="pm-mobile-drawer is-open"
             role="dialog"
             aria-modal="true"
             aria-label="Mobile navigation"
@@ -797,7 +795,7 @@ export function SiteHeaderClient() {
               >
                 <Image
                   src="/logo.png"
-                  alt={siteUiCopy.common.logoAlt}
+                  alt="Prem Industries India Limited"
                   width={72}
                   height={62}
                 />
@@ -953,14 +951,14 @@ export function SiteHeaderClient() {
             <div className="pm-drawer-bottom">
               <a href="tel:+918447247227">
                 <PhoneIcon size={16} />
-                <span>{pdfCopy.phone}</span>
+                <span>+91-84472 47227</span>
               </a>
               <a
-                href={`https://${pdfCopy.website}`}
+                href="https://www.premindustries.in"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                {pdfCopy.website}
+                www.premindustries.in
               </a>
               <Link
                 className="pm-nav-contact"

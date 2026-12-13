@@ -72,15 +72,15 @@ export const manufacturingUnits: ManufacturingUnit[] = [
     anchor: "unit-01",
     images: [
       {
-        src: "/unit/Unit1.png",
+        src: "/unit/Unit1.webp",
         alt: "Flexible packaging manufacturing facility exterior at Prem Industries India Limited, Ghaziabad",
       },
       {
-        src: "/sheetmetal/about.jpg",
+        src: "/sheetmetal/about.webp",
         alt: "Flexible packaging production floor at Prem Industries India Limited",
       },
       {
-        src: "/sheetmetal/infrastructure/1.jpg",
+        src: "/sheetmetal/infrastructure/1.webp",
         alt: "Flexible packaging converting machinery at Prem Industries India Limited",
       },
     ],
@@ -107,15 +107,15 @@ export const manufacturingUnits: ManufacturingUnit[] = [
     anchor: "unit-02",
     images: [
       {
-        src: "/unit/Unit-2.jpg.jpeg",
+        src: "/unit/Unit-2.webp",
         alt: "Duplex boxes and folding cartons facility exterior at Prem Industries India Limited, Ghaziabad",
       },
       {
-        src: "/sheetmetal/infrastructure/2.jpg",
+        src: "/sheetmetal/infrastructure/2.webp",
         alt: "Paperboard converting line at Prem Industries India Limited",
       },
       {
-        src: "/img/products/offset-printed-cartons-folding-cartons.jpg",
+        src: "/unit/Unit-2.webp",
         alt: "Printed folding cartons at Prem Industries India Limited",
       },
     ],
@@ -142,15 +142,15 @@ export const manufacturingUnits: ManufacturingUnit[] = [
     anchor: "unit-03",
     images: [
       {
-        src: "/unit/Unit3.png",
+        src: "/unit/Unit3.webp",
         alt: "Corrugated packaging facility exterior at Prem Industries India Limited, Greater Noida",
       },
       {
-        src: "/sheetmetal/infrastructure/3.jpg",
+        src: "/sheetmetal/infrastructure/3.webp",
         alt: "Corrugated board manufacturing line at Prem Industries India Limited",
       },
       {
-        src: "/img/products/corrugated-boxes.jpg",
+        src: "/home/sector-packagingsector.webp",
         alt: "Corrugated boxes at Prem Industries India Limited",
       },
     ],
@@ -183,23 +183,23 @@ export const manufacturingUnits: ManufacturingUnit[] = [
     anchor: "unit-04",
     images: [
       {
-        src: "/unit/Unit4.png",
+        src: "/unit/Unit4.webp",
         alt: "Sheet metal components facility exterior at Prem Industries India Limited, Dadri",
       },
       {
-        src: "/img/products/sheet-about.jpg",
+        src: "/sheetmetal/about.webp",
         alt: "Sheet metal processing at Prem Industries India Limited",
       },
       {
-        src: "/img/products/sheet-press.jpg",
+        src: "/sheetmetal/press-new.webp",
         alt: "Press shop at Prem Industries India Limited",
       },
       {
-        src: "/img/products/sheet-weld.jpg",
+        src: "/sheetmetal/fabrication-process.webp",
         alt: "Weld shop at Prem Industries India Limited",
       },
       {
-        src: "/img/products/sheet-tool.jpg",
+        src: "/sheetmetal/best.webp",
         alt: "In-house tool room at Prem Industries India Limited",
       },
     ],
@@ -226,7 +226,7 @@ export const technologySlides: TechnologySlide[] = [
     title: "Printing & Converting",
     description:
       "Integrated printing, lamination and material converting infrastructure for packaging applications.",
-    src: "/sheetmetal/infrastructure/4.jpg",
+    src: "/sheetmetal/infrastructure/4.webp",
     alt: "Printing and converting line at Prem Industries India Limited",
   },
   {
@@ -234,7 +234,7 @@ export const technologySlides: TechnologySlide[] = [
     title: "Corrugation Technology",
     description:
       "Specialised corrugated board manufacturing and converting capabilities.",
-    src: "/sheetmetal/infrastructure/5.jpg",
+    src: "/sheetmetal/infrastructure/5.webp",
     alt: "Corrugation technology at Prem Industries India Limited",
   },
   {
@@ -242,7 +242,7 @@ export const technologySlides: TechnologySlide[] = [
     title: "Steel Processing",
     description:
       "Steel coil processing and cut-to-length operations for fabrication and press shop supply.",
-    src: "/img/products/sheet-infra-1.jpg",
+    src: "/unit/Unit4.webp",
     alt: "Steel processing at Prem Industries India Limited",
   },
   {
@@ -250,7 +250,7 @@ export const technologySlides: TechnologySlide[] = [
     title: "Press Shop",
     description:
       "Industrial pressing infrastructure supporting precision sheet metal component manufacturing.",
-    src: "/img/products/sheet-press.jpg",
+    src: "/sheetmetal/press-new.webp",
     alt: "Press shop at Prem Industries India Limited",
   },
   {
@@ -258,7 +258,7 @@ export const technologySlides: TechnologySlide[] = [
     title: "Weld Shop",
     description:
       "MIG, TIG, ARC and spot welding capabilities for industrial components.",
-    src: "/img/products/sheet-weld.jpg",
+    src: "/sheetmetal/fabrication-process.webp",
     alt: "Weld shop at Prem Industries India Limited",
   },
   {
@@ -266,7 +266,7 @@ export const technologySlides: TechnologySlide[] = [
     title: "In-house Tool Room",
     description:
       "Milling, drilling, grinding and tooling maintenance infrastructure.",
-    src: "/img/products/sheet-tool.jpg",
+    src: "/sheetmetal/best.webp",
     alt: "In-house tool room at Prem Industries India Limited",
   },
 ];
@@ -285,7 +285,7 @@ export const manufacturingLocations: LocationItem[] = [
     lat: 28.6692,
     lng: 77.4538,
     image: {
-      src: "/unit/Unit1.png",
+      src: "/unit/Unit1.webp",
       alt: "Unit 01 Flexible Packaging Division, Ghaziabad",
     },
   },
@@ -298,7 +298,7 @@ export const manufacturingLocations: LocationItem[] = [
     lat: 28.6701,
     lng: 77.4497,
     image: {
-      src: "/unit/Unit-2.jpg.jpeg",
+      src: "/unit/Unit-2.webp",
       alt: "Unit 02 Duplex Boxes & Folding Cartons, Ghaziabad",
     },
   },
@@ -311,7 +311,7 @@ export const manufacturingLocations: LocationItem[] = [
     lat: 28.4663,
     lng: 77.5032,
     image: {
-      src: "/unit/Unit3.png",
+      src: "/unit/Unit3.webp",
       alt: "Unit 03 Corrugated Packaging Division, Greater Noida",
     },
   },
@@ -324,7 +324,7 @@ export const manufacturingLocations: LocationItem[] = [
     lat: 28.5682,
     lng: 77.5602,
     image: {
-      src: "/unit/Unit4.png",
+      src: "/unit/Unit4.webp",
       alt: "Unit 04 Sheet Metal Components Division, Dadri",
     },
   },
@@ -337,85 +337,85 @@ export const manufacturingLocations: LocationItem[] = [
 export const infrastructureGallery: GalleryItem[] = [
   {
     id: "gallery-01",
-    src: "/sheetmetal/best.jpg",
+    src: "/sheetmetal/best.webp",
     alt: "Aerial view of Prem Industries manufacturing facility",
     category: "Factory exterior",
   },
   {
     id: "gallery-02",
-    src: "/unit/Unit1.png",
+    src: "/unit/Unit1.webp",
     alt: "Unit 01 flexible packaging facility exterior",
     category: "Factory exterior",
   },
   {
     id: "gallery-03",
-    src: "/unit/Unit3.png",
+    src: "/unit/Unit3.webp",
     alt: "Unit 03 corrugated packaging facility exterior",
     category: "Factory exterior",
   },
   {
     id: "gallery-04",
-    src: "/sheetmetal/about.jpg",
+    src: "/sheetmetal/about.webp",
     alt: "Production floor at Prem Industries manufacturing facility",
     category: "Production floor",
   },
   {
     id: "gallery-05",
-    src: "/img/products/sheet-fabrication.jpg",
+    src: "/sheetmetal/fabrication-process.webp",
     alt: "Sheet metal fabrication production line",
     category: "Production floor",
   },
   {
     id: "gallery-06",
-    src: "/sheetmetal/infrastructure/4.jpg",
+    src: "/sheetmetal/infrastructure/4.webp",
     alt: "Flexible packaging machinery at Prem Industries India Limited",
     category: "Packaging machinery",
   },
   {
     id: "gallery-07",
-    src: "/sheetmetal/infrastructure/5.jpg",
+    src: "/sheetmetal/infrastructure/5.webp",
     alt: "Corrugated packaging machinery at Prem Industries India Limited",
     category: "Packaging machinery",
   },
   {
     id: "gallery-08",
-    src: "/img/products/sheet-press.jpg",
+    src: "/sheetmetal/press-new.webp",
     alt: "Press shop at Prem Industries India Limited",
     category: "Press shop",
   },
   {
     id: "gallery-09",
-    src: "/img/products/sheet-weld.jpg",
+    src: "/sheetmetal/fabrication-process.webp",
     alt: "Weld shop at Prem Industries India Limited",
     category: "Weld shop",
   },
   {
     id: "gallery-10",
-    src: "/img/products/sheet-tool.jpg",
+    src: "/sheetmetal/best.webp",
     alt: "In-house tool room at Prem Industries India Limited",
     category: "Tool room",
   },
   {
     id: "gallery-11",
-    src: "/quality/hero-inspection.jpg",
+    src: "/quality/hero-inspection.webp",
     alt: "Quality inspection at Prem Industries India Limited",
     category: "Quality inspection",
   },
   {
     id: "gallery-12",
-    src: "/quality/process-control.jpg",
+    src: "/quality/process-control.webp",
     alt: "Process control inspection at Prem Industries India Limited",
     category: "Quality inspection",
   },
   {
     id: "gallery-13",
-    src: "/sheetmetal/sustainability.jpg",
+    src: "/sheetmetal/sustainability.webp",
     alt: "Solar infrastructure at Prem Industries manufacturing facility",
     category: "Solar infrastructure",
   },
   {
     id: "gallery-14",
-    src: "/home/Sustainability.jpg",
+    src: "/home/Sustainability.webp",
     alt: "Renewable energy solar panels at Prem Industries India Limited",
     category: "Solar infrastructure",
   },

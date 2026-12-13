@@ -4,7 +4,7 @@ import { Rubik, Open_Sans } from "next/font/google";
 
 import type { Metadata } from "next";
 
-import { CLIENTS_DATA } from "@/app/_shared/clients-data";
+import { CLIENTS_DATA } from "@/components/clients/ClientDirectoryData";
 import {
   ClientsHero,
   ClientsInteractiveShowcase,
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     url: "/clients",
     images: [
       {
-        url: "/clients/banner.jpg",
+        url: "/clients/banner.webp",
         width: 1920,
         height: 363,
         alt: "Prem Industries client network",
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Prem Industries Clients | Industrial Manufacturing Partners",
-    images: ["/clients/banner.jpg"],
+    images: ["/clients/banner.webp"],
   },
 };
 
@@ -81,7 +81,7 @@ export default function ClientsPage() {
         title="Prem Industries Clients | Industrial Manufacturing Partners"
         description="Prem Industries clients include B2B procurement teams, OEM programs and industrial buyers across packaging, sheet metal, injection moulding and steel processing."
         breadcrumbs={breadcrumbItems}
-        image="/clients/banner.jpg"
+        image="/clients/banner.webp"
       />
 
       <div className="site-shell-tight">
@@ -112,7 +112,7 @@ export default function ClientsPage() {
       </div>
 
       <ClientsHero
-        heroImage="/clients/banner.jpg"
+        heroImage="/clients/banner.webp"
         heroImageAlt="Prem Industries business and manufacturing partnership"
       />
 

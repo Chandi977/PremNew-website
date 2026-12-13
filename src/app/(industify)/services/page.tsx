@@ -59,7 +59,7 @@ export default function Page() {
                       <div className="item">
                         <div className="item_in">
                           <div className="img_holder">
-                            <div className="img_abs" data-fn-bg-img="/img/service/single/9.jpg"></div>
+                            <div className="img_abs" data-fn-bg-img="/injectionmolding/injection.webp"></div>
                             <a href="/packaging"></a>
                           </div>
                           <div className="title">
@@ -76,7 +76,7 @@ export default function Page() {
                       <div className="item">
                         <div className="item_in">
                           <div className="img_holder">
-                            <div className="img_abs" data-fn-bg-img="/img/service/single/8.jpg"></div>
+                            <div className="img_abs" data-fn-bg-img="/sheetmetal/press-new.webp"></div>
                             <a href="/oem-manufacturing-india"></a>
                           </div>
                           <div className="title">
@@ -93,7 +93,7 @@ export default function Page() {
                       <div className="item">
                         <div className="item_in">
                           <div className="img_holder">
-                            <div className="img_abs" data-fn-bg-img="/img/service/single/7.jpg"></div>
+                            <div className="img_abs" data-fn-bg-img="/home/hero-packaging.webp"></div>
                             <a href="/injection-molding"></a>
                           </div>
                           <div className="title">
@@ -110,7 +110,7 @@ export default function Page() {
                       <div className="item">
                         <div className="item_in">
                           <div className="img_holder">
-                            <div className="img_abs" data-fn-bg-img="/img/service/single/6.jpg"></div>
+                            <div className="img_abs" data-fn-bg-img="/home/Innovation.webp"></div>
                             <a href="/slitting-machine"></a>
                           </div>
                           <div className="title">
@@ -127,7 +127,7 @@ export default function Page() {
                       <div className="item">
                         <div className="item_in">
                           <div className="img_holder">
-                            <div className="img_abs" data-fn-bg-img="/img/service/single/5.jpg"></div>
+                            <div className="img_abs" data-fn-bg-img="/quality/hero-inspection.webp"></div>
                             <a href="/shearing-machine"></a>
                           </div>
                           <div className="title">
@@ -144,7 +144,7 @@ export default function Page() {
                       <div className="item">
                         <div className="item_in">
                           <div className="img_holder">
-                            <div className="img_abs" data-fn-bg-img="/img/service/single/4.jpg"></div>
+                            <div className="img_abs" data-fn-bg-img="/unit/Unit4.webp"></div>
                             <a href="/ctl-machine"></a>
                           </div>
                           <div className="title">

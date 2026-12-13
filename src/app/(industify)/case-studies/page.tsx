@@ -26,9 +26,9 @@ export default function Page() {
           { label: "Home", href: "/" },
           { label: "Case Studies", href: "/case-studies" },
         ]}
-        image="/clients/banner.jpg"
+        image="/clients/banner.webp"
       />
-          <div className="prem-asset-banner" style={{ backgroundImage: "url('/clients/banner.jpg')" }}>
+          <div className="prem-asset-banner" style={{ backgroundImage: "url('/clients/banner.webp')" }}>
             <div className="prem-asset-inner"><h1>Case Studies</h1></div>
           </div>
 
@@ -80,8 +80,8 @@ export default function Page() {
                         <div className="item_in">
                           <a href="/case-studies/sheet-metal-automotive-bracket-line"></a>
                           <div className="img_holder">
-                            <img src="/img/thumb/560-375.jpg" alt="" />
-                            <div className="img_abs" data-bg-img="/img/portfolio/1.jpg" style={{ backgroundImage: "url('/img/portfolio/1.jpg')" }}></div>
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='375'/%3E" alt="" />
+                            <div className="img_abs" data-bg-img="/home/hero-packaging.webp" style={{ backgroundImage: "url('/home/hero-packaging.webp')" }}></div>
                           </div>
                           <div className="title_holder">
                             <h3>Get In Touch</h3>
@@ -96,8 +96,8 @@ export default function Page() {
                         <div className="item_in">
                           <a href="/case-studies/injection-molding-appliance-housing"></a>
                           <div className="img_holder">
-                            <img src="/img/thumb/560-375.jpg" alt="" />
-                            <div className="img_abs" data-bg-img="/img/portfolio/2.jpg" style={{ backgroundImage: "url('/img/portfolio/2.jpg')" }}></div>
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='375'/%3E" alt="" />
+                            <div className="img_abs" data-bg-img="/sheetmetal/press-new.webp" style={{ backgroundImage: "url('/sheetmetal/press-new.webp')" }}></div>
                           </div>
                           <div className="title_holder">
                             <h3>Manufacturing Case Studies</h3>
@@ -112,8 +112,8 @@ export default function Page() {
                         <div className="item_in">
                           <a href="/case-studies/coil-processing-fast-turnaround"></a>
                           <div className="img_holder">
-                            <img src="/img/thumb/560-375.jpg" alt="" />
-                            <div className="img_abs" data-bg-img="/img/portfolio/3.jpg" style={{ backgroundImage: "url('/img/portfolio/3.jpg')" }}></div>
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='375'/%3E" alt="" />
+                            <div className="img_abs" data-bg-img="/injectionmolding/injection.webp" style={{ backgroundImage: "url('/injectionmolding/injection.webp')" }}></div>
                           </div>
                           <div className="title_holder">
                             <h3>Read study › Related service ›</h3>
@@ -128,8 +128,8 @@ export default function Page() {
                         <div className="item_in">
                           <a href="/clients"></a>
                           <div className="img_holder">
-                            <img src="/img/thumb/560-375.jpg" alt="" />
-                            <div className="img_abs" data-bg-img="/img/portfolio/4.jpg" style={{ backgroundImage: "url('/img/portfolio/4.jpg')" }}></div>
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='375'/%3E" alt="" />
+                            <div className="img_abs" data-bg-img="/sheetmetal/slitting-1.webp" style={{ backgroundImage: "url('/sheetmetal/slitting-1.webp')" }}></div>
                           </div>
                           <div className="title_holder">
                             <h3>Read study › Related service ›</h3>
@@ -144,8 +144,8 @@ export default function Page() {
                         <div className="item_in">
                           <a href="/contract-manufacturing-india"></a>
                           <div className="img_holder">
-                            <img src="/img/thumb/560-375.jpg" alt="" />
-                            <div className="img_abs" data-bg-img="/img/portfolio/5.jpg" style={{ backgroundImage: "url('/img/portfolio/5.jpg')" }}></div>
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='375'/%3E" alt="" />
+                            <div className="img_abs" data-bg-img="/unit/Unit1.webp" style={{ backgroundImage: "url('/unit/Unit1.webp')" }}></div>
                           </div>
                           <div className="title_holder">
                             <h3>Read study › Related service ›</h3>
@@ -160,8 +160,8 @@ export default function Page() {
                         <div className="item_in">
                           <a href="/custom-product-manufacturing-india"></a>
                           <div className="img_holder">
-                            <img src="/img/thumb/560-375.jpg" alt="" />
-                            <div className="img_abs" data-bg-img="/img/portfolio/6.jpg" style={{ backgroundImage: "url('/img/portfolio/6.jpg')" }}></div>
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='375'/%3E" alt="" />
+                            <div className="img_abs" data-bg-img="/unit/Unit-2.webp" style={{ backgroundImage: "url('/unit/Unit-2.webp')" }}></div>
                           </div>
                           <div className="title_holder">
                             <h3>Insights</h3>

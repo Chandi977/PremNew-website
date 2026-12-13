@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-import type { ClientItem, ClientSectorId } from "@/app/_shared/clients-data";
+import type { ClientItem, ClientSectorId } from "@/components/clients/ClientDirectoryData";
 import { AboutSectionReveal } from "@/components/about/AboutFirstFold";
 
 import { ClientLogoGrid } from "./ClientLogoGrid";

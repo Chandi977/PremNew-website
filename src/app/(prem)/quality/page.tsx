@@ -1,46 +1,32 @@
-import { siteConfig } from "@/app/_shared/site";
-
-import { getInfoPage, infoPageMetadata } from "@/app/_shared/info-pages";
+import type { Metadata } from "next";
 import QualityPage from "@/components/quality/QualityPage";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
-const route = "/quality" as const;
-
-export const metadata = infoPageMetadata(route);
+export const metadata: Metadata = {
+  metadataBase: new URL("https://premindustries.in"),
+  title: "Industrial Manufacturing Quality Assurance | Prem Industries | Prem Industries India Limited",
+  description: "Prem Industries operates industrial manufacturing quality assurance across packaging, sheet metal, injection moulding and steel processing. Our quality control systems cover process control, material inspection, in-process testing and final dispatch approval, delivering precision manufacturing standards for OEM and B2B customers.",
+  keywords: ["quality assurance manufacturing India", "ISO 9001 manufacturing India", "quality control India", "industrial quality compliance"],
+  alternates: { canonical: "/quality" },
+  openGraph: { type: "website", siteName: "Prem Industries India Limited", title: "Industrial Manufacturing Quality Assurance | Prem Industries | Prem Industries India Limited", description: "Prem Industries operates industrial manufacturing quality assurance across packaging, sheet metal, injection moulding and steel processing. Our quality control systems cover process control, material inspection, in-process testing and final dispatch approval, delivering precision manufacturing standards for OEM and B2B customers.", url: "/quality", images: [{ url: "/quality/hero-inspection.webp", alt: "Quality control worker measuring a metal component with a gauge in an industrial workshop" }], locale: "en_IN" },
+  twitter: { card: "summary_large_image", title: "Industrial Manufacturing Quality Assurance | Prem Industries | Prem Industries India Limited", description: "Prem Industries operates industrial manufacturing quality assurance across packaging, sheet metal, injection moulding and steel processing. Our quality control systems cover process control, material inspection, in-process testing and final dispatch approval, delivering precision manufacturing standards for OEM and B2B customers.", images: ["/quality/hero-inspection.webp"] },
+};
 
 export default function QualityPageRoute() {
-  const page = getInfoPage(route);
-
-  const breadcrumbItems = [
-    { name: "Home", item: "/" },
-    { name: "Capabilities", item: "/infrastructure" },
-    { name: page.navLabel, item: route },
-  ];
-
-  function toPathname(fullUrl: string): string {
-    return fullUrl.replace(siteConfig.url, "");
-  }
-
   return (
     <>
       <SeoPageScripts
-        route={route}
-        title={page.title}
-        description={page.lede}
-        breadcrumbs={breadcrumbItems.map((item) => ({
-          label: item.name,
-          href: toPathname(item.item),
-        }))}
-        image={page.heroImage}
+        route="/quality"
+        title="Industrial Manufacturing Quality Assurance | Prem Industries"
+        description="Prem Industries operates industrial manufacturing quality assurance across packaging, sheet metal, injection moulding and steel processing. Our quality control systems cover process control, material inspection, in-process testing and final dispatch approval, delivering precision manufacturing standards for OEM and B2B customers."
+        breadcrumbs={[{ label: "Home", href: "/" }, { label: "Capabilities", href: "/infrastructure" }, { label: "Quality & Assurance", href: "/quality" }]}
+        image="/quality/hero-inspection.webp"
       />
       <QualityPage
-        title={page.title}
-        heroImage={page.heroImage}
-        heroImageAlt={page.heroImageAlt}
-        breadcrumbs={breadcrumbItems.map((item) => ({
-          label: item.name,
-          href: toPathname(item.item),
-        }))}
+        title="Industrial Manufacturing Quality Assurance | Prem Industries"
+        heroImage="/quality/hero-inspection.webp"
+        heroImageAlt="Quality control worker measuring a metal component with a gauge in an industrial workshop"
+        breadcrumbs={[{ label: "Home", href: "/" }, { label: "Capabilities", href: "/infrastructure" }, { label: "Quality & Assurance", href: "/quality" }]}
       />
     </>
   );

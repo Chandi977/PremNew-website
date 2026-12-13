@@ -136,7 +136,7 @@ export default function AboutTwo() {
             <div className="relative overflow-hidden rounded-[18px] shadow-[0_20px_40px_rgba(10,20,35,0.1)]">
               <div className="relative aspect-[16/9] w-full">
                 <Image
-                  src="/sheetmetal/about.jpg"
+                  src="/sheetmetal/about.webp"
                   alt="Sheet metal components at Prem Industries India Limited"
                   fill
                   priority
@@ -175,7 +175,7 @@ export default function AboutTwo() {
           />
         ) : (
           <Image
-            src="/sheetmetal/press-new.jpg"
+            src="/sheetmetal/press-new.webp"
             alt="Sheet metal industry coverage at Prem Industries India Limited"
             fill
             sizes="100vw"

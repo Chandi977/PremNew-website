@@ -10,55 +10,55 @@ export default function InjectionProcess() {
       title: "250 Ton Injection Moulding Machine",
       description:
         "Compact high-precision moulding system ideal for small to medium components with excellent repeatability.",
-      image: "/injectionmolding/machines/250Ton.png",
+      image: "/injectionmolding/machines/250Ton.webp",
     },
     {
       title: "360 Ton Injection Moulding Machine",
       description:
         "Mid-range production press engineered for stable clamping force and consistent dimensional accuracy.",
-      image: "/injectionmolding/machines/360TON.png",
+      image: "/injectionmolding/machines/360TON.webp",
     },
     {
       title: "450 Ton Injection Moulding Machine",
       description:
         "Versatile moulding platform suitable for automotive and industrial-grade components.",
-      image: "/injectionmolding/machines/450ton.png",
+      image: "/injectionmolding/machines/450ton.webp",
     },
     {
       title: "600 Ton Injection Moulding Machine",
       description:
         "High-performance press designed for large-volume production with uniform fill and reduced scrap rates.",
-      image: "/injectionmolding/machines/600ton.png",
+      image: "/injectionmolding/machines/600ton.webp",
     },
     {
       title: "850 Ton Injection Moulding Machine",
       description:
         "Heavy-duty clamping system built for large industrial parts requiring strong structural stability.",
-      image: "/injectionmolding/machines/850Ton.png",
+      image: "/injectionmolding/machines/850Ton.webp",
     },
     {
       title: "1000 Ton Injection Moulding Machine",
       description:
         "Engineered for complex tooling and high-tonnage applications with consistent cycle efficiency.",
-      image: "/injectionmolding/machines/1000ton.png",
+      image: "/injectionmolding/machines/1000ton.webp",
     },
     {
       title: "1400 Ton Injection Moulding Machine",
       description:
         "Industrial-scale moulding system supporting large moulds and extended production runs.",
-      image: "/injectionmolding/machines/1400Ton.png",
+      image: "/injectionmolding/machines/1400Ton.webp",
     },
     {
       title: "1800 Ton Injection Moulding Machine",
       description:
         "Large-part manufacturing press delivering uniform material flow and stable clamping force.",
-      image: "/injectionmolding/machines/1800ton.png",
+      image: "/injectionmolding/machines/1800ton.webp",
     },
     {
       title: "3000 Ton Injection Moulding Machine",
       description:
         "Ultra heavy-duty platform for oversized components and advanced automation integration.",
-      image: "/injectionmolding/machines/3000ton.png",
+      image: "/injectionmolding/machines/3000ton.webp",
     },
   ];
 

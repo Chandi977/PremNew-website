@@ -1,8 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { homePageData } from "@/app/_shared/pages/home";
-
 import { ArrowRightIcon } from "./ArrowRightIcon";
 import {
   HomeColumnReveal,
@@ -10,8 +8,6 @@ import {
   HomeTitleReveal,
 } from "./ScrollMotion";
 import "./home-sections.css";
-
-const { divisionCards, about } = homePageData;
 
 export function DivisionCardsSection() {
   return (
@@ -26,44 +22,9 @@ export function DivisionCardsSection() {
             <span className="shape2" />
           </div>
           <ul className="fn_cs_miniboxes">
-            {divisionCards.map((card, index) => (
-              <li key={card.number}>
-                <HomeColumnReveal delay={index * 0.14}>
-                  <div className="item">
-                    <div className="title_holder">
-                      {card.external ? (
-                        <a
-                          href={card.href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="pm-principle-link"
-                          aria-label={card.title}
-                        >
-                          <h3>{card.title}</h3>
-                          <p>{card.description}</p>
-                          <span className="icon">
-                            <ArrowRightIcon />
-                          </span>
-                        </a>
-                      ) : (
-                        <Link
-                          href={card.href}
-                          className="pm-principle-link"
-                          aria-label={card.title}
-                        >
-                          <h3>{card.title}</h3>
-                          <p>{card.description}</p>
-                          <span className="icon">
-                            <ArrowRightIcon />
-                          </span>
-                        </Link>
-                      )}
-                    </div>
-                    <div className="number_holder">{card.number}</div>
-                  </div>
-                </HomeColumnReveal>
-              </li>
-            ))}
+            <li><HomeColumnReveal delay={0}><div className="item"><div className="title_holder"><a href="https://prempackaging.com" target="_blank" rel="noopener noreferrer" className="pm-principle-link" aria-label="PACKAGING"><h3>PACKAGING</h3><p>Our packaging division manufactures corrugated boxes, rigid boxes, flexible laminates, and cartons. We provide customised packaging solutions that protect products, strengthen brands, and assure reliable delivery across food, pharmaceutical, household, and industrial sectors.</p><span className="icon"><ArrowRightIcon /></span></a></div><div className="number_holder">01</div></div></HomeColumnReveal></li>
+            <li><HomeColumnReveal delay={0.14}><div className="item"><div className="title_holder"><Link href="/injection-molding" className="pm-principle-link" aria-label="INJECTION MOULDING"><h3>INJECTION MOULDING</h3><p>Our injection moulding division produces high-quality plastic components for consumer durables, appliances, and industrial assemblies. With capacity from 160 to 3000 tons, we deliver precise, repeatable, and scalable manufacturing for OEM customers.</p><span className="icon"><ArrowRightIcon /></span></Link></div><div className="number_holder">02</div></div></HomeColumnReveal></li>
+            <li><HomeColumnReveal delay={0.28}><div className="item"><div className="title_holder"><Link href="/sheet-metal-components" className="pm-principle-link" aria-label="SHEET METAL"><h3>SHEET METAL</h3><p>Our sheet metal division offers precision fabrication, coil processing, pressing, welding, and component manufacturing. Supported by an in-house tool room, we produce accurate, durable metal components for automotive, appliance, and industrial applications.</p><span className="icon"><ArrowRightIcon /></span></Link></div><div className="number_holder">03</div></div></HomeColumnReveal></li>
           </ul>
         </div>
       </div>
@@ -83,50 +44,31 @@ export function AboutSection() {
           <div className="pm-about-content">
             <HomeTitleReveal>
               <h2 id="about-title" className="pm-about-heading">
-                {about.heading}
+                ABOUT PREM INDUSTRIES INDIA LIMITED
               </h2>
             </HomeTitleReveal>
 
             <HomeSubtitleReveal delay={0.08}>
               <div className="pm-about-copy">
-                {about.paragraphs.map((paragraph) => (
-                  <p key={paragraph}>{paragraph}</p>
-                ))}
+                <p>We connect production planning, process control, quality systems, and dispatch support across sectors for dependable execution.</p>
+                <p>Documented workflows, in-process monitoring, modern machinery, and structured quality checkpoints keep projects traceable and repeatable.</p>
+                <p>Post-dispatch reviews sharpen quality, speed, and efficiency for repeat orders. Sustainability focuses on material efficiency, waste reduction, and practical eco-conscious development across packaging, plastics, and metal programs.</p>
               </div>
             </HomeSubtitleReveal>
 
             <HomeColumnReveal delay={0.14}>
-              <div className="pm-stats" aria-label={about.ariaLabel}>
-                {about.stats.map((stat) => (
-                  <div key={stat.label} className="pm-stat">
-                    <span className="pm-stat-value">{stat.value}</span>
-                    <span className="pm-stat-label">{stat.label}</span>
-                  </div>
-                ))}
+              <div className="pm-stats" aria-label="Company at a glance">
+                <div className="pm-stat"><span className="pm-stat-value">1977</span><span className="pm-stat-label">Established</span></div>
+                <div className="pm-stat"><span className="pm-stat-value">4 Units</span><span className="pm-stat-label">Uttar Pradesh</span></div>
               </div>
             </HomeColumnReveal>
-
-            <HomeSubtitleReveal delay={0.18}>
-              <div className="pm-about-actions">
-                {about.actions.map((action) => (
-                  <Link
-                    key={action.href}
-                    href={action.href}
-                    className={action.className}
-                  >
-                    {action.label}
-                    <ArrowRightIcon />
-                  </Link>
-                ))}
-              </div>
-            </HomeSubtitleReveal>
           </div>
 
           <HomeColumnReveal delay={0.18} className="pm-about-media">
             <div className="pm-about-media-inner">
               <Image
-                src={about.image.src}
-                alt={about.image.alt}
+                src="/about/about.webp"
+                alt="Prem Industries India Limited team in a corporate meeting"
                 fill
                 sizes="(max-width: 980px) 100vw, 55vw"
                 className="pm-about-image"

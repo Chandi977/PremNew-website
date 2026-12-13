@@ -34,7 +34,7 @@ export function OperationalExcellence() {
           <div className="infra-operational-media">
             <div className="infra-operational-media-wrap">
               <Image
-                src="/quality/hero-inspection.jpg"
+                src="/quality/hero-inspection.webp"
                 alt="Quality inspection at Prem Industries India Limited manufacturing facility"
                 fill
                 sizes="(max-width: 960px) 100vw, 48vw"

@@ -65,7 +65,7 @@ export default function InjectionHero() {
                 loop
                 playsInline
                 preload="none"
-                poster="/injectionmolding/machines/3000ton.png"
+                poster="/injectionmolding/machines/3000ton.webp"
                 onError={() => setUseVideoFallback(true)}
               >
                 <source src="/injectionmolding/hero.webm" type="video/webm" />
@@ -123,7 +123,7 @@ export default function InjectionHero() {
           }}
         >
           <Image
-            src="/injectionmolding/machine.png"
+            src="/injectionmolding/machine.webp"
             alt="Injection moulding machine"
             width={800}
             height={448}
@@ -202,7 +202,7 @@ export default function InjectionHero() {
         <div className="grid w-full max-w-full grid-cols-[minmax(280px,1fr)_minmax(320px,1fr)] max-[768px]:grid-cols-1">
           <div className="relative min-h-[340px] overflow-hidden [clip-path:polygon(0_0,100%_0,85%_100%,0_100%)] max-[768px]:min-h-[280px] max-[768px]:[clip-path:none]">
             <Image
-              src="/injectionmolding/machines/1400Ton.png"
+              src="/injectionmolding/machines/1400Ton.webp"
               alt="Injection moulding machine"
               fill
               sizes="(max-width: 900px) 100vw, 55vw"

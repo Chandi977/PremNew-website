@@ -16,7 +16,7 @@
   z-index: -1;
   inset: 4% 0 auto;
   height: min(82%, 720px);
-  background: url("/img/blog/map.png") center / min(1180px, 92vw) auto no-repeat;
+  background: none center / min(1180px, 92vw) auto no-repeat;
   opacity: 0.06;
   pointer-events: none;
 }

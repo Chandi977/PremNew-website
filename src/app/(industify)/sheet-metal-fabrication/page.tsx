@@ -26,7 +26,7 @@ export default function Page() {
           { label: "Services", href: "/services" },
           { label: "Sheet Metal Fabrication", href: "/sheet-metal-fabrication" },
         ]}
-        image="/sheetmetal/press-new.jpg"
+        image="/sheetmetal/press-new.webp"
       />
           <div className="industify_fn_pagetitle">
             <div className="container">
@@ -60,7 +60,7 @@ export default function Page() {
                   <div className="industify_fn_service_single">
 
                     <div className="img_holder">
-                      <img src="/img/service/single/1.jpg" alt="" />
+                      <img src="/unit/Unit1.webp" alt="" />
                     </div>
 
                     <div className="desc_holder">

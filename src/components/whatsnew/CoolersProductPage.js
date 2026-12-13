@@ -56,15 +56,15 @@ const componentScopeBottom = [
 
 const infraFeatures = [
   {
-    image: "/whatsnew/coolers/cooler4.jpeg",
+    image: "/whatsnew/coolers/cooler4.webp",
     title: "Tower cooler",
   },
   {
-    image: "/whatsnew/coolers/cooler2.jpeg",
+    image: "/whatsnew/coolers/cooler2.webp",
     title: "Desert cooler",
   },
   {
-    image: "/whatsnew/coolers/cooler3.jpeg",
+    image: "/whatsnew/coolers/cooler3%20copy.webp",
     title: "Room cooler",
   },
 ];
@@ -106,7 +106,7 @@ export default function CoolersProductPage() {
 
           <div className="hero-image-wrap" aria-hidden="true">
             <Image
-              src="/whatsnew/1.png"
+              src="/whatsnew/1.webp"
               alt="Cooler component"
               fill
               className="hero-image"

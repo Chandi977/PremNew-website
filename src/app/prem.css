@@ -1167,7 +1167,12 @@ body.preloader_loaded {
   }
 
   .footer-logo-link {
-    display: block;
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    background: #ffffff;
+    padding: 10px 14px;
+    border-radius: 4px;
   }
 
   .footer-logo {

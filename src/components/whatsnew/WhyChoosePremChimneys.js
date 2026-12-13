@@ -147,7 +147,7 @@ export default function WhyChoosePremChimneys() {
           <div className="xl:pt-1">
             <div className="relative min-h-[18rem] overflow-hidden rounded-[1.25rem] border border-white/8 bg-transparent sm:min-h-[24rem] md:min-h-[28rem] lg:min-h-[32rem] xl:min-h-[36rem] 2xl:min-h-[40rem]">
               <Image
-                src="/whatsnew/chimneys/chimney6.png"
+                src="/whatsnew/chimneys/chimney6.webp"
                 alt="Prem chimney hood"
                 fill
                 priority

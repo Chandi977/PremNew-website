@@ -1,4 +1,4 @@
-import { getInfoPage, infoPageMetadata } from "@/app/_shared/info-pages";
+import type { Metadata } from "next";
 import { Rubik, Open_Sans } from "next/font/google";
 
 import { InfrastructurePage } from "@/components/infrastructure/InfrastructurePage";
@@ -18,24 +18,28 @@ const openSans = Open_Sans({
   display: "swap",
 });
 
-const route = "/infrastructure" as const;
-
-export const metadata = infoPageMetadata(route);
+export const metadata: Metadata = {
+  metadataBase: new URL("https://premindustries.in"),
+  title: "Industrial Manufacturing Infrastructure India | Prem Industries | Prem Industries India Limited",
+  description: "Prem Industries operates industrial manufacturing infrastructure across specialised manufacturing units in Uttar Pradesh, with production infrastructure covering packaging, sheet metal, injection moulding and steel processing. Our manufacturing facilities support precision component production, warehousing and industrial supply chain operations.",
+  keywords: ["manufacturing infrastructure India", "Prem Industries manufacturing units", "industrial manufacturing facilities Uttar Pradesh", "sheet metal fabrication plant India"],
+  alternates: { canonical: "/infrastructure" },
+  openGraph: { type: "website", siteName: "Prem Industries India Limited", title: "Industrial Manufacturing Infrastructure India | Prem Industries | Prem Industries India Limited", description: "Prem Industries operates industrial manufacturing infrastructure across specialised manufacturing units in Uttar Pradesh, with production infrastructure covering packaging, sheet metal, injection moulding and steel processing. Our manufacturing facilities support precision component production, warehousing and industrial supply chain operations.", url: "/infrastructure", images: [{ url: "/home/hero-packaging.webp", alt: "Manufacturing floor and automated production lines at Prem Industries India Limited" }], locale: "en_IN" },
+  twitter: { card: "summary_large_image", title: "Industrial Manufacturing Infrastructure India | Prem Industries | Prem Industries India Limited", description: "Prem Industries operates industrial manufacturing infrastructure across specialised manufacturing units in Uttar Pradesh, with production infrastructure covering packaging, sheet metal, injection moulding and steel processing. Our manufacturing facilities support precision component production, warehousing and industrial supply chain operations.", images: ["/home/hero-packaging.webp"] },
+};
 
 export default function InfrastructureRoute() {
-  const page = getInfoPage(route);
-
   return (
     <div className={`${rubik.variable} ${openSans.variable}`}>
       <SeoPageScripts
-        route={route}
-        title={page.title}
-        description={page.lede}
+        route="/infrastructure"
+        title="Industrial Manufacturing Infrastructure India | Prem Industries"
+        description="Prem Industries operates industrial manufacturing infrastructure across specialised manufacturing units in Uttar Pradesh, with production infrastructure covering packaging, sheet metal, injection moulding and steel processing. Our manufacturing facilities support precision component production, warehousing and industrial supply chain operations."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Infrastructure", href: "/infrastructure" },
         ]}
-        image={page.heroImage}
+        image="/home/hero-packaging.webp"
       />
       <InfrastructurePage />
     </div>

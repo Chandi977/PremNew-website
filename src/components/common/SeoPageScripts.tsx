@@ -5,7 +5,7 @@ import {
   faqSchema,
   productSchema,
   webPageSchema,
-} from "@/app/_shared/seo";
+} from "@/components/common/seo";
 
 export type SeoPageScriptsProps = {
   route: string;

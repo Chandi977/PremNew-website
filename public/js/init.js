@@ -700,7 +700,17 @@ window.addEventListener("load", function(){
 				}else{
 					autoplayTime 	= 80000;
 				}
-				var imagesSlider 	= new Swiper(images, {
+				// Ensure the HTML muted attribute is present before Swiper clones slides for loop mode
+				images.find('video').each(function(){
+					this.muted = true;
+					this.defaultMuted = true;
+					this.volume = 0;
+					this.setAttribute('muted', '');
+				});
+				var nextBtn = images.find('.fn_next')[0];
+				var prevBtn = images.find('.fn_prev')[0];
+				var paginationEl = images.find('.swiper-pagination')[0];
+				var imagesSlider 	= new Swiper(this, {
 					centeredSlides: false,
 					slideToClickedSlide: false,
 					slidesPerView: 1,
@@ -713,8 +723,8 @@ window.addEventListener("load", function(){
 					},
 					initialSlide:0,
 					navigation: {
-						nextEl: images.find('.fn_next'),
-						prevEl: images.find('.fn_prev'),
+						nextEl: nextBtn,
+						prevEl: prevBtn,
 					  },
 					effect: effect,
 					coverflowEffect: {
@@ -730,10 +740,29 @@ window.addEventListener("load", function(){
 					},
 					loop: true,
 					pagination: {
-						el: images.find('.swiper-pagination'),
-						type: 'progressbar',
+						el: paginationEl,
+						type: window.innerWidth <= 640 ? 'bullets' : 'progressbar',
+						clickable: true,
 					},
-					speed: 1000
+					speed: 1000,
+					on: {
+						init: function(){
+							images.find('video').each(function(){
+								this.muted = true;
+								this.defaultMuted = true;
+								this.volume = 0;
+								this.setAttribute('muted', '');
+							});
+						},
+						slideChangeTransitionStart: function(){
+							images.find('video').each(function(){
+								this.muted = true;
+								this.defaultMuted = true;
+								this.volume = 0;
+								this.setAttribute('muted', '');
+							});
+						}
+					}
 				});
 			});	
 		},

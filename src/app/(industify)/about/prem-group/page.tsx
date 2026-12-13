@@ -26,9 +26,9 @@ export default function Page() {
           { label: "About Us", href: "/about" },
           { label: "Prem Group", href: "/about/prem-group" },
         ]}
-        image="/about/banner.jpg"
+        image="/about/banner.webp"
       />
-          <div className="prem-asset-banner" style={{ backgroundImage: "url('/about/banner.jpg')" }}>
+          <div className="prem-asset-banner" style={{ backgroundImage: "url('/about/banner.webp')" }}>
             <div className="prem-asset-inner"><h1>Prem Group</h1></div>
           </div>
 
@@ -138,16 +138,16 @@ export default function Page() {
               <p className="prem-asset-lede">From coil processing to finished assemblies, our facilities support repeat quality across demanding supply chains.</p>
               <div className="prem-asset-grid">
             <figure className="prem-asset-card">
-              <img src="/sheetmetal/slitting-1.jpg" alt="Metal coils on a slitting line" loading="lazy" />
+              <img src="/sheetmetal/slitting-1.webp" alt="Metal coils on a slitting line" loading="lazy" />
             </figure>
             <figure className="prem-asset-card">
-              <img src="/sheetmetal/best.jpg" alt="Prem Industries sheet metal work" loading="lazy" />
+              <img src="/sheetmetal/best.webp" alt="Prem Industries sheet metal work" loading="lazy" />
             </figure>
             <figure className="prem-asset-card">
-              <img src="/injectionmolding/machinecut.jpg" alt="Prem Industries injection moulding work" loading="lazy" />
+              <img src="/injectionmolding/machinecut.webp" alt="Prem Industries injection moulding work" loading="lazy" />
             </figure>
             <figure className="prem-asset-card">
-              <img src="/sheetmetal/ctl-1.jpg" alt="Cut-to-length machine at Prem Industries" loading="lazy" />
+              <img src="/sheetmetal/ctl-1.webp" alt="Cut-to-length machine at Prem Industries" loading="lazy" />
             </figure></div>
 
 
@@ -162,16 +162,16 @@ export default function Page() {
               <p className="prem-asset-lede">The principles that guide our work with partners, clients and team members.</p>
               <div className="prem-asset-grid">
             <figure className="prem-asset-card">
-              <img src="/about/keyword-trust.png" alt="Trust at Prem Industries" loading="lazy" />
+              <img src="/about/keyword-trust.webp" alt="Trust at Prem Industries" loading="lazy" />
             </figure>
             <figure className="prem-asset-card">
-              <img src="/about/keyword-secure.png" alt="Security at Prem Industries" loading="lazy" />
+              <img src="/about/keyword-secure.webp" alt="Security at Prem Industries" loading="lazy" />
             </figure>
             <figure className="prem-asset-card">
-              <img src="/about/keyword-mission.png" alt="Mission at Prem Industries" loading="lazy" />
+              <img src="/about/keyword-mission.webp" alt="Mission at Prem Industries" loading="lazy" />
             </figure>
             <figure className="prem-asset-card">
-              <img src="/about/value.jpg" alt="Value at Prem Industries" loading="lazy" />
+              <img src="/about/value.webp" alt="Value at Prem Industries" loading="lazy" />
             </figure></div>
 
 
@@ -186,10 +186,10 @@ export default function Page() {
               <p className="prem-asset-lede">Our vision and mission shape how we invest in equipment, people and process discipline for every customer programme.</p>
               <div className="prem-asset-grid prem-asset-grid--two">
             <figure className="prem-asset-card">
-              <img src="/about/vision.jpg" alt="Prem Industries vision" loading="lazy" />
+              <img src="/about/vision.webp" alt="Prem Industries vision" loading="lazy" />
             </figure>
             <figure className="prem-asset-card">
-              <img src="/about/mission.jpg" alt="Prem Industries mission" loading="lazy" />
+              <img src="/about/mission.webp" alt="Prem Industries mission" loading="lazy" />
             </figure></div>
 
 
@@ -204,13 +204,13 @@ export default function Page() {
               <p className="prem-asset-lede">Our group companies work together to serve B2B and OEM requirements across packaging, injection moulding and sheet metal fabrication.</p>
               <div className="prem-asset-grid prem-asset-grid--three">
             <figure className="prem-asset-card">
-              <img src="/about/prem-group.png" alt="Prem Industries group ecosystem" loading="lazy" />
+              <img src="/about/banner.webp" alt="Prem Industries group ecosystem" loading="lazy" />
             </figure>
             <figure className="prem-asset-card">
-              <img src="/home/hero.png" alt="Prem Industries leadership office" loading="lazy" />
+              <img src="/home/hero.webp" alt="Prem Industries leadership office" loading="lazy" />
             </figure>
             <figure className="prem-asset-card">
-              <img src="/sheetmetal/sustainability.jpg" alt="Sustainability at Prem Industries" loading="lazy" />
+              <img src="/sheetmetal/sustainability.webp" alt="Sustainability at Prem Industries" loading="lazy" />
             </figure></div>
 
 

@@ -59,7 +59,7 @@ export default function Page() {
                   <div className="industify_fn_service_single">
 
                     <div className="img_holder">
-                      <img src="/img/service/single/8.jpg" alt="" />
+                      <img src="/sheetmetal/press-new.webp" alt="" />
                     </div>
 
                     <div className="desc_holder">

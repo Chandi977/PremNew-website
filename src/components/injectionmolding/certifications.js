@@ -5,17 +5,17 @@ import Image from "next/image";
 const certs = [
   {
     alt: "Injection moulding certificate 1",
-    src: "/injectionmolding/injectionCertificate1.png",
+    src: "/injectionmolding/injectionCertificate1.webp",
     label: "ISO 14001:2015",
   },
   {
     alt: "Injection moulding certificate 2",
-    src: "/injectionmolding/injectionCertificate2.png",
+    src: "/injectionmolding/injectionCertificate2.webp",
     label: "Certificate of Registration",
   },
   {
     alt: "Injection moulding certificate 3",
-    src: "/injectionmolding/injectionCertificate3.png",
+    src: "/injectionmolding/injectionCertificate3.webp",
     label: "ISO 9001:2015",
   },
   {

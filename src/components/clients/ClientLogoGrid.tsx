@@ -8,7 +8,7 @@ import {
   CLIENT_SECTORS,
   type ClientItem,
   type ClientSectorId,
-} from "@/app/_shared/clients-data";
+} from "@/components/clients/ClientDirectoryData";
 
 import { ClientLogoItem } from "./ClientLogoItem";
 

@@ -11,17 +11,17 @@ const featureCards = [
   {
     title: "Sheet Metal Component Division",
     text: "Prem Industries India Limited serves as your trusted partner in providing top-tier sheet fabrication services. With a fully-equipped in-house tool room for preventive and immediate maintenance of moulds/tools, we help you cater to all your fabrication needs with precision and quality.",
-    image: "/sheetmetal/press-new.jpg",
+    image: "/sheetmetal/press-new.webp",
   },
   {
     title: "Unit 4 - Dadri Facility",
     text: "Greenfield project — sheet metal component manufacturing moved to Unit-4 in Dadri, Gautam Buddh Nagar. Factory on 22,000 sq. mtr area with ~4.5 lakh sq. ft built-up area across 3 floors.",
-    image: "/sheetmetal/weld.jpg",
+    image: "/sheetmetal/weld.webp",
   },
   {
     title: "Investment & Capacity",
     text: "Initial investment of 75 crores INR with 175 crores INR projected investment over 3 years. 100% power backup. Major brands associated: JSW, POSCO, AM/NS, TATA.",
-    image: "/sheetmetal/tool.jpg",
+    image: "/sheetmetal/tool.webp",
   },
 ];
 
@@ -134,22 +134,22 @@ const applicationCards = [
   {
     title: "Automotive Manufacturing",
     text: "Precision sheet metal components for automotive applications including car doors and interior panels with consistent fit and finish.",
-    image: "/sheetmetal/infrastructure/1.jpg",
+    image: "/sheetmetal/infrastructure/1.webp",
   },
   {
     title: "Construction Systems",
     text: "Roofing, wall cladding, and pipe racks built for long service.",
-    image: "/sheetmetal/infrastructure/2.jpg",
+    image: "/sheetmetal/infrastructure/2.webp",
   },
   {
     title: "Electronics Enclosures",
     text: "Device casings and server racks with airflow-ready layouts.",
-    image: "/sheetmetal/infrastructure/3.jpg",
+    image: "/sheetmetal/infrastructure/3.webp",
   },
   {
     title: "Appliance Housings",
     text: "Refrigerator cabinets and microwave casings for precision assembly.",
-    image: "/sheetmetal/infrastructure/5.jpg",
+    image: "/sheetmetal/infrastructure/5.webp",
   },
 ];
 
@@ -203,7 +203,7 @@ export default function HeroTwo() {
             </video>
           ) : (
             <Image
-              src="/sheetmetal/press-new.jpg"
+              src="/sheetmetal/press-new.webp"
               alt="Sheet metal manufacturing at Prem Industries India Limited"
               fill
               priority
@@ -679,7 +679,7 @@ export default function HeroTwo() {
           position: relative;
           margin-top: 56px;
           padding: 64px 0;
-          background-image: url("/sheetmetal/press-new.jpg");
+          background-image: url("/sheetmetal/press-new.webp");
           background-size: cover;
           background-position: center;
           color: #ffffff;

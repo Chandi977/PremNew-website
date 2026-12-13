@@ -1,16 +1,18 @@
 import type { Metadata, Viewport } from "next";
 
-import { organizationSchema, websiteSchema } from "@/app/_shared/seo";
-import { siteConfig } from "@/app/_shared/site";
+import { organizationSchema, websiteSchema } from "@/components/common/seo";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteConfig.url),
+  metadataBase: new URL("https://premindustries.in"),
   title: {
-    default: siteConfig.metadata.defaultTitle,
-    template: siteConfig.metadata.titleTemplate,
+    default: "Prem Industries India Limited",
+    template: "%s",
   },
-  description: siteConfig.metadata.description,
-  icons: siteConfig.icons,
+  description: "Prem Industries India Limited",
+  icons: {
+    icon: { url: "/title-logo.png", type: "image/png", sizes: "111x114" },
+    apple: { url: "/sheetmetal/logo512.webp", type: "image/webp", sizes: "512x512" },
+  },
 };
 
 export const viewport: Viewport = {
@@ -24,13 +26,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <link rel="preconnect" href={siteConfig.fonts.preconnect} />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"
-          href={siteConfig.fonts.preconnectGstatic}
+          href="https://fonts.gstatic.com"
           crossOrigin="anonymous"
         />
-        <link href={siteConfig.fonts.stylesheet} rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet" />
         {/* Site-wide Organization + WebSite schema for SEO + AEO */}
         <script
           type="application/ld+json"
