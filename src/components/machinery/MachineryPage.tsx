@@ -100,7 +100,6 @@ export default function MachineryPage() {
               className="pc-cut"
               src="/sheetmetal/press-new.webp"
               alt="Heavy press shop and production machinery at Prem Industries"
-              caption="Production floor and heavy manufacturing equipment at Prem Industries India Limited."
             />
           </ScrollParallaxFrame>
         </section>
@@ -129,7 +128,6 @@ export default function MachineryPage() {
                   className="pc-cut"
                   src="/unit/Unit4.webp"
                   alt="Unit 4 sheet metal press shop facility at Dadri"
-                  caption="Unit 4 sheet metal components facility at Dadri, Gautam Buddha Nagar."
                 />
                 <h3 className="machinery-subhead">
                   Documented plant machinery
@@ -234,13 +232,6 @@ export default function MachineryPage() {
 
       <ScrollReveal>
         <section id="mould-tooling-equipment" className="pc-feature pc-dark">
-          <ScrollParallaxFrame>
-            <ConsistencyFigure
-              src="/injectionmolding/machine.webp"
-              alt="High-tonnage injection moulding machinery and tooling setup"
-              caption="Injection moulding machinery and in-house tooling support."
-            />
-          </ScrollParallaxFrame>
           <div className="pc-feature-copy">
             <ScrollScrubHeading>
               <h2>Mould, tooling &amp; injection moulding.</h2>
@@ -256,10 +247,26 @@ export default function MachineryPage() {
               large appliance cabinets and precision functional components with
               repeatable dimensional accuracy.
             </p>
-            <Link className="pc-light-button" href="/injection-molding">
-              Explore injection moulding <ConsistencyArrow diagonal />
+            <Link className="pc-feature-link" href="/injection-molding">
+              <span className="pc-feature-circle" aria-hidden="true">→</span>
+              <span>Explore injection moulding</span>
             </Link>
           </div>
+          <div className="pc-feature-strip" aria-hidden="true">
+            <div className="pc-feature-ribbon">
+              <span className="pc-feature-stars">★ ★ ★</span>
+              <strong>50+</strong>
+              <span>YEARS<br />LEGACY</span>
+            </div>
+            <div className="pc-feature-line" />
+            <div className="pc-feature-vertical">PREM INDUSTRIES SINCE 1977</div>
+          </div>
+          <ScrollParallaxFrame>
+            <ConsistencyFigure
+              src="/injectionmolding/machine.webp"
+              alt="High-tonnage injection moulding machinery and tooling setup"
+            />
+          </ScrollParallaxFrame>
         </section>
       </ScrollReveal>
 

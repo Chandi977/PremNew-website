@@ -223,10 +223,10 @@ export function CareerPageClient() {
           </div>
           <figure className="career-cut">
             <Image
-              src="/quality/dispatch-approval.webp"
+              src="/Carrers/research-development1 copy.webp"
               alt="Quality and production specialists inspecting packaging at Prem Industries"
               width={900}
-              height={660}
+              height={900}
               sizes="(max-width: 650px) 100vw, 48vw"
             />
             <figcaption>Quality and production collaboration.</figcaption>
@@ -290,7 +290,7 @@ export function CareerPageClient() {
           <div className="career-paths-media">
             <figure className="career-cut">
               <Image
-                src="/quality/dispatch-approval.webp"
+                src="/Carrers/Precision Workshop Inspection copy.webp"
                 alt="Manufacturing and warehouse operations at Prem Industries"
                 width={800}
                 height={678}

@@ -312,8 +312,8 @@
 
 .career-intro-layout figure img {
   height: auto;
-  aspect-ratio: 1.36;
-  object-fit: cover;
+  aspect-ratio: auto;
+  object-fit: contain;
 }
 
 .career-cut {
@@ -321,13 +321,10 @@
 }
 
 .career-cut img {
-  clip-path: polygon(
-    0 0,
-    100% 0,
-    100% calc(100% - 45px),
-    calc(100% - 45px) 100%,
-    0 100%
-  );
+  object-fit: contain;
+  object-position: center;
+  aspect-ratio: auto;
+  clip-path: none;
 }
 
 .career-cut:hover img,
@@ -838,25 +835,55 @@
   }
 
   .career-crumb {
-    left: 18px;
-    bottom: 18px;
+    position: static;
+    order: 3;
+    width: 100%;
+    padding: 12px 18px 16px;
+    background: #0d1a38;
     font-size: 12px;
   }
 
-  .career-hero {
-    min-height: max(400px, calc(100dvh - var(--pm-hero-offset, 120px)));
+  .career-hero,
+  .career-hero.pm-global-first-fold {
+    height: auto !important;
+    min-height: 0 !important;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    background: #14254c;
   }
 
   .career-hero-inner {
-    padding-block: 48px 72px;
+    order: 1;
+    padding: 36px 18px 28px;
+  }
+
+  .career-hero-bg {
+    position: relative;
+    inset: auto;
+    z-index: 1;
+    order: 2;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+  }
+
+  .career-hero-bg img {
+    object-fit: cover;
+    object-position: 86% center;
+  }
+
+  .career-hero-bg::after {
+    display: none;
   }
 
   .career-hero-text {
     max-width: none;
+    text-shadow: none;
   }
 
   .career-hero-text .career-light-button {
-    margin-top: 18px;
+    margin-top: 20px;
   }
 
   .career-section {
@@ -874,13 +901,7 @@
   }
 
   .career-cut img {
-    clip-path: polygon(
-      0 0,
-      100% 0,
-      100% calc(100% - 30px),
-      calc(100% - 30px) 100%,
-      0 100%
-    );
+    clip-path: none;
   }
 
   .career-culture-list {
@@ -933,21 +954,34 @@
 
   .career-feature-strip {
     flex-direction: row;
+    align-items: center;
     justify-content: center;
-    gap: 16px;
+    gap: 14px;
     padding: 14px 18px;
+    min-height: 0;
   }
 
   .career-feature-ribbon {
     width: auto;
-    padding: 8px 16px;
+    padding: 8px 14px;
     clip-path: none;
+    margin-top: 0;
   }
 
   .career-feature-line {
-    width: 32px;
+    width: 24px;
     height: 1px;
     margin-top: 0;
+    flex-shrink: 0;
+  }
+
+  .career-feature-vertical {
+    writing-mode: horizontal-tb;
+    transform: none;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    line-height: 1.3;
+    white-space: nowrap;
   }
 
   .career-feature-media {

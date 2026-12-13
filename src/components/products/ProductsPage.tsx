@@ -46,7 +46,7 @@ export default function ProductsPage() {
     <div className="industify-next-body products-page">
       <header className="products-hero">
         <Image
-          src="/home/hero-packaging.webp"
+          src="/Products/One Stop Packaging Showcase copy.webp"
           alt="Prem Industries packaging facility"
           fill
           priority
@@ -102,7 +102,7 @@ export default function ProductsPage() {
                 >
                   <div className="products-tile-media">
                     <Image
-                      src="/home/hero-packaging.webp"
+                      src="/Products/Premium Packaging Solutions Display copy.webp"
                       alt="Packaging Solutions"
                       fill
                       sizes="(max-width: 768px) 100vw, (max-width: 1250px) 40vw, 30vw"
@@ -125,7 +125,7 @@ export default function ProductsPage() {
                 >
                   <div className="products-tile-media">
                     <Image
-                      src="/sheetmetal/press-new.webp"
+                      src="/Products/Galvanized Sheet Metal Components Showcase copy.webp"
                       alt="Sheet Metal Components"
                       fill
                       sizes="(max-width: 768px) 100vw, (max-width: 1250px) 40vw, 30vw"
@@ -148,7 +148,7 @@ export default function ProductsPage() {
                 >
                   <div className="products-tile-media">
                     <Image
-                      src="/home/hero-packaging.webp"
+                      src="/Products/Prem_Plastic_Products_378x283.webp"
                       alt="Plastic Injection Moulding"
                       fill
                       sizes="(max-width: 768px) 100vw, (max-width: 1250px) 40vw, 30vw"
@@ -171,7 +171,7 @@ export default function ProductsPage() {
                 >
                   <div className="products-tile-media">
                     <Image
-                      src="/home/hero-packaging.webp"
+                      src="/Products/odm.webp"
                       alt="Now Entering Chimney and ODM Segment"
                       fill
                       sizes="(max-width: 768px) 100vw, (max-width: 1250px) 40vw, 30vw"
