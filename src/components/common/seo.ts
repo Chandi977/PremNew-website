@@ -372,13 +372,6 @@ export function defaultKeywordsFor(route: string): string[] {
       "OEM manufacturing industries",
       "packaging sheet metal steel processing industries",
     ],
-    "/case-studies": [
-      "Prem Industries case studies",
-      "industrial manufacturing case studies India",
-      "sheet metal case study",
-      "injection moulding case study",
-      "packaging case study",
-    ],
     "/blogs": [
       "Prem Industries blogs",
       "manufacturing insights India",
@@ -511,29 +504,6 @@ export function defaultKeywordsFor(route: string): string[] {
       ...byRoute["/blogs"],
       "Prem Industries blog",
       "manufacturing news India",
-    ];
-  }
-
-  const caseStudyRoutes = [
-    "/case-studies/sheet-metal-automotive-bracket-line",
-    "/case-studies/injection-molding-appliance-housing",
-    "/case-studies/coil-processing-fast-turnaround",
-  ];
-  if (caseStudyRoutes.includes(route)) {
-    return [
-      ...byRoute["/case-studies"],
-      "manufacturing case study India",
-    ];
-  }
-
-  const redirectRoutes = [
-    "/redirects/whatsnew/chimney",
-    "/redirects/whatsnew/coolers",
-  ];
-  if (redirectRoutes.includes(route)) {
-    return [
-      "Prem Industries",
-      "industrial manufacturing India",
     ];
   }
 

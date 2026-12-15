@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 
-import { AboutSectionReveal } from "@/components/about/AboutFirstFold";
+import { AboutSectionReveal } from "@/components/sections/AboutFirstFold";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
-import { ArrowRightIcon, FormatIcon } from "@/components/products/ProductGuideIcons";
-import { ProductMotionObserver } from "@/components/products/ProductMotionObserver";
-import "@/components/products/product-detail.css";
-import "@/components/products/product-guide.css";
+import { ArrowRightIcon, FormatIcon } from "@/components/features/ProductGuideIcons";
+import { ProductMotionObserver } from "@/components/features/ProductMotionObserver";
+import "@/styles/components/product-detail.css";
+import "@/styles/components/product-guide.css";
 
 export const metadata: Metadata = {
   title: "Custom Injection Moulding | Prem Industries India Limited",
@@ -99,7 +99,7 @@ export default function CustomInjectionMouldingPage() {
             </div>
           </div></AboutSectionReveal></section>
           <section className="ind-sticky-section" id="applications"><div className="ind-sticky-grid">
-            <aside className="ind-sticky-left"><div className="ind-sticky-intro"><h2>Custom Injection Moulding</h2><span className="ind-sticky-rule" aria-hidden="true" /><p>Discuss custom injection moulding programmes with Prem Industries India Limited.</p><div className="ind-sticky-actions"><Link className="ind-sticky-cta" href="/contact">Contact Us</Link><Link className="ind-sticky-secondary" href="/products">View All Products â†—</Link></div></div></aside>
+            <aside className="ind-sticky-left"><div className="ind-sticky-intro"><h2>Custom Injection Moulding</h2><span className="ind-sticky-rule" aria-hidden="true" /><p>Discuss custom injection moulding programmes with Prem Industries India Limited.</p><div className="ind-sticky-actions"><Link className="ind-sticky-cta" href="/contact">Contact Us</Link><Link className="ind-sticky-secondary" href="/products">View All Products —</Link></div></div></aside>
             <div className="ind-sticky-right">
               <article className="ind-showcase-row"><div className="ind-showcase-media"><Image src="/injectionmolding/machine.webp" alt="Custom injection moulding at Prem Industries India Limited" fill sizes="(max-width: 980px) 100vw, 42vw" /></div><div className="ind-showcase-body"><h3>Custom Injection Moulding â€” Injection Moulding</h3><p>Custom injection moulding at Prem Industries India Limited</p><span className="ind-showcase-divider" aria-hidden="true" /><Link className="ind-showcase-link" href="/infrastructure"><span>View Infrastructure</span><ArrowRightIcon /></Link></div></article>
               <article className="ind-showcase-row"><div className="ind-showcase-media"><Image src="/Products/Navbar/Precision Plastic Components on Factory Floor.webp" alt="High-Tonnage Injection Moulding Operations (160Tâ€“3,000T)" fill sizes="(max-width: 980px) 100vw, 42vw" /></div><div className="ind-showcase-body"><h3>High-Tonnage Injection Moulding Operations (160Tâ€“3,000T)</h3><p>High-Tonnage Injection Moulding Operations (160Tâ€“3,000T)</p><span className="ind-showcase-divider" aria-hidden="true" /><Link className="ind-showcase-link" href="/quality"><span>Quality &amp; Testing</span><ArrowRightIcon /></Link></div></article>
@@ -133,3 +133,6 @@ export default function CustomInjectionMouldingPage() {
     </>
   );
 }
+
+
+

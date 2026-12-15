@@ -12,9 +12,9 @@ import {
   Roboto,
 } from "next/font/google";
 
-import StyledJsxRegistry from "@/components/prem/StyledJsxRegistry";
+import StyledJsxRegistry from "@/components/sections/StyledJsxRegistry";
 import ScrollTopButton from "@/components/common/ScrollTopButton";
-import IndustifySiteShell from "@/components/industify/SiteShell";
+import IndustifySiteShell from "@/components/shell/SiteShell";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -74,3 +74,4 @@ export default function PremLayout({
     </StyledJsxRegistry>
   );
 }
+

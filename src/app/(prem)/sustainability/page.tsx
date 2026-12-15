@@ -1,7 +1,7 @@
 import { Rubik, Open_Sans } from "next/font/google";
 import type { Metadata } from "next";
 
-import { SustainabilityView } from "@/components/sustainability/SustainabilityPage";
+import { SustainabilityView } from "@/components/features/SustainabilityPage";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 const rubik = Rubik({
@@ -50,3 +50,4 @@ export default function SustainabilityPage() {
     </div>
   );
 }
+

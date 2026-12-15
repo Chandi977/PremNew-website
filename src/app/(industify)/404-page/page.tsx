@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import Page404 from "@/components/errors/Page404";
+import Page404 from "@/components/features/Page404";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 export const metadata: Metadata = {
@@ -24,3 +24,4 @@ export default function Page404Route() {
     </>
   );
 }
+

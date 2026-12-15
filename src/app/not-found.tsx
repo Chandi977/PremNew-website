@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
-import Page404 from "@/components/errors/Page404";
-import IndustifySiteShell from "@/components/industify/SiteShell";
+import Page404 from "@/components/features/Page404";
+import IndustifySiteShell from "@/components/shell/SiteShell";
 
 export const metadata: Metadata = {
   title: "404 Page Not Found | Prem Industries",
@@ -16,3 +16,4 @@ export default function NotFound() {
     </IndustifySiteShell>
   );
 }
+

@@ -494,11 +494,11 @@ export default function Page() {
                       <div className="item">
                         <div className="img_holder">
                           <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='910' height='740'/%3E" alt="" />
-                          <div className="abs_img" data-bg-img="/home/hero-packaging.webp" style={{ backgroundImage: "url('/home/hero-packaging.webp')" }}><a href="/case-studies/sheet-metal-automotive-bracket-line"></a></div>
+                          <div className="abs_img" data-bg-img="/home/hero-packaging.webp" style={{ backgroundImage: "url('/home/hero-packaging.webp')" }}><a href="/products/packaging-solutions"></a></div>
                         </div>
                         <div className="title_holder">
                           <p>Explore Press Shop Services</p>
-                          <h3><a href="/case-studies/sheet-metal-automotive-bracket-line">Prem Industries provides world-class packaging solutions such as corrugated boxes, luxury boxes, flexible laminates, mono cartons, e-commerce packaging, and outer cartons. Our mission is to provide a company with tailor-made solutions as well as the flexibility to fill orders of all sizes and to consistently provide a superior product to our customers.</a></h3>
+                          <h3><a href="/products/packaging-solutions">Prem Industries provides world-class packaging solutions such as corrugated boxes, luxury boxes, flexible laminates, mono cartons, e-commerce packaging, and outer cartons. Our mission is to provide a company with tailor-made solutions as well as the flexibility to fill orders of all sizes and to consistently provide a superior product to our customers.</a></h3>
                         </div>
                       </div>
                     </div>
@@ -508,11 +508,11 @@ export default function Page() {
                       <div className="item">
                         <div className="img_holder">
                           <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='300'/%3E" alt="" />
-                          <div className="abs_img" data-bg-img="/sheetmetal/press-new.webp" style={{ backgroundImage: "url('/sheetmetal/press-new.webp')" }}><a href="/case-studies/injection-molding-appliance-housing"></a></div>
+                          <div className="abs_img" data-bg-img="/sheetmetal/press-new.webp" style={{ backgroundImage: "url('/sheetmetal/press-new.webp')" }}><a href="/sheet-metal-components"></a></div>
                         </div>
                         <div className="title_holder">
                           <p>Stamping and forming workflows for industrial buyers</p>
-                          <h3><a href="/case-studies/injection-molding-appliance-housing">Explore Request Manufacturing Consultation</a></h3>
+                          <h3><a href="/sheet-metal-components">Explore Request Manufacturing Consultation</a></h3>
                         </div>
                       </div>
                     </div>
@@ -520,11 +520,11 @@ export default function Page() {
                       <div className="item">
                         <div className="img_holder">
                           <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='300'/%3E" alt="" />
-                          <div className="abs_img" data-bg-img="/injectionmolding/injection.webp" style={{ backgroundImage: "url('/injectionmolding/injection.webp')" }}><a href="/case-studies/coil-processing-fast-turnaround"></a></div>
+                          <div className="abs_img" data-bg-img="/injectionmolding/injection.webp" style={{ backgroundImage: "url('/injectionmolding/injection.webp')" }}><a href="/injection-molding"></a></div>
                         </div>
                         <div className="title_holder">
                           <p>Start a direct discussion for your project</p>
-                          <h3><a href="/case-studies/coil-processing-fast-turnaround">Explore</a></h3>
+                          <h3><a href="/injection-molding">Explore</a></h3>
                         </div>
                       </div>
                     </div>
@@ -628,7 +628,7 @@ export default function Page() {
             <div className="fn_cs_button full">
               <div className="container max1500">
                 <div className="inner">
-                  <a href="/case-studies">01 Why enterprises choose Prem Industries India Limited</a>
+                  <a href="/about">01 Why enterprises choose Prem Industries India Limited</a>
                 </div>
               </div>
             </div>

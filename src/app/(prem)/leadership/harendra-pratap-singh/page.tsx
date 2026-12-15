@@ -1,21 +1,21 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Open_Sans, Rubik } from "next/font/google";
 import { ArrowLeft } from "lucide-react";
 
 import SeoPageScripts from "@/components/common/SeoPageScripts";
-import "@/components/leadership/leader-profile.css";
+import "@/styles/components/leader-profile.css";
 
 const rubik = Rubik({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-lp-display", display: "swap" });
 const openSans = Open_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-lp-sans", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Harendra Pratap Singh Ã¢â‚¬â€ VP - Technical & Projects | Prem Industries India Limited",
+  title: "Harendra Pratap Singh â€” VP - Technical & Projects | Prem Industries India Limited",
   description: "32 years of expertise in the flexible packaging industry, specializing in pouching technology, pouch manufacturing and production. Had the privilege of managing diverse, global engineering teams of 56 engineers across 14 countries, developing skills in scaling teams, overseeing complex projects, and managing smooth stakeholder communication.",
   alternates: { canonical: "/leadership/harendra-pratap-singh" },
   openGraph: {
-    title: "Harendra Pratap Singh Ã¢â‚¬â€ VP - Technical & Projects | Prem Industries India Limited",
+    title: "Harendra Pratap Singh â€” VP - Technical & Projects | Prem Industries India Limited",
     description: "32 years of expertise in the flexible packaging industry, specializing in pouching technology, pouch manufacturing and production. Had the privilege of managing diverse, global engineering teams of 56 engineers across 14 countries, developing skills in scaling teams, overseeing complex projects, and managing smooth stakeholder communication.",
     url: "/leadership/harendra-pratap-singh",
     type: "profile",
@@ -28,7 +28,7 @@ export default function LeaderBiographyPage() {
     <>
       <SeoPageScripts
         route="/leadership/harendra-pratap-singh"
-        title={"Harendra Pratap Singh Ã¢â‚¬â€ VP - Technical & Projects | Prem Industries India Limited"}
+        title={"Harendra Pratap Singh â€” VP - Technical & Projects | Prem Industries India Limited"}
         description={"32 years of expertise in the flexible packaging industry, specializing in pouching technology, pouch manufacturing and production. Had the privilege of managing diverse, global engineering teams of 56 engineers across 14 countries, developing skills in scaling teams, overseeing complex projects, and managing smooth stakeholder communication."}
         breadcrumbs={[
           { label: "Home", href: "/" },
@@ -58,9 +58,9 @@ export default function LeaderBiographyPage() {
             <div className="lp-intro-col">
               <h1 className="lp-name">Harendra Pratap Singh</h1>
               <p className="lp-role">VP - Technical &amp; Projects</p>
-              <div className="lp-meta-line"><span>Executive Leadership</span><span className="lp-meta-dot" aria-hidden="true">Ã‚Â·</span><span>32 years of expertise</span></div>
-            <p className="lp-lead">Harendra Pratap Singh serves as Vice President â€“ Technical &amp; Projects at Prem Industries India Limited, bringing 32 years of specialized expertise in the flexible packaging industry. He leads technical engineering, capital projects, and advanced pouching technology initiatives across the company&apos;s flexible packaging operations.</p>
-            <p>Throughout his international career, Harendra has managed diverse global engineering teams comprising 56 engineers across 14 countriesâ€”overseeing complex equipment installations, greenfield technical projects, and high-speed pouch manufacturing lines. His leadership bridges deep process engineering with clear cross-functional stakeholder alignment.</p>
+              <div className="lp-meta-line"><span>Executive Leadership</span><span className="lp-meta-dot" aria-hidden="true">Â·</span><span>32 years of expertise</span></div>
+            <p className="lp-lead">Harendra Pratap Singh serves as Vice President – Technical &amp; Projects at Prem Industries India Limited, bringing 32 years of specialized expertise in the flexible packaging industry. He leads technical engineering, capital projects, and advanced pouching technology initiatives across the company&apos;s flexible packaging operations.</p>
+            <p>Throughout his international career, Harendra has managed diverse global engineering teams comprising 56 engineers across 14 countries—overseeing complex equipment installations, greenfield technical projects, and high-speed pouch manufacturing lines. His leadership bridges deep process engineering with clear cross-functional stakeholder alignment.</p>
             <p>Holding an M.Tech in Electrical and Electronics Engineering (EEE), Harendra drives technical capability building, machinery modernization, and execution discipline across Prem Industries&apos; flexible packaging projects.</p>
               <div className="lp-credentials">
                 <h2 className="lp-credentials-title">Education</h2>

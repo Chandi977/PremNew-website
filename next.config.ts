@@ -8,6 +8,36 @@ const nextConfig: NextConfig = {
         destination: "/about/growth-and-investment",
         permanent: true,
       },
+      {
+        source: "/products/security-bags",
+        destination: "/products/flexible-laminates-pouches",
+        permanent: true,
+      },
+      {
+        source: "/products/child-resistant-pouches",
+        destination: "/products/flexible-laminates-pouches",
+        permanent: true,
+      },
+      {
+        source: "/products/peel-and-seal-bags",
+        destination: "/products/flexible-laminates-pouches",
+        permanent: true,
+      },
+      {
+        source: "/products/bubble-pouch",
+        destination: "/products/flexible-laminates-pouches",
+        permanent: true,
+      },
+      {
+        source: "/products/void-tapes",
+        destination: "/products/packpro-tapes",
+        permanent: true,
+      },
+      {
+        source: "/products/paper-cups-and-plates",
+        destination: "/products/packaging-solutions",
+        permanent: true,
+      },
     ];
   },
   images: {

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import MachineryPage from "@/components/machinery/MachineryPage";
+import MachineryPage from "@/components/sections/MachineryPage";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 export const metadata: Metadata = {
@@ -30,3 +30,4 @@ export default function MachineryPageRoute() {
     </>
   );
 }
+

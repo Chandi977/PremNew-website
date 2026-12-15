@@ -4,15 +4,15 @@ import { Rubik, Open_Sans } from "next/font/google";
 
 import type { Metadata } from "next";
 
-import { CLIENTS_DATA } from "@/components/clients/ClientDirectoryData";
+import { CLIENTS_DATA } from "@/components/features/ClientDirectoryData";
 import {
   ClientsHero,
   ClientsInteractiveShowcase,
   PartnershipHighlights,
-} from "@/components/clients";
+} from "@/components/features";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
-import "./clients.css";
+import "@/styles/components/clients.css";
 
 const rubik = Rubik({
   subsets: ["latin"],
@@ -123,3 +123,4 @@ export default function ClientsPage() {
     </article>
   );
 }
+

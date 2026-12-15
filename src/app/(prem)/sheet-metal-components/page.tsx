@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 
 import SectionReveal from "@/components/common/SectionReveal";
-import HeroTwo from "@/components/sheetmetal/hero";
-import AboutTwo from "@/components/sheetmetal/about";
-import FabricationProcess from "@/components/sheetmetal/fabrication";
-import Infrastructure from "@/components/sheetmetal/infrastructure";
-import CorporateVideo from "@/components/sheetmetal/corporate";
-import SustainabilitySection from "@/components/sheetmetal/sustainability";
+import HeroTwo from "@/components/features/hero";
+import AboutTwo from "@/components/features/about";
+import FabricationProcess from "@/components/features/fabrication";
+import Infrastructure from "@/components/features/infrastructure";
+import CorporateVideo from "@/components/features/corporate";
+import SustainabilitySection from "@/components/features/sustainability";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 export const metadata: Metadata = {
@@ -51,3 +51,4 @@ export default function SheetMetalPage() {
     </div>
   );
 }
+

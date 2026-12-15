@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Open_Sans, Rubik } from "next/font/google";
 
 import SeoPageScripts from "@/components/common/SeoPageScripts";
-import "@/components/pages/pdf-info-page.css";
+import "@/styles/components/pdf-info-page.css";
 
 const rubik = Rubik({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-pdf-display", display: "swap" });
 const openSans = Open_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-pdf-sans", display: "swap" });
@@ -84,3 +84,4 @@ export default function FutureRoadmapPage() {
     </>
   );
 }
+

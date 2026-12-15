@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import ContactPage from "@/components/contact/ContactPage";
+import ContactPage from "@/components/features/ContactPage";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 // Light-theme contact page overrides.
@@ -22,11 +22,13 @@ export const metadata: Metadata = {
     description:
       "Connect with Prem Industries India Limited for manufacturing enquiries and production planning across packaging, sheet metal, injection moulding and steel processing.",
     url: "/contact",
+    images: ["/contact/hero-desktop.webp"],
   },
   twitter: {
     title: "Prem Industries Contact Number | Manufacturing Enquiries",
     description:
       "Connect with Prem Industries India Limited for manufacturing enquiries and production planning.",
+    images: ["/contact/hero-desktop.webp"],
   },
 };
 
@@ -37,6 +39,7 @@ export default function Contact() {
         route="/contact"
         title="Prem Industries Contact Number | Manufacturing Enquiries"
         description="Connect with Prem Industries India Limited for manufacturing enquiries, RFQs, technical discussions and production planning."
+        image="/contact/hero-desktop.webp"
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Contact", href: "/contact" },
@@ -76,3 +79,4 @@ export default function Contact() {
     </>
   );
 }
+

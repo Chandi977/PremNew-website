@@ -1,21 +1,21 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Open_Sans, Rubik } from "next/font/google";
 import { ArrowLeft } from "lucide-react";
 
 import SeoPageScripts from "@/components/common/SeoPageScripts";
-import "@/components/leadership/leader-profile.css";
+import "@/styles/components/leader-profile.css";
 
 const rubik = Rubik({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-lp-display", display: "swap" });
 const openSans = Open_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-lp-sans", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Vishal Goel Ã¢â‚¬â€ Managing Director | Prem Industries India Limited",
+  title: "Vishal Goel â€” Managing Director | Prem Industries India Limited",
   description: "A strategic leader with 24 years of experience in supply chain management, business transformation, and enterprise value creation, driving sustainable growth, operational efficiency, and financial performance. Achieving $50M+ in export market value, while driving sustainable growth and global business expansion.",
   alternates: { canonical: "/leadership/vishal-goel" },
   openGraph: {
-    title: "Vishal Goel Ã¢â‚¬â€ Managing Director | Prem Industries India Limited",
+    title: "Vishal Goel â€” Managing Director | Prem Industries India Limited",
     description: "A strategic leader with 24 years of experience in supply chain management, business transformation, and enterprise value creation, driving sustainable growth, operational efficiency, and financial performance. Achieving $50M+ in export market value, while driving sustainable growth and global business expansion.",
     url: "/leadership/vishal-goel",
     type: "profile",
@@ -28,7 +28,7 @@ export default function LeaderBiographyPage() {
     <>
       <SeoPageScripts
         route="/leadership/vishal-goel"
-        title={"Vishal Goel Ã¢â‚¬â€ Managing Director | Prem Industries India Limited"}
+        title={"Vishal Goel â€” Managing Director | Prem Industries India Limited"}
         description={"A strategic leader with 24 years of experience in supply chain management, business transformation, and enterprise value creation, driving sustainable growth, operational efficiency, and financial performance. Achieving $50M+ in export market value, while driving sustainable growth and global business expansion."}
         breadcrumbs={[
           { label: "Home", href: "/" },
@@ -58,9 +58,9 @@ export default function LeaderBiographyPage() {
             <div className="lp-intro-col">
               <h1 className="lp-name">Vishal Goel</h1>
               <p className="lp-role">Managing Director</p>
-              <div className="lp-meta-line"><span>Board of Directors</span><span className="lp-meta-dot" aria-hidden="true">Ã‚Â·</span><span>24 years of experience</span></div>
+              <div className="lp-meta-line"><span>Board of Directors</span><span className="lp-meta-dot" aria-hidden="true">Â·</span><span>24 years of experience</span></div>
             <p className="lp-lead">Vishal Goel serves as Managing Director of Prem Industries India Limited, bringing 24 years of strategic leadership across supply chain management, business transformation, and enterprise value creation. Under his stewardship, the company has strengthened its multi-division manufacturing footprint across packaging, injection moulding, sheet metal, and steel processing.</p>
-            <p>Throughout his career, he has focused on aligning operational efficiency with disciplined financial performanceâ€”scaling manufacturing infrastructure while maintaining rigorous delivery and quality standards for leading Indian and multinational enterprise clients. His strategic direction has been instrumental in achieving over $50M in export market value and expanding Prem Industries&apos; global commercial reach.</p>
+            <p>Throughout his career, he has focused on aligning operational efficiency with disciplined financial performance—scaling manufacturing infrastructure while maintaining rigorous delivery and quality standards for leading Indian and multinational enterprise clients. His strategic direction has been instrumental in achieving over $50M in export market value and expanding Prem Industries&apos; global commercial reach.</p>
             <p>Combining engineering fundamentals with financial acumen, Vishal holds a B.Tech in Mechanical Engineering (M.E) and an MBA in Finance. He continues to guide the company&apos;s long-term capital investments, sustainability initiatives, and international growth roadmap.</p>
               <div className="lp-credentials">
                 <h2 className="lp-credentials-title">Education</h2>

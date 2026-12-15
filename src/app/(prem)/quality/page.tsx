@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import QualityPage from "@/components/quality/QualityPage";
+import QualityPage from "@/components/features/QualityPage";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 export const metadata: Metadata = {
@@ -31,3 +31,4 @@ export default function QualityPageRoute() {
     </>
   );
 }
+

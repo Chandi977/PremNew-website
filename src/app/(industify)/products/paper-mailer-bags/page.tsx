@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 
-import { AboutSectionReveal } from "@/components/about/AboutFirstFold";
+import { AboutSectionReveal } from "@/components/sections/AboutFirstFold";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
-import { ArrowRightIcon, FormatIcon } from "@/components/products/ProductGuideIcons";
-import { ProductMotionObserver } from "@/components/products/ProductMotionObserver";
-import "@/components/products/product-detail.css";
-import "@/components/products/product-guide.css";
+import { ArrowRightIcon, FormatIcon } from "@/components/features/ProductGuideIcons";
+import { ProductMotionObserver } from "@/components/features/ProductMotionObserver";
+import "@/styles/components/product-detail.css";
+import "@/styles/components/product-guide.css";
 
 export const metadata: Metadata = {
   title: "Paper Mailer Bags | Prem Industries",
@@ -408,3 +408,6 @@ export default function PaperMailerBagsPage() {
     </>
   );
 }
+
+
+

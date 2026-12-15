@@ -7,8 +7,8 @@ import { Open_Sans, Rubik } from "next/font/google";
 import {
   AboutSectionReveal,
   FirstFoldHero,
-} from "@/components/about/AboutFirstFold";
-import { AboutLegacyBehavior } from "@/components/about/AboutSections";
+} from "@/components/sections/AboutFirstFold";
+import { AboutLegacyBehavior } from "@/components/sections/AboutSections";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 const rubik = Rubik({
@@ -452,7 +452,7 @@ export default function AboutPage() {
                   and quality testing machines/equipment with experts operating
                   them.
                 </p>
-                <a href="/case-studies">Focused On Execution</a>
+                <a href="/contact">Focused On Execution</a>
               </div>
             </div>
             <div className="right_part">
@@ -473,11 +473,11 @@ export default function AboutPage() {
                               "url('/about/OEM&IndustrialPartnerships.webp')",
                           }}
                         ></div>
-                        <a href="/case-studies/sheet-metal-automotive-bracket-line"></a>
+                        <a href="/contact"></a>
                       </div>
                       <div className="title_holder">
                         <h3>
-                          <a href="/case-studies/sheet-metal-automotive-bracket-line">
+                          <a href="/contact">
                             OEM &amp; Industrial Partnerships
                           </a>
                         </h3>
@@ -487,7 +487,7 @@ export default function AboutPage() {
                           on-time delivery, and consistent engineering support.
                         </span>
                         <p>
-                          <a href="/case-studies/sheet-metal-automotive-bracket-line">
+                          <a href="/contact">
                             <span className="text">Get In Touch</span>
                             <span className="arrow">
                               <img
@@ -516,11 +516,11 @@ export default function AboutPage() {
                               "url('/about/InjectionMouldingProductionWorkflow.webp')",
                           }}
                         ></div>
-                        <a href="/case-studies/injection-molding-appliance-housing"></a>
+                        <a href="/injection-molding"></a>
                       </div>
                       <div className="title_holder">
                         <h3>
-                          <a href="/case-studies/injection-molding-appliance-housing">
+                          <a href="/injection-molding">
                             Precision Injection Moulding
                           </a>
                         </h3>
@@ -530,8 +530,8 @@ export default function AboutPage() {
                           tool-room support.
                         </span>
                         <p>
-                          <a href="/case-studies/injection-molding-appliance-housing">
-                            <span className="text">View Case Study</span>
+                          <a href="/injection-molding">
+                            <span className="text">Explore Capability</span>
                             <span className="arrow">
                               <img
                                 className="fn__svg"
@@ -556,11 +556,11 @@ export default function AboutPage() {
                           data-bg-img="/about/about.webp"
                           style={{ backgroundImage: "url('/about/about.webp')" }}
                         ></div>
-                        <a href="/case-studies/coil-processing-fast-turnaround"></a>
+                        <a href="/about/our-journey"></a>
                       </div>
                       <div className="title_holder">
                         <h3>
-                          <a href="/case-studies/coil-processing-fast-turnaround">
+                          <a href="/about/our-journey">
                             Established in 1977
                           </a>
                         </h3>
@@ -570,8 +570,8 @@ export default function AboutPage() {
                           brands.
                         </span>
                         <p>
-                          <a href="/case-studies/coil-processing-fast-turnaround">
-                            <span className="text">View Case Study</span>
+                          <a href="/about/our-journey">
+                            <span className="text">Our Journey</span>
                             <span className="arrow">
                               <img
                                 className="fn__svg"
@@ -649,3 +649,4 @@ export default function AboutPage() {
     </div>
   );
 }
+

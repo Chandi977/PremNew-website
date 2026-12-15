@@ -14,10 +14,10 @@ import { Rubik, Open_Sans } from "next/font/google";
 import {
   AboutSectionReveal,
   FirstFoldHero,
-} from "@/components/about/AboutFirstFold";
-import { motionTokens } from "@/components/motion/motion-tokens";
+} from "@/components/sections/AboutFirstFold";
+import { motionTokens } from "@/lib/motion/motion-tokens";
 
-import "./growth-and-investment.css";
+import "@/styles/components/growth-and-investment.css";
 
 const rubik = Rubik({
   subsets: ["latin"],
@@ -615,3 +615,4 @@ export default function GrowthAndInvestmentPage() {
     </article>
   );
 }
+

@@ -1,4 +1,4 @@
-import IndustifySiteShell from "@/components/industify/SiteShell";
+import IndustifySiteShell from "@/components/shell/SiteShell";
 
 export default function IndustifyLayout({
   children,

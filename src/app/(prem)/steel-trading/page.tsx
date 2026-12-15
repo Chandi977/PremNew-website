@@ -3,9 +3,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { Open_Sans, Rubik } from "next/font/google";
 
-import { AboutSectionReveal } from "@/components/about/AboutFirstFold";
+import { AboutSectionReveal } from "@/components/sections/AboutFirstFold";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
-import "@/components/products/business-detail.css";
+import "@/styles/components/business-detail.css";
 
 const rubik = Rubik({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-bd-display", display: "swap" });
 const openSans = Open_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-bd-sans", display: "swap" });
@@ -132,3 +132,5 @@ export default function SteelTradingPage() {
     </>
   );
 }
+
+

@@ -1,12 +1,12 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Open_Sans, Rubik } from "next/font/google";
 
-import { FirstFoldHero } from "@/components/about/AboutFirstFold";
-import BlogArticleObserver from "@/components/blogs/BlogArticleObserver";
+import { FirstFoldHero } from "@/components/sections/AboutFirstFold";
+import BlogArticleObserver from "@/components/features/BlogArticleObserver";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
-import "@/components/blogs/blog-article.css";
+import "@/styles/components/blog-article.css";
 
 const rubik = Rubik({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-ba-display", display: "swap" });
 const openSans = Open_Sans({ subsets: ["latin"], weight: ["400", "600", "700"], variable: "--font-ba-sans", display: "swap" });
@@ -51,7 +51,7 @@ export default function BlogArticlePage() {
               </div>
               <h1 id="article-title">Why Choosing the Right Food Packaging Manufacturer Matters</h1>
               <p className="ba-hero-lede">Explore the role of packaging in protecting freshness, safety and product presentation.</p>
-              <a href="#article-body" className="ba-scroll"><i aria-hidden="true">Ã¢â€ â€œ</i><span>Read article</span></a>
+              <a href="#article-body" className="ba-scroll"><i aria-hidden="true">â†“</i><span>Read article</span></a>
             </div>
             <nav className="ba-breadcrumb" aria-label="Breadcrumb">
               <div className="ba-shell">
@@ -106,7 +106,7 @@ export default function BlogArticlePage() {
                   </div>
 
                   <div className="ba-article-end">
-                    <Link href="/blogs" className="ba-back">Ã¢â€ Â Back to Media Centre</Link>
+                    <Link href="/blogs" className="ba-back">â† Back to Media Centre</Link>
                     <Link href="/products/offset-printed-cartons-folding-cartons" className="ba-outline">Explore Folding Cartons</Link>
                   </div>
                 </div>
@@ -132,7 +132,7 @@ export default function BlogArticlePage() {
           <div className="ba-shell">
             <div className="ba-related-head">
               <h2 id="ba-related-heading">Related articles</h2>
-              <Link href="/blogs" className="ba-back">View all articles Ã¢â€ â€™</Link>
+              <Link href="/blogs" className="ba-back">View all articles â†’</Link>
             </div>
             <div className="ba-related-grid">
               <article className="ba-related-item">
@@ -151,7 +151,7 @@ export default function BlogArticlePage() {
                 </div>
                 <h3><Link href="/blogs/retort-packaging">Why Retort Packaging is Gaining Popularity Across Industries</Link></h3>
                 <p>A closer look at packaging formats designed around convenience and shelf life.</p>
-                <Link href="/blogs/retort-packaging" className="ba-related-cta">Read article Ã¢â€ â€™</Link>
+                <Link href="/blogs/retort-packaging" className="ba-related-cta">Read article â†’</Link>
               </article>
               <article className="ba-related-item">
                 <Link href="/blogs/aahar-hospitality-showcase" className="ba-related-thumb">
@@ -169,7 +169,7 @@ export default function BlogArticlePage() {
                 </div>
                 <h3><Link href="/blogs/aahar-hospitality-showcase">Food-Grade Paper Cups, Plates &amp; Sustainable Serving Formats</Link></h3>
                 <p>Hygienic food-contact paperboard packaging built for quick-service and hospitality.</p>
-                <Link href="/blogs/aahar-hospitality-showcase" className="ba-related-cta">Read article Ã¢â€ â€™</Link>
+                <Link href="/blogs/aahar-hospitality-showcase" className="ba-related-cta">Read article â†’</Link>
               </article>
               <article className="ba-related-item">
                 <Link href="/blogs/child-resistant-pouches" className="ba-related-thumb">
@@ -187,7 +187,7 @@ export default function BlogArticlePage() {
                 </div>
                 <h3><Link href="/blogs/child-resistant-pouches">Why Child-Resistant Pouches Are a Must for Modern Packaging</Link></h3>
                 <p>Safety-conscious pouch designs for household and consumer products.</p>
-                <Link href="/blogs/child-resistant-pouches" className="ba-related-cta">Read article Ã¢â€ â€™</Link>
+                <Link href="/blogs/child-resistant-pouches" className="ba-related-cta">Read article â†’</Link>
               </article>
             </div>
           </div>
@@ -196,4 +196,7 @@ export default function BlogArticlePage() {
     </>
   );
 }
+
+
+
 

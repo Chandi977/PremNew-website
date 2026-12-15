@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import RedesignedResearchDevelopmentPage from "@/components/research-development/ResearchDevelopmentPage";
+import RedesignedResearchDevelopmentPage from "@/components/features/ResearchDevelopmentPage";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 export const metadata: Metadata = {
@@ -39,3 +39,4 @@ export default function ResearchAndDevelopmentPage() {
     </>
   );
 }
+

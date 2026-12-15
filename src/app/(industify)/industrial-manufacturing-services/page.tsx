@@ -260,7 +260,7 @@ export default function Page() {
                     <div className="left_part_in">
                       <h3>Discuss Industrial Requirement View Industrial Solutions WhatsApp</h3>
                       <p>Currently, there are about 800+ employees in Prem Industries. We have four specialised manufacturing units covering 4,75,000 square feet. These units incorporate the finest technologies from around the world. Our 6 warehousing locations for raw materials and finished goods cover 1,00,000 square feet in North India.</p>
-                      <a href="/case-studies">Quick navigation</a>
+                      <a href="/infrastructure">Quick navigation</a>
                     </div>
                   </div>
                 </div>
@@ -271,19 +271,19 @@ export default function Page() {
                         <div className="item">
                           <div className="img_holder">
                             <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='375'/%3E" alt="" />
-                            <div className="abs_img" data-bg-img="/home/hero-packaging.webp" style={{ backgroundImage: "url('/home/hero-packaging.webp')" }}><a href="/case-studies/sheet-metal-automotive-bracket-line"></a></div>
+                            <div className="abs_img" data-bg-img="/home/hero-packaging.webp" style={{ backgroundImage: "url('/home/hero-packaging.webp')" }}><a href="/products/packaging-solutions"></a></div>
                           </div>
                           <div className="title_holder">
-                            <h3><a href="/case-studies/sheet-metal-automotive-bracket-line">Our manufacturing services are designed to support recurring orders, changing schedules, and continuous supply expectations.</a></h3>
+                            <h3><a href="/products/packaging-solutions">Our manufacturing services are designed to support recurring orders, changing schedules, and continuous supply expectations.</a></h3>
                             <p>
-                              <a href="/case-studies/sheet-metal-automotive-bracket-line">
+                              <a href="/products/packaging-solutions">
                                 <span className="text">Related Pages</span>
                                 <span className="arrow">
                                   <img className="fn__svg" src="/svg/arrow-r.svg" alt="svg" />
                                 </span>
                               </a>
                             </p>
-                            <a href="/case-studies/sheet-metal-automotive-bracket-line"></a>
+                            <a href="/products/packaging-solutions"></a>
                           </div>
                         </div>
                       </li>
@@ -291,19 +291,19 @@ export default function Page() {
                         <div className="item">
                           <div className="img_holder">
                             <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='375'/%3E" alt="" />
-                            <div className="abs_img" data-bg-img="/sheetmetal/press-new.webp" style={{ backgroundImage: "url('/sheetmetal/press-new.webp')" }}><a href="/case-studies/injection-molding-appliance-housing"></a></div>
+                            <div className="abs_img" data-bg-img="/sheetmetal/press-new.webp" style={{ backgroundImage: "url('/sheetmetal/press-new.webp')" }}><a href="/sheet-metal-components"></a></div>
                           </div>
                           <div className="title_holder">
-                            <h3><a href="/case-studies/injection-molding-appliance-housing">Prem Industries provides world-class packaging solutions such as corrugated boxes, luxury boxes, flexible laminates, mono cartons, e-commerce packaging, and outer cartons. Our mission is to provide a company with tailor-made solutions as well as the flexibility to fill orders of all sizes and to consistently provide a superior product to our customers.</a></h3>
+                            <h3><a href="/sheet-metal-components">Prem Industries provides world-class packaging solutions such as corrugated boxes, luxury boxes, flexible laminates, mono cartons, e-commerce packaging, and outer cartons. Our mission is to provide a company with tailor-made solutions as well as the flexibility to fill orders of all sizes and to consistently provide a superior product to our customers.</a></h3>
                             <p>
-                              <a href="/case-studies/injection-molding-appliance-housing">
+                              <a href="/sheet-metal-components">
                                 <span className="text">We have created an efficient ecosystem to stay compliant and deliver packaging solutions consistently to achieve customer satisfaction. We have cutting-edge equipment that complies with international standards and an internal setup for everything needed to make a range of packaging. We have labs and quality testing machines/equipment with experts operating them.</span>
                                 <span className="arrow">
                                   <img className="fn__svg" src="/svg/arrow-r.svg" alt="svg" />
                                 </span>
                               </a>
                             </p>
-                            <a href="/case-studies/injection-molding-appliance-housing"></a>
+                            <a href="/sheet-metal-components"></a>
                           </div>
                         </div>
                       </li>
@@ -311,19 +311,19 @@ export default function Page() {
                         <div className="item">
                           <div className="img_holder">
                             <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='375'/%3E" alt="" />
-                            <div className="abs_img" data-bg-img="/injectionmolding/injection.webp" style={{ backgroundImage: "url('/injectionmolding/injection.webp')" }}><a href="/case-studies/coil-processing-fast-turnaround"></a></div>
+                            <div className="abs_img" data-bg-img="/injectionmolding/injection.webp" style={{ backgroundImage: "url('/injectionmolding/injection.webp')" }}><a href="/injection-molding"></a></div>
                           </div>
                           <div className="title_holder">
-                            <h3><a href="/case-studies/coil-processing-fast-turnaround">Prem Industries provides world-class packaging solutions such as corrugated boxes, luxury boxes, flexible laminates, mono cartons, e-commerce packaging, and outer cartons. Our mission is to provide a company with tailor-made solutions as well as the flexibility to fill orders of all sizes and to consistently provide a superior product to our customers.</a></h3>
+                            <h3><a href="/injection-molding">Prem Industries provides world-class packaging solutions such as corrugated boxes, luxury boxes, flexible laminates, mono cartons, e-commerce packaging, and outer cartons. Our mission is to provide a company with tailor-made solutions as well as the flexibility to fill orders of all sizes and to consistently provide a superior product to our customers.</a></h3>
                             <p>
-                              <a href="/case-studies/coil-processing-fast-turnaround">
+                              <a href="/injection-molding">
                                 <span className="text">We have created an efficient ecosystem to stay compliant and deliver packaging solutions consistently to achieve customer satisfaction. We have cutting-edge equipment that complies with international standards and an internal setup for everything needed to make a range of packaging. We have labs and quality testing machines/equipment with experts operating them.</span>
                                 <span className="arrow">
                                   <img className="fn__svg" src="/svg/arrow-r.svg" alt="svg" />
                                 </span>
                               </a>
                             </p>
-                            <a href="/case-studies/coil-processing-fast-turnaround"></a>
+                            <a href="/injection-molding"></a>
                           </div>
                         </div>
                       </li>

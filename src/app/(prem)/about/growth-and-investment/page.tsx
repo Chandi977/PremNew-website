@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import InfoPage from "./info-page-client";
-import "./growth-and-investment.css";
+import "@/styles/components/growth-and-investment.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://premindustries.in"),

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import AwardsPage from "@/components/awards/AwardsPage";
+import AwardsPage from "@/components/features/AwardsPage";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 const title = "Awards & Certifications | Prem Industries India Limited";
@@ -40,3 +40,4 @@ export default function AwardsRoutePage() {
     </>
   );
 }
+

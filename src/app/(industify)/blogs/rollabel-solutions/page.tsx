@@ -3,10 +3,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { Open_Sans, Rubik } from "next/font/google";
 
-import { FirstFoldHero } from "@/components/about/AboutFirstFold";
-import BlogArticleObserver from "@/components/blogs/BlogArticleObserver";
+import { FirstFoldHero } from "@/components/sections/AboutFirstFold";
+import BlogArticleObserver from "@/components/features/BlogArticleObserver";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
-import "@/components/blogs/blog-article.css";
+import "@/styles/components/blog-article.css";
 
 const rubik = Rubik({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-ba-display", display: "swap" });
 const openSans = Open_Sans({ subsets: ["latin"], weight: ["400", "600", "700"], variable: "--font-ba-sans", display: "swap" });
@@ -51,7 +51,7 @@ export default function BlogArticlePage() {
               </div>
               <h1 id="article-title">Choosing the Right Label: Exploring Our Rollabel™ Label Solutions</h1>
               <p className="ba-hero-lede">Explore label solutions for product identification and brand communication.</p>
-              <a href="#article-body" className="ba-scroll"><i aria-hidden="true">â†“</i><span>Read article</span></a>
+              <a href="#article-body" className="ba-scroll"><i aria-hidden="true">“</i><span>Read article</span></a>
             </div>
             <nav className="ba-breadcrumb" aria-label="Breadcrumb">
               <div className="ba-shell">
@@ -99,7 +99,7 @@ export default function BlogArticlePage() {
                   </div>
 
                   <div className="ba-article-end">
-                    <Link href="/blogs" className="ba-back">â† Back to Media Centre</Link>
+                    <Link href="/blogs" className="ba-back"> Back to Media Centre</Link>
                     <Link href="/products/rollabel-labels" className="ba-outline">Explore Rollabel™ Labels</Link>
                   </div>
                 </div>
@@ -124,7 +124,7 @@ export default function BlogArticlePage() {
           <div className="ba-shell">
             <div className="ba-related-head">
               <h2 id="ba-related-heading">Related articles</h2>
-              <Link href="/blogs" className="ba-back">View all articles â†’</Link>
+              <Link href="/blogs" className="ba-back">View all articles </Link>
             </div>
             <div className="ba-related-grid">
               <article className="ba-related-item">
@@ -143,7 +143,7 @@ export default function BlogArticlePage() {
                 </div>
                 <h3><Link href="/blogs/rigid-boxes-luxury">Why Rigid Boxes are Excellent for Luxury Packaging?</Link></h3>
                 <p>The role of structural design and presentation in the premium packaging experience.</p>
-                <Link href="/blogs/rigid-boxes-luxury" className="ba-related-cta">Read article â†’</Link>
+                <Link href="/blogs/rigid-boxes-luxury" className="ba-related-cta">Read article </Link>
               </article>
               <article className="ba-related-item">
                 <Link href="/blogs/void-tape-tampering" className="ba-related-thumb">
@@ -161,7 +161,7 @@ export default function BlogArticlePage() {
                 </div>
                 <h3><Link href="/blogs/void-tape-tampering">Seal the Deal: How Void Tape Prevents Product Tampering</Link></h3>
                 <p>A look at tamper-evident packaging in logistics and distribution.</p>
-                <Link href="/blogs/void-tape-tampering" className="ba-related-cta">Read article â†’</Link>
+                <Link href="/blogs/void-tape-tampering" className="ba-related-cta">Read article </Link>
               </article>
               <article className="ba-related-item">
                 <Link href="/blogs/child-resistant-pouches" className="ba-related-thumb">
@@ -179,7 +179,7 @@ export default function BlogArticlePage() {
                 </div>
                 <h3><Link href="/blogs/child-resistant-pouches">Why Child-Resistant Pouches Are a Must for Modern Packaging</Link></h3>
                 <p>Safety-conscious pouch designs for household and consumer products.</p>
-                <Link href="/blogs/child-resistant-pouches" className="ba-related-cta">Read article â†’</Link>
+                <Link href="/blogs/child-resistant-pouches" className="ba-related-cta">Read article </Link>
               </article>
             </div>
           </div>
@@ -188,3 +188,6 @@ export default function BlogArticlePage() {
     </>
   );
 }
+
+
+

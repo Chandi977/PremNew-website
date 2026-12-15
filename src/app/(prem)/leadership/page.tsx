@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import LeadershipPage from "@/components/leadership/LeadershipPage";
+import LeadershipPage from "@/components/features/LeadershipPage";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 const title = "Leadership | Prem Industries India Limited";
@@ -40,3 +40,4 @@ export default function LeadershipRoutePage() {
     </>
   );
 }
+

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import BlogsPage from "@/components/blogs/BlogsPage";
+import BlogsPage from "@/components/features/BlogsPage";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 export const metadata: Metadata = {
@@ -32,3 +32,4 @@ export default function Page() {
     </>
   );
 }
+

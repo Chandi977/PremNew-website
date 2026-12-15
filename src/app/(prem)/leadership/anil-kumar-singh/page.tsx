@@ -5,7 +5,7 @@ import { Open_Sans, Rubik } from "next/font/google";
 import { ArrowLeft } from "lucide-react";
 
 import SeoPageScripts from "@/components/common/SeoPageScripts";
-import "@/components/leadership/leader-profile.css";
+import "@/styles/components/leader-profile.css";
 
 const rubik = Rubik({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-lp-display", display: "swap" });
 const openSans = Open_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-lp-sans", display: "swap" });

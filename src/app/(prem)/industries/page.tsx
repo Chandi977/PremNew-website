@@ -9,7 +9,7 @@ import { buildPageMetadata } from "@/components/common/seo";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 import "@/styles/prem-unified.css";
-import "./industries.css";
+import "@/styles/components/industries.css";
 
 const rubik = Rubik({
   subsets: ["latin"],

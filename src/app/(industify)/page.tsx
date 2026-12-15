@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
-import { AboutSection, DivisionCardsSection } from "@/components/home/HomeSections";
-import { DeliveryModelSection } from "@/components/home/DeliveryModelSection";
-import { WhatsNewSection } from "@/components/home/WhatsNewSection";
+import { AboutSection, DivisionCardsSection } from "@/components/sections/HomeSections";
+import { DeliveryModelSection } from "@/components/sections/DeliveryModelSection";
+import { WhatsNewSection } from "@/components/sections/WhatsNewSection";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 import "@/components/common/faq-section.css";
 
@@ -98,7 +98,7 @@ export default function Home() {
               <div className="swiper-wrapper">
                 <div className="swiper-slide">
                   <div className="item">
-                    <div className="img_holder has-slider-video"><video className="slider-media" autoPlay muted loop playsInline preload="metadata" aria-hidden="true"><source src="/home/PremHero.mp4" type="video/mp4" /></video></div>
+                    <div className="img_holder has-slider-video"><video className="slider-media" autoPlay muted loop playsInline preload="metadata" aria-hidden="true"><source src="/home/All Units Mobile.webm" type="video/webm" media="(max-width: 768px)" /><source src="/home/All Units Website Video.webm" type="video/webm" /></video></div>
                     <div className="title_holder">
                       <div className="inner">
                         <div className="in">
@@ -118,7 +118,7 @@ export default function Home() {
 
                 <div className="swiper-slide">
                   <div className="item">
-                    <div className="img_holder has-slider-video"><video className="slider-media" muted loop playsInline preload="none" aria-hidden="true"><source src="/home/Ecom.webm" type="video/webm" /></video></div>
+                    <div className="img_holder has-slider-video"><video className="slider-media" muted loop playsInline preload="none" aria-hidden="true"><source src="/home/Packaging.webm" type="video/webm" /></video></div>
                     <div className="title_holder">
                       <div className="inner">
                         <div className="in">
@@ -138,7 +138,7 @@ export default function Home() {
 
                 <div className="swiper-slide">
                   <div className="item">
-                    <div className="img_holder has-slider-video"><video className="slider-media" muted loop playsInline preload="none" aria-hidden="true"><source src="/sheetmetal/Comp%201_1.mp4" type="video/mp4" /></video></div>
+                    <div className="img_holder has-slider-video"><video className="slider-media" muted loop playsInline preload="none" aria-hidden="true"><source src="/home/Sheet Metal.webm" type="video/webm" /></video></div>
                     <div className="title_holder">
                       <div className="inner">
                         <div className="in">
@@ -158,7 +158,7 @@ export default function Home() {
 
                 <div className="swiper-slide">
                   <div className="item">
-                    <div className="img_holder has-slider-video"><video className="slider-media" muted loop playsInline preload="none" aria-hidden="true"><source src="/injectionmolding/hero.webm" type="video/webm" /></video></div>
+                    <div className="img_holder has-slider-video"><video className="slider-media" muted loop playsInline preload="none" aria-hidden="true"><source src="/home/Injection Moulding.webm" type="video/webm" /></video></div>
                     <div className="title_holder">
                       <div className="inner">
                         <div className="in">
@@ -232,7 +232,7 @@ export default function Home() {
                   <div className="fn_cs_sticky_section">
                    <h3>Customer-Focused Product Execution</h3>
                    <p>Manufacturing Partner for OEMs in India — event participation, industry coverage, and milestones — backed by official references.</p>
-                   <a href="/case-studies">NEXT STEP</a>
+                   <a href="/contact">NEXT STEP</a>
                   </div>
                 </div>
                 <div className="right_part">
@@ -243,14 +243,14 @@ export default function Home() {
                        <div className="img_holder">
                         <img src="/sheetmetal/press-new.webp" alt="Sheet Metal Components" width={560} height={375} loading="lazy" />
                         <div className="abs_img" data-bg-img="/sheetmetal/press-new.webp" style={{ backgroundImage: "url('/sheetmetal/press-new.webp')" }}></div>
-                        <a href="/case-studies/sheet-metal-automotive-bracket-line" aria-label="View Sheet Metal Components Case Study"></a>
+                        <a href="/sheet-metal-components" aria-label="Explore Sheet Metal Components"></a>
                        </div>
                        <div className="title_holder">
-                        <h3><a href="/case-studies/sheet-metal-automotive-bracket-line">Sheet Metal Components</a></h3>
+                        <h3><a href="/sheet-metal-components">Sheet Metal Components</a></h3>
                         <span className="desc">Dadri unit: 25 running presses from 40 to 650 tons, plus an in-house tool room.</span>
                         <p>
-                           <a href="/case-studies/sheet-metal-automotive-bracket-line">
-                            <span className="text">View Case Study</span>
+                           <a href="/sheet-metal-components">
+                            <span className="text">Explore Capability</span>
                             <span className="arrow">
                              <img className="fn__svg" src="/svg/arrow-r.svg" alt="" width={16} height={16} loading="lazy" />
                             </span>
@@ -264,14 +264,14 @@ export default function Home() {
                        <div className="img_holder">
                         <img src="/injectionmolding/injection.webp" alt="Injection Moulding" width={560} height={375} loading="lazy" />
                         <div className="abs_img" data-bg-img="/injectionmolding/injection.webp" style={{ backgroundImage: "url('/injectionmolding/injection.webp')" }}></div>
-                        <a href="/case-studies/injection-molding-appliance-housing" aria-label="View Injection Moulding Case Study"></a>
+                        <a href="/injection-molding" aria-label="Explore Injection Moulding"></a>
                        </div>
                        <div className="title_holder">
-                        <h3><a href="/case-studies/injection-molding-appliance-housing">Injection Moulding</a></h3>
+                        <h3><a href="/injection-molding">Injection Moulding</a></h3>
                         <span className="desc">Fully equipped in-house tool room for preventive and immediate mould/tool maintenance.</span>
                         <p>
-                           <a href="/case-studies/injection-molding-appliance-housing">
-                            <span className="text">View Case Study</span>
+                           <a href="/injection-molding">
+                            <span className="text">Explore Capability</span>
                             <span className="arrow">
                              <img className="fn__svg" src="/svg/arrow-r.svg" alt="" width={16} height={16} loading="lazy" />
                             </span>
@@ -285,14 +285,14 @@ export default function Home() {
                        <div className="img_holder">
                         <img src="/sheetmetal/slitting-1.webp" alt="Coil Processing" width={560} height={375} loading="lazy" />
                         <div className="abs_img" data-bg-img="/sheetmetal/slitting-1.webp" style={{ backgroundImage: "url('/sheetmetal/slitting-1.webp')" }}></div>
-                        <a href="/case-studies/coil-processing-fast-turnaround" aria-label="View Coil Processing Case Study"></a>
+                        <a href="/machinery" aria-label="Explore Coil Processing Machinery"></a>
                        </div>
                        <div className="title_holder">
-                        <h3><a href="/case-studies/coil-processing-fast-turnaround">Coil Processing</a></h3>
+                        <h3><a href="/machinery">Coil Processing</a></h3>
                         <span className="desc">1 coil slitting line, 3 cut-to-length machines and 1 shearing machine.</span>
                         <p>
-                           <a href="/case-studies/coil-processing-fast-turnaround">
-                            <span className="text">View Case Study</span>
+                           <a href="/machinery">
+                            <span className="text">Explore Capability</span>
                             <span className="arrow">
                              <img className="fn__svg" src="/svg/arrow-r.svg" alt="" width={16} height={16} loading="lazy" />
                             </span>

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import ProductsPage from "@/components/products/ProductsPage";
+import ProductsPage from "@/components/features/ProductsPage";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 export function generateMetadata(): Metadata {
@@ -51,3 +51,4 @@ export default function ProductsPageRoute() {
     </>
   );
 }
+

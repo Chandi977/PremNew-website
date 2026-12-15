@@ -3,10 +3,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { Open_Sans, Rubik } from "next/font/google";
 
-import { FirstFoldHero } from "@/components/about/AboutFirstFold";
-import BlogArticleObserver from "@/components/blogs/BlogArticleObserver";
+import { FirstFoldHero } from "@/components/sections/AboutFirstFold";
+import BlogArticleObserver from "@/components/features/BlogArticleObserver";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
-import "@/components/blogs/blog-article.css";
+import "@/styles/components/blog-article.css";
 
 const rubik = Rubik({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-ba-display", display: "swap" });
 const openSans = Open_Sans({ subsets: ["latin"], weight: ["400", "600", "700"], variable: "--font-ba-sans", display: "swap" });
@@ -51,7 +51,7 @@ export default function BlogArticlePage() {
               </div>
               <h1 id="article-title">Why 2 Ply Corrugated Mailer Bags Might Be Your Smartest Packaging Move Yet</h1>
               <p className="ba-hero-lede">Explore corrugated mailers as a practical packaging option for shipping.</p>
-              <a href="#article-body" className="ba-scroll"><i aria-hidden="true">â†“</i><span>Read article</span></a>
+              <a href="#article-body" className="ba-scroll"><i aria-hidden="true">“</i><span>Read article</span></a>
             </div>
             <nav className="ba-breadcrumb" aria-label="Breadcrumb">
               <div className="ba-shell">
@@ -98,7 +98,7 @@ export default function BlogArticlePage() {
                   </div>
 
                   <div className="ba-article-end">
-                    <Link href="/blogs" className="ba-back">â† Back to Media Centre</Link>
+                    <Link href="/blogs" className="ba-back"> Back to Media Centre</Link>
                     <Link href="/products/2-ply-corrugated-mailer-bags" className="ba-outline">Explore 2-Ply Corrugated Mailers</Link>
                   </div>
                 </div>
@@ -123,7 +123,7 @@ export default function BlogArticlePage() {
           <div className="ba-shell">
             <div className="ba-related-head">
               <h2 id="ba-related-heading">Related articles</h2>
-              <Link href="/blogs" className="ba-back">View all articles â†’</Link>
+              <Link href="/blogs" className="ba-back">View all articles </Link>
             </div>
             <div className="ba-related-grid">
               <article className="ba-related-item">
@@ -142,7 +142,7 @@ export default function BlogArticlePage() {
                 </div>
                 <h3><Link href="/blogs/corrugated-structural-protection">Vertical Integration in Corrugated Box Manufacturing</Link></h3>
                 <p>How automated board lines and rotary converting ensure consistent transit strength.</p>
-                <Link href="/blogs/corrugated-structural-protection" className="ba-related-cta">Read article â†’</Link>
+                <Link href="/blogs/corrugated-structural-protection" className="ba-related-cta">Read article </Link>
               </article>
               <article className="ba-related-item">
                 <Link href="/blogs/paper-mailer-sustainability" className="ba-related-thumb">
@@ -160,7 +160,7 @@ export default function BlogArticlePage() {
                 </div>
                 <h3><Link href="/blogs/paper-mailer-sustainability">Transitioning E-Commerce Dispatch to Recyclable Paper Mailers</Link></h3>
                 <p>Reducing single-use plastics in parcel delivery without sacrificing tear resistance.</p>
-                <Link href="/blogs/paper-mailer-sustainability" className="ba-related-cta">Read article â†’</Link>
+                <Link href="/blogs/paper-mailer-sustainability" className="ba-related-cta">Read article </Link>
               </article>
               <article className="ba-related-item">
                 <Link href="/blogs/child-resistant-pouches" className="ba-related-thumb">
@@ -178,7 +178,7 @@ export default function BlogArticlePage() {
                 </div>
                 <h3><Link href="/blogs/child-resistant-pouches">Why Child-Resistant Pouches Are a Must for Modern Packaging</Link></h3>
                 <p>Safety-conscious pouch designs for household and consumer products.</p>
-                <Link href="/blogs/child-resistant-pouches" className="ba-related-cta">Read article â†’</Link>
+                <Link href="/blogs/child-resistant-pouches" className="ba-related-cta">Read article </Link>
               </article>
             </div>
           </div>
@@ -187,3 +187,6 @@ export default function BlogArticlePage() {
     </>
   );
 }
+
+
+

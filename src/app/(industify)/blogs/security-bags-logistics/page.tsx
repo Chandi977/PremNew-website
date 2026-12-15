@@ -3,10 +3,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { Open_Sans, Rubik } from "next/font/google";
 
-import { FirstFoldHero } from "@/components/about/AboutFirstFold";
-import BlogArticleObserver from "@/components/blogs/BlogArticleObserver";
+import { FirstFoldHero } from "@/components/sections/AboutFirstFold";
+import BlogArticleObserver from "@/components/features/BlogArticleObserver";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
-import "@/components/blogs/blog-article.css";
+import "@/styles/components/blog-article.css";
 
 const rubik = Rubik({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-ba-display", display: "swap" });
 const openSans = Open_Sans({ subsets: ["latin"], weight: ["400", "600", "700"], variable: "--font-ba-sans", display: "swap" });
@@ -51,7 +51,7 @@ export default function BlogArticlePage() {
               </div>
               <h1 id="article-title">Tamper-Evident Security Bags for High-Value Distribution</h1>
               <p className="ba-hero-lede">Multi-layer co-extruded films and sequential tracking for secure logistics.</p>
-              <a href="#article-body" className="ba-scroll"><i aria-hidden="true">â†“</i><span>Read article</span></a>
+              <a href="#article-body" className="ba-scroll"><i aria-hidden="true">“</i><span>Read article</span></a>
             </div>
             <nav className="ba-breadcrumb" aria-label="Breadcrumb">
               <div className="ba-shell">
@@ -92,8 +92,8 @@ export default function BlogArticlePage() {
                   </div>
 
                   <div className="ba-article-end">
-                    <Link href="/blogs" className="ba-back">â† Back to Media Centre</Link>
-                    <Link href="/products/security-bags" className="ba-outline">Explore Security Bags</Link>
+                    <Link href="/blogs" className="ba-back"> Back to Media Centre</Link>
+                    <Link href="/products/flexible-laminates-pouches" className="ba-outline">Explore Security Bags</Link>
                   </div>
                 </div>
 
@@ -116,7 +116,7 @@ export default function BlogArticlePage() {
           <div className="ba-shell">
             <div className="ba-related-head">
               <h2 id="ba-related-heading">Related articles</h2>
-              <Link href="/blogs" className="ba-back">View all articles â†’</Link>
+              <Link href="/blogs" className="ba-back">View all articles </Link>
             </div>
             <div className="ba-related-grid">
               <article className="ba-related-item">
@@ -135,7 +135,7 @@ export default function BlogArticlePage() {
                 </div>
                 <h3><Link href="/blogs/child-resistant-pouches">Why Child-Resistant Pouches Are a Must for Modern Packaging</Link></h3>
                 <p>Safety-conscious pouch designs for household and consumer products.</p>
-                <Link href="/blogs/child-resistant-pouches" className="ba-related-cta">Read article â†’</Link>
+                <Link href="/blogs/child-resistant-pouches" className="ba-related-cta">Read article </Link>
               </article>
               <article className="ba-related-item">
                 <Link href="/blogs/peel-and-seal-bags" className="ba-related-thumb">
@@ -153,7 +153,7 @@ export default function BlogArticlePage() {
                 </div>
                 <h3><Link href="/blogs/peel-and-seal-bags">Seal the Deal: Why Peel and Seal Bags Are Changing Packaging</Link></h3>
                 <p>Convenient closure formats for e-commerce and retail packaging.</p>
-                <Link href="/blogs/peel-and-seal-bags" className="ba-related-cta">Read article â†’</Link>
+                <Link href="/blogs/peel-and-seal-bags" className="ba-related-cta">Read article </Link>
               </article>
               <article className="ba-related-item">
                 <Link href="/blogs/cushion-bubble-mailers" className="ba-related-thumb">
@@ -171,7 +171,7 @@ export default function BlogArticlePage() {
                 </div>
                 <h3><Link href="/blogs/cushion-bubble-mailers">Protective Bubble Pouches for Fragile Retail Shipments</Link></h3>
                 <p>Lightweight air-cushioning solutions engineered to cut transit damage rates.</p>
-                <Link href="/blogs/cushion-bubble-mailers" className="ba-related-cta">Read article â†’</Link>
+                <Link href="/blogs/cushion-bubble-mailers" className="ba-related-cta">Read article </Link>
               </article>
             </div>
           </div>
@@ -180,3 +180,6 @@ export default function BlogArticlePage() {
     </>
   );
 }
+
+
+

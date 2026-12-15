@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { PackagingSolutionsPage } from "@/components/products/PackagingSolutionsPage";
+import { PackagingSolutionsPage } from "@/components/features/PackagingSolutionsPage";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 export const metadata: Metadata = {
@@ -43,3 +43,4 @@ export default function PackagingSolutionsRoute() {
     </>
   );
 }
+

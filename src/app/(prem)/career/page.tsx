@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Open_Sans, Rubik } from "next/font/google";
-import { CareerPageClient } from "@/components/career/CareerPageClient";
+import { CareerPageClient } from "@/components/features/CareerPageClient";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 const rubik = Rubik({
@@ -49,3 +49,4 @@ export default function CareerPage() {
     </div>
   );
 }
+

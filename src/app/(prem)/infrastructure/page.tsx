@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Rubik, Open_Sans } from "next/font/google";
 
-import { InfrastructurePage } from "@/components/infrastructure/InfrastructurePage";
+import { InfrastructurePage } from "@/components/sections/InfrastructurePage";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 const rubik = Rubik({
@@ -45,3 +45,4 @@ export default function InfrastructureRoute() {
     </div>
   );
 }
+

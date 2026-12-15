@@ -6,7 +6,7 @@ import { Open_Sans, Rubik } from "next/font/google";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 import { buildPageMetadata } from "@/components/common/seo";
 
-import "./our-journey.css";
+import "@/styles/components/our-journey.css";
 
 const rubik = Rubik({
   subsets: ["latin"],
