@@ -118,7 +118,7 @@ export default function Home() {
 
                 <div className="swiper-slide">
                   <div className="item">
-                    <div className="img_holder has-slider-video"><video className="slider-media" muted loop playsInline preload="none" aria-hidden="true"><source src="/home/Packaging.webm" type="video/webm" /></video></div>
+                    <div className="img_holder has-slider-video"><video className="slider-media" muted loop playsInline preload="none" aria-hidden="true"><source src="/home/Packaging Mobile.webm" type="video/webm" media="(max-width: 768px)" /><source src="/home/Packaging.webm" type="video/webm" /></video></div>
                     <div className="title_holder">
                       <div className="inner">
                         <div className="in">
@@ -138,7 +138,7 @@ export default function Home() {
 
                 <div className="swiper-slide">
                   <div className="item">
-                    <div className="img_holder has-slider-video"><video className="slider-media" muted loop playsInline preload="none" aria-hidden="true"><source src="/home/Sheet Metal.webm" type="video/webm" /></video></div>
+                    <div className="img_holder has-slider-video"><video className="slider-media" muted loop playsInline preload="none" aria-hidden="true"><source src="/home/Sheet Metal Mobile.webm" type="video/webm" media="(max-width: 768px)" /><source src="/home/Sheet Metal.webm" type="video/webm" /></video></div>
                     <div className="title_holder">
                       <div className="inner">
                         <div className="in">
@@ -158,7 +158,7 @@ export default function Home() {
 
                 <div className="swiper-slide">
                   <div className="item">
-                    <div className="img_holder has-slider-video"><video className="slider-media" muted loop playsInline preload="none" aria-hidden="true"><source src="/home/Injection Moulding.webm" type="video/webm" /></video></div>
+                    <div className="img_holder has-slider-video"><video className="slider-media" muted loop playsInline preload="none" aria-hidden="true"><source src="/home/Injection Moulding Mobile.webm" type="video/webm" media="(max-width: 768px)" /><source src="/home/Injection Moulding.webm" type="video/webm" /></video></div>
                     <div className="title_holder">
                       <div className="inner">
                         <div className="in">
