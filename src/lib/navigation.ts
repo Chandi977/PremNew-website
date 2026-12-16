@@ -91,7 +91,6 @@ export const premIndustriesNav: NavItem[] = [
       internalLink("Leadership", "/leadership"),
       internalLink("Our Journey", "/about/our-journey"),
       internalLink("Growth & Investment", "/about/growth-and-investment"),
-      internalLink("Our Units", "/contact#locations"),
       internalLink("Our Clients", "/clients"),
     ],
   },
