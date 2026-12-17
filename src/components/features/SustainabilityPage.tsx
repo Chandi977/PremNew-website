@@ -324,12 +324,12 @@ export function SustainabilityView({
                     <div className="item">
                       <div className="img_holder">
                         <img
-                          src="/sustainability/solar-clean-energy.webp"
+                          src="unit/Unit4.webp"
                           alt="Clean solar power generation and renewable energy"
                         />
                         <div
                           className="abs_img"
-                          data-bg-img="/sustainability/solar-clean-energy.webp"
+                          data-bg-img="unit/Unit4.webp"
                           style={{
                             backgroundImage:
                               "url('/unit/Unit4.webp')",
