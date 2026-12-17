@@ -1,342 +1,114 @@
 "use client";
 
 import Image from "next/image";
-import { motion } from "framer-motion";
 import { useState } from "react";
 
-const fadeUp = {
-  initial: { opacity: 0, y: 24 },
-  whileInView: { opacity: 1, y: 0 },
-  transition: { duration: 0.6, ease: "easeOut" },
-  viewport: { once: true, amount: 0.3 },
-};
-
-const serviceTabs = [
-  {
-    label: "Plastic Injection Moulding",
-    title: "Plastic Injection Moulding (200 cr.)",
-    description:
-      "Plastic Injection Moulding (200 cr.) planned for 2024-2027 for high-volume plastic components with controlled tolerances for appliance, consumer, and industrial applications across India.",
-    bullets: [
-      "₹200 crore investment planned for 2024-2027",
-      "High-volume plastic components",
-      "Controlled tolerances for appliance and consumer applications",
-      "Industrial assembly support",
-    ],
-    image:
-      "https://images.pexels.com/photos/19233057/pexels-photo-19233057.jpeg?auto=compress&cs=tinysrgb&w=1600",
-  },
-  {
-    label: "Company Background",
-    title: "Established in 1977",
-    description:
-      "Prem Industries India Limited stands as a pioneering force in product packaging solutions. From its inception, the company has been dedicated to innovation, quality, and client satisfaction.",
-    bullets: [
-      "Pioneering force since 1977",
-      "Innovation, quality, and client satisfaction",
-      "Stellar reputation in the industry",
-      "Tailor-made solutions for all order sizes",
-    ],
-    image:
-      "https://images.pexels.com/photos/18569745/pexels-photo-18569745.jpeg?auto=compress&cs=tinysrgb&w=1600",
-  },
-  {
-    label: "Manufacturing Footprint",
-    title: "Multi-Unit Manufacturing",
-    description:
-      "Multiple manufacturing units across Uttar Pradesh and the NCR region supporting scalable production and disciplined quality assurance for sheet metal, plastics, and industrial component programs.",
-    bullets: [
-      "Unit 1: Ghaziabad - Bulandshahar Road",
-      "Unit 2: Ghaziabad - G.T. Road",
-      "Unit 3: Greater Noida - Ecotech XII",
-      "Unit 4: Dadri - Gautam Buddha Nagar",
-    ],
-    image:
-      "https://images.pexels.com/photos/4225118/pexels-photo-4225118.jpeg?auto=compress&cs=tinysrgb&w=1600",
-  },
-  {
-    label: "Sustainability",
-    title: "Green Initiative",
-    description:
-      "By 2030, we aim to become 100% carbon-free in electrical generation. Solar power plant of 0.5 mW already installed.",
-    bullets: [
-      "100% carbon-free target by 2030",
-      "0.5 mW solar power plant installed",
-      "Eco-conscious manufacturing practices",
-      "Sustainable value creation",
-    ],
-    image:
-      "https://images.pexels.com/photos/28146795/pexels-photo-28146795.jpeg?auto=compress&cs=tinysrgb&w=1600",
-  },
-];
-
 export default function ServicesSection() {
-  const [activeService, setActiveService] = useState(0);
-  const service = serviceTabs[activeService];
+  const [activeService, setActiveService] = useState("design");
 
   return (
     <section id="services" className="services-section">
       <div className="services-shell">
-        <motion.div {...fadeUp} className="services-heading">
-          <p className="services-eyebrow">Injection Moulding Expansion</p>
-          <h2>Plastic Injection Moulding (200 cr.) - 2024-2027</h2>
-        </motion.div>
+        <header className="services-heading">
+          <p>Our services</p>
+          <h2>We&apos;re providing quality moulding services</h2>
+        </header>
 
-        <motion.div
-          {...fadeUp}
-          transition={{ duration: 0.6, delay: 0.1 }}
-          className="services-tabs max-[768px]:!grid max-[768px]:grid-cols-2 max-[768px]:gap-3 max-[768px]:w-full"
-        >
-          {serviceTabs.map((tab, index) => (
-            <button
-              key={tab.label}
-              onClick={() => setActiveService(index)}
-              className={`services-tab${
-                activeService === index ? " is-active" : ""
-              } max-[768px]:!w-full max-[768px]:min-w-0 max-[768px]:whitespace-normal max-[768px]:leading-[1.2]`}
-            >
-              {tab.label}
-            </button>
-          ))}
-        </motion.div>
-      </div>
+        <div className="services-tabs" role="tablist" aria-label="Injection moulding services">
+          <button type="button" role="tab" aria-selected={activeService === "design"} aria-controls="service-panel" className={activeService === "design" ? "is-active" : ""} onClick={() => setActiveService("design")}>
+            Mould Design
+          </button>
+          <button type="button" role="tab" aria-selected={activeService === "moulding"} aria-controls="service-panel" className={activeService === "moulding" ? "is-active" : ""} onClick={() => setActiveService("moulding")}>
+            Injection Moulding
+          </button>
+          <button type="button" role="tab" aria-selected={activeService === "secondary"} aria-controls="service-panel" className={activeService === "secondary" ? "is-active" : ""} onClick={() => setActiveService("secondary")}>
+            Secondary Operations
+          </button>
+          <button type="button" role="tab" aria-selected={activeService === "quality"} aria-controls="service-panel" className={activeService === "quality" ? "is-active" : ""} onClick={() => setActiveService("quality")}>
+            Quality Assurance
+          </button>
+        </div>
 
-      <div className="services-content">
-        <motion.div {...fadeUp} transition={{ duration: 0.6, delay: 0.15 }}>
-          <h3>{service.title}</h3>
-          <p className="services-description">{service.description}</p>
-          <div className="services-bullets">
-            {service.bullets.map((bullet) => (
-              <div key={bullet} className="services-bullet">
-                <span className="services-dot" />
-                <span>{bullet}</span>
-              </div>
-            ))}
+        <div id="service-panel" className="services-content" role="tabpanel">
+          <div className="services-copy">
+            {activeService === "design" && (
+              <>
+                <h3>Advanced injection mould design &amp; engineering</h3>
+                <p>Our mould design process focuses on precision, durability, and repeatability. We validate every tool through detailed analysis before production.</p>
+                <ul>
+                  <li>DFM &amp; DFA analysis</li>
+                  <li>Mould flow &amp; cooling simulation</li>
+                  <li>Multi-cavity &amp; family moulds</li>
+                  <li>Long-life tool design planning</li>
+                </ul>
+              </>
+            )}
+            {activeService === "moulding" && (
+              <>
+                <h3>Repeatable injection moulding production</h3>
+                <p>Press capacity from 160 to 3000 tons supports precision parts, consumer durable housings, logistics products, and large-format industrial components.</p>
+                <ul>
+                  <li>Controlled process parameters</li>
+                  <li>Medium and high-volume programs</li>
+                  <li>Multi-cavity production planning</li>
+                  <li>Repeat batch documentation</li>
+                </ul>
+              </>
+            )}
+            {activeService === "secondary" && (
+              <>
+                <h3>Secondary operations for finished assemblies</h3>
+                <p>Post-moulding support brings component preparation, assembly, and finishing into one coordinated production workflow.</p>
+                <ul>
+                  <li>Trimming and finishing</li>
+                  <li>Insert and sub-assembly work</li>
+                  <li>Part marking and packing</li>
+                  <li>Dispatch-ready inspection</li>
+                </ul>
+              </>
+            )}
+            {activeService === "quality" && (
+              <>
+                <h3>Documented quality assurance for every batch</h3>
+                <p>Inspection controls verify dimensional accuracy, material integrity, surface finish, and functional performance before components leave the facility.</p>
+                <ul>
+                  <li>Dimensional inspection</li>
+                  <li>Material verification</li>
+                  <li>Surface and colour checks</li>
+                  <li>Functional testing records</li>
+                </ul>
+              </>
+            )}
           </div>
-        </motion.div>
 
-        <motion.div {...fadeUp} transition={{ duration: 0.6, delay: 0.2 }}>
           <div className="services-image">
-            <Image
-              src={service.image}
-              alt={service.label}
-              fill
-              sizes="(min-width: 1024px) 40vw, 90vw"
-              className="services-image-media"
-            />
+            <Image src="/injectionmolding/2 (1).webp" alt="Injection mould and tooling at Prem Industries India Limited" fill sizes="(max-width: 900px) 92vw, 42vw" />
           </div>
-        </motion.div>
+        </div>
       </div>
 
       <style jsx>{`
-        .services-section {
-          background: #14264f;
-          color: #ffffff;
-          padding: 40px 0 56px;
-        }
-
-        .services-shell {
-          width: min(1200px, 92%);
-          margin: 0 auto 26px;
-          text-align: center;
-          padding: 20px 0 0;
-        }
-
-        .services-heading {
-          text-align: center;
-          margin-bottom: 16px;
-        }
-
-        .services-eyebrow {
-          margin: 0 0 10px;
-          font-size: clamp(13px, 1.3vw, 16px) !important;
-          letter-spacing: 0.16em;
-          text-transform: uppercase;
-          color: rgba(220, 235, 255, 0.78);
-          font-family: var(--font-condensed);
-          font-weight: 500;
-          line-height: 1.2;
-        }
-
-        .services-heading h2 {
-          margin: 0;
-          font-size: clamp(28px, 3.4vw, 42px);
-          font-weight: 700;
-          text-transform: none;
-          color: #ffffff;
-          line-height: 1.12;
-          font-family: var(--font-condensed);
-        }
-
-        .services-tabs {
-          display: flex;
-          flex-wrap: wrap;
-          justify-content: center;
-          gap: 14px;
-          width: 100%;
-          margin: 0 auto;
-        }
-
-        .services-tab {
-          border-radius: 999px;
-          padding: 11px 20px;
-          background: transparent;
-          border: 1px solid rgba(255, 255, 255, 0.25);
-          color: rgba(255, 255, 255, 0.75);
-          font-size: 13px;
-          font-weight: 600;
-          font-family: var(--font-roboto);
-          letter-spacing: 0.01em;
-          cursor: pointer;
-          transition: all 0.2s ease;
-          text-align: center;
-          margin: 0;
-        }
-
-        .services-tab:hover {
-          border-color: rgba(255, 255, 255, 0.6);
-          color: #ffffff;
-        }
-
-        .services-tab.is-active {
-          background: #e11d2e;
-          border-color: #e11d2e;
-          color: #ffffff;
-        }
-
-        .services-content {
-          width: min(1200px, 92%);
-          margin: 0 auto;
-          display: grid;
-          gap: 38px;
-          grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-          align-items: center;
-        }
-
-        .services-content h3 {
-          margin: 0 0 14px;
-          font-size: clamp(28px, 2.9vw, 40px);
-          font-weight: 700;
-          color: #ffffff;
-          line-height: 1.14;
-          font-family: var(--font-condensed);
-        }
-
-        .services-description {
-          margin: 0 0 24px;
-          font-size: 16px;
-          color: rgba(235, 245, 255, 0.82);
-          line-height: 1.72;
-          font-family: var(--font-roboto);
-        }
-
-        .services-bullets {
-          display: grid;
-          gap: 14px 18px;
-          grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-
-        .services-bullet {
-          display: flex;
-          align-items: center;
-          gap: 10px;
-          font-size: 15px;
-          color: rgba(235, 245, 255, 0.9);
-          font-family: var(--font-roboto);
-        }
-
-        .services-dot {
-          width: 8px;
-          height: 8px;
-          border-radius: 50%;
-          background: #e11d2e;
-        }
-
-        .services-image {
-          position: relative;
-          width: 100%;
-          aspect-ratio: 4 / 3;
-          border-radius: 18px;
-          background: rgba(255, 255, 255, 0.04);
-          overflow: hidden;
-          box-shadow: 0 16px 32px rgba(6, 20, 50, 0.4);
-        }
-
-        .services-image-media {
-          object-fit: cover;
-          object-position: center;
-        }
-
-        @media (max-width: 900px) {
-          .services-content {
-            grid-template-columns: 1fr;
-          }
-
-          .services-bullets {
-            grid-template-columns: 1fr;
-          }
-
-          .services-tabs {
-            width: min(720px, 94%);
-            gap: 10px;
-          }
-        }
-
-        @media (max-width: 768px) {
-          .services-section {
-            padding: 24px 0 36px;
-          }
-
-          .services-tabs {
-            display: grid !important;
-            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-            column-gap: 12px;
-            row-gap: 12px;
-            width: 100%;
-            margin: 12px auto 20px;
-            align-items: stretch;
-            justify-items: stretch;
-          }
-
-          .services-tab {
-            display: flex;
-            width: 100% !important;
-            min-width: 0;
-            align-items: center;
-            justify-content: center;
-            padding: 10px 10px;
-            letter-spacing: 0.02em;
-            margin: 0;
-            text-align: center;
-          }
-
-          .services-shell {
-            width: min(520px, 92%);
-            margin-bottom: 8px;
-          }
-
-          .services-eyebrow {
-            font-size: clamp(12px, 3.8vw, 14px) !important;
-            letter-spacing: 0.14em;
-          }
-
-          .services-heading h2 {
-            font-size: clamp(24px, 6vw, 32px);
-          }
-
-          .services-content {
-            gap: 18px;
-          }
-
-          .services-description {
-            font-size: 14px;
-          }
-
-          .services-image {
-            border-radius: 14px;
-            aspect-ratio: 4 / 3;
-          }
-        }
+        .services-section { background: #14264f; color: #fff; padding: 58px 0 70px; }
+        .services-shell { width: min(1200px, 92%); margin: 0 auto; }
+        .services-heading { text-align: center; margin-bottom: 14px; }
+        .services-heading p { margin: 0 0 6px; color: rgba(255,255,255,.72); font-size: 13px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+        .services-heading h2 { margin: 0; color: #fff; font-size: 16px; font-weight: 500; }
+        .services-tabs { display: flex; flex-wrap: wrap; justify-content: center; margin-bottom: 26px; }
+        .services-tabs button { min-height: 44px; padding: 9px 20px; border: 1px solid rgba(255,255,255,.25); border-radius: 999px; background: transparent; color: rgba(255,255,255,.82); font-size: 13px; font-weight: 600; cursor: pointer; }
+        .services-tabs button + button { margin-left: -1px; }
+        .services-tabs button:hover, .services-tabs button:focus-visible { color: #fff; border-color: rgba(255,255,255,.7); }
+        .services-tabs button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+        .services-tabs button.is-active { background: #e6222b; border-color: #e6222b; color: #fff; }
+        .services-content { display: grid; grid-template-columns: minmax(0,1.05fr) minmax(320px,.95fr); align-items: center; gap: 56px; }
+        .services-copy h3 { max-width: 620px; margin: 0 0 14px; color: #fff; font-family: var(--font-condensed),var(--font-display); font-size: clamp(2rem,3.1vw,2.8rem); line-height: 1.08; }
+        .services-copy p { max-width: 690px; margin: 0 0 24px; color: rgba(255,255,255,.82); font-size: 15px; line-height: 1.7; }
+        .services-copy ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px 28px; margin: 0; padding: 0; list-style: none; }
+        .services-copy li { position: relative; padding-left: 16px; color: rgba(255,255,255,.9); font-size: 14px; }
+        .services-copy li::before { content: ""; position: absolute; left: 0; top: .65em; width: 6px; height: 6px; border-radius: 50%; background: #ed2431; }
+        .services-image { position: relative; min-height: 370px; overflow: hidden; border-radius: 18px; box-shadow: 0 20px 36px rgba(5,16,40,.35); }
+        .services-image :global(img) { object-fit: cover; }
+        @media (max-width: 900px) { .services-content { grid-template-columns: 1fr; gap: 30px; } .services-image { min-height: 340px; } }
+        @media (max-width: 640px) { .services-section { padding: 42px 0 48px; } .services-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; } .services-tabs button + button { margin-left: 0; } .services-copy ul { grid-template-columns: 1fr; } .services-image { min-height: 280px; border-radius: 12px; } }
       `}</style>
     </section>
   );

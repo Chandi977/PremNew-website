@@ -7,14 +7,14 @@ import SeoPageScripts from "@/components/common/SeoPageScripts";
 const rubik = Rubik({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
-  variable: "--font-sus-display",
+  variable: "--font-about-display",
   display: "swap",
 });
 
 const openSans = Open_Sans({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
-  variable: "--font-sus-sans",
+  variable: "--font-about-sans",
   display: "swap",
 });
 

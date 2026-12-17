@@ -1,45 +1,42 @@
 "use client";
 
-import SectionReveal from "@/components/common/SectionReveal";
-import Hero from "@/components/features/hero";
-import AboutSection from "@/components/features/about";
-import FabricationProcessSection from "@/components/features/fabrication";
+import InjectionHero from "@/components/features/InjectionHero";
+import InjectionAbout from "@/components/features/InjectionAbout";
+import InjectionMachineRange from "@/components/features/InjectionMachineRange";
 import IndustrySegmentsSection from "@/components/features/segments";
 import QualityChecklistSection from "@/components/features/quality";
 import ServicesSection from "@/components/features/services";
 import InjectionCtaSection from "@/components/features/cta";
 import InjectionAdvantages from "@/components/features/advantages";
 import InjectionContactSection from "@/components/features/contact";
-import SustainabilitySection from "@/components/features/sustainability";
-import CorporateVideoSection from "@/components/features/corporate";
-import ClientSection from "@/components/features/clients";
+import CertificationsSection from "@/components/features/certifications";
 import FaqBlock from "@/components/common/FaqBlock";
 
 const injectionFaqs = [
   {
-    question: "What does Prem's injection moulding plan cover?",
+    question: "What type of injection moulding programs do you support?",
     answer:
-      "Plastic Injection Moulding (200 cr.) planned for 2024-2027, delivering high-volume plastic components with controlled tolerances for appliance, consumer, and industrial applications across India.",
+      "We support medium and high-volume injection moulding programs for industrial and consumer categories with process-focused production control and repeatability.",
   },
   {
-    question: "When was Prem Industries India Limited established?",
+    question: "How do you maintain quality consistency in moulded parts?",
     answer:
-      "Established in 1977, Prem Industries India Limited stands as a pioneering force in the realm of product packaging solutions.",
+      "Documented process checks, dimensional inspection, material verification, and controlled production parameters help maintain consistent part quality across repeat batches.",
   },
   {
-    question: "What manufacturing footprint does Prem have?",
+    question: "Can Prem Industries India Limited support production scale-up requirements?",
     answer:
-      "Prem Industries operates multiple manufacturing units across Uttar Pradesh and the NCR region, supporting scalable production and disciplined quality assurance.",
+      "Yes. Our press range from 160 to 3000 tons and multi-unit manufacturing footprint support planned scale-up for medium and high-volume OEM programs.",
   },
   {
-    question: "What is Prem's sustainability roadmap?",
+    question: "Which industries do your moulded components serve?",
     answer:
-      "By 2030, we aim to become 100% carbon-free in electrical generation. Solar power plant of 0.5 mW already installed.",
+      "Our moulded components serve automotive, consumer durables, e-commerce and logistics, packaging, commercial solutions, industrial products, white goods, and material handling applications.",
   },
   {
-    question: "How can I contact Prem Industries India Limited?",
+    question: "Do you support tooling and new product development?",
     answer:
-      "Phone: +91-84472 47227. Website: www.premindustries.in.",
+      "Yes. We support mould design review, DFM input, tool engineering, preventive tool maintenance, and production planning for new and repeat programs.",
   },
 ];
 
@@ -47,50 +44,21 @@ export default function InjectionMoldingHubPage() {
   return (
     <>
       <div className="intro-shell">
-        <SectionReveal>
-          <Hero />
-        </SectionReveal>
-        <SectionReveal>
-          <IndustrySegmentsSection />
-        </SectionReveal>
-        <SectionReveal>
-          <FabricationProcessSection />
-        </SectionReveal>
-        <SectionReveal>
-          <QualityChecklistSection />
-        </SectionReveal>
-        <SectionReveal>
-          <ServicesSection />
-        </SectionReveal>
-        <SectionReveal>
-          <AboutSection />
-        </SectionReveal>
-        <SectionReveal>
-          <InjectionCtaSection />
-        </SectionReveal>
-        <SectionReveal>
-          <InjectionAdvantages />
-        </SectionReveal>
-        <div className="pt-5" />
-        <SectionReveal>
-          <SustainabilitySection />
-        </SectionReveal>
-        <SectionReveal>
-          <CorporateVideoSection />
-        </SectionReveal>
-        <SectionReveal>
-          <ClientSection />
-        </SectionReveal>
-        <SectionReveal>
-          <InjectionContactSection />
-        </SectionReveal>
-        <SectionReveal>
-          <FaqBlock
-            title="Injection Moulding FAQs"
-            intro="Find practical answers about our injection moulding capacity, tooling support, quality control systems, OEM program handling, and production planning for repeat manufacturing."
-            faqs={injectionFaqs}
-          />
-        </SectionReveal>
+        <InjectionHero />
+        <IndustrySegmentsSection />
+        <InjectionMachineRange />
+        <QualityChecklistSection />
+        <ServicesSection />
+        <InjectionAbout />
+        <CertificationsSection />
+        <InjectionCtaSection />
+        <InjectionAdvantages />
+        <InjectionContactSection />
+        <FaqBlock
+          title="Injection Moulding FAQs"
+          intro="Find practical answers about our injection moulding capacity, tooling support, quality control systems, OEM program handling, and production planning for repeat manufacturing."
+          faqs={injectionFaqs}
+        />
       </div>
 
       <style jsx>{`

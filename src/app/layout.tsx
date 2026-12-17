@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   },
   description: "Prem Industries India Limited",
   icons: {
-    icon: { url: "/title-logo.png", type: "image/png", sizes: "111x114" },
+    icon: { url: "/favicon-logo.png", type: "image/png", sizes: "128x128" },
     apple: { url: "/sheetmetal/logo512.webp", type: "image/webp", sizes: "512x512" },
   },
 };

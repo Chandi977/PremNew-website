@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import InjectionMoldingHubPage from "@/components/features/InjectionMoldingHubPage";
+import InjectionMoldingHubPage from "@/components/injectionmolding/InjectionMoldingHubPage";
 import SeoPageScripts from "@/components/common/SeoPageScripts";
 
 export const metadata: Metadata = {
