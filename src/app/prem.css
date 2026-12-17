@@ -957,6 +957,7 @@ body.preloader_loaded {
 /* Page title banner — light background */
 .industify_fn_pagetitle .title_holder {
   background: #fff !important;
+  padding: 48px 0 32px 0 !important;
 }
 .industify_fn_pagetitle h3 {
   color: #14254c !important;

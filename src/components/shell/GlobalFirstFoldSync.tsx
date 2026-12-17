@@ -26,7 +26,6 @@ const HERO_SELECTORS = [
   ".sheetmetal-landing .hero",
   ".im-hero",
   ".fn_cs_hero_header",
-  ".industify_fn_pagetitle",
 ];
 
 function findFirstFoldHero(): HTMLElement | null {
