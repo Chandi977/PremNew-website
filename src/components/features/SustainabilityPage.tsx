@@ -117,8 +117,8 @@ export function SustainabilityView({
               <div className="about-page-media">
                 <div className="about-page-media-inner">
                   <Image
-                    src="/growth&investment/culiding capacity .webp"
-                    alt="Industrial manufacturing facility rooftop fitted with photovoltaic solar panels at Prem Industries India Limited"
+                    src="/sustainability/units-collage.webp"
+                    alt="Prem Industries manufacturing units with rooftop solar power"
                     fill
                     priority
                     sizes="(max-width: 980px) 100vw, 55vw"
@@ -507,40 +507,96 @@ export function SustainabilityView({
       </div>
 
       <style jsx>{`
+        :global(.sustainability-page-wrapper .about-page-media) {
+          aspect-ratio: 16 / 9;
+          min-height: 0;
+        }
+
+        :global(.sustainability-page-wrapper .about-page-image) {
+          object-fit: cover;
+          object-position: center;
+        }
+
+        @media (max-width: 980px) {
+          :global(.sustainability-page-wrapper .about-page-media) {
+            --cut: 20px;
+            min-height: 0;
+            height: auto;
+            aspect-ratio: 16 / 9;
+          }
+        }
+
+        :global(.sustainability-page-wrapper .about-page-section) {
+          padding-bottom: clamp(24px, 3vw, 36px);
+        }
+
+        :global(.sustainability-page-wrapper .service_section_2) {
+          padding: clamp(32px, 3.5vw, 52px) 0 clamp(64px, 5vw, 88px);
+        }
+
+        :global(.sustainability-page-wrapper .fn_cs_call_to_action .link_holder) {
+          color: #ffffff;
+        }
+
         :global(.sustainability-page-wrapper .sus-milestones-grid) {
           grid-template-columns:
             minmax(140px, 0.7fr)
             minmax(140px, 0.7fr)
             minmax(140px, 0.7fr)
             minmax(0, 1.5fr);
+          align-items: start;
+          border-top: 0;
+          border-bottom: 0;
+          padding-bottom: 0;
+        }
+
+        :global(.sustainability-page-wrapper .sus-milestones-grid .about-page-stat),
+        :global(.sustainability-page-wrapper .sus-milestones-grid .about-page-stat + .about-page-stat) {
+          border-left: 0;
+          border-top: 0;
+          padding-top: 0;
         }
 
         @media (max-width: 980px) {
           :global(.sustainability-page-wrapper .sus-milestones-grid) {
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 24px 0;
-          }
-
-          :global(.sustainability-page-wrapper .sus-milestones-grid .about-page-stat:nth-child(3)) {
-            border-left: 0;
-            padding-left: 0;
-          }
-        }
-
-        @media (max-width: 640px) {
-          :global(.sustainability-page-wrapper .sus-milestones-grid) {
-            grid-template-columns: 1fr;
-            gap: 20px;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 24px 16px;
           }
 
           :global(.sustainability-page-wrapper .sus-milestones-grid .about-page-stat) {
             padding-inline: 0;
           }
 
-          :global(.sustainability-page-wrapper .sus-milestones-grid .about-page-stat + .about-page-stat) {
-            border-left: 0;
-            border-top: 1px solid var(--color-brand-border);
-            padding-top: 20px;
+          :global(.sustainability-page-wrapper .sus-milestones-grid .about-page-vision) {
+            grid-column: 1 / -1;
+          }
+        }
+
+        @media (max-width: 640px) {
+          :global(.sustainability-page-wrapper .sus-milestones-grid) {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px 12px;
+          }
+
+          :global(.sustainability-page-wrapper .sus-milestones-grid .about-page-stat) {
+            padding-inline: 0;
+            padding-top: 0;
+            border: 0;
+          }
+
+          :global(.sustainability-page-wrapper .sus-milestones-grid .about-page-stat-value) {
+            font-size: clamp(1.25rem, 5vw, 1.75rem);
+          }
+
+          :global(.sustainability-page-wrapper .sus-milestones-grid .about-page-stat-label) {
+            font-size: 11.5px;
+          }
+
+          :global(.sustainability-page-wrapper .sus-milestones-grid .about-page-vision) {
+            grid-column: 1 / -1;
+            padding-inline: 0;
+            padding-top: 0;
+            border: 0;
           }
         }
       `}</style>
